@@ -1,0 +1,13 @@
+[Unit]
+Description=Affine Watch: nightly refresh including the test transcripts of the latest rounds
+After=docker.service network-online.target
+Requires=docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/docker run --rm --name affine-watch-nightly --user @UID@:@GID@ --cpus @CPUS@ --memory @MEM@ \
+    -v @BASE@/app:/app:ro -v @BASE@/data:/data affine-watch:latest all --archives 15
+ExecStopPost=-/usr/bin/docker rm -f affine-watch-nightly
+# Up to 30 min waiting for a run in progress to end (all --archives waits for the run lock), then the run itself.
+TimeoutStartSec=2h

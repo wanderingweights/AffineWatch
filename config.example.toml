@@ -1,0 +1,49 @@
+# Affine Watch configuration.
+# Copy this file to config.toml (which git ignores), edit it, then run ./setup.sh.
+# Re-run ./setup.sh after every change to this file.
+
+[site]
+# Host name the site is served on. Point its DNS A record at this machine first.
+# Leave empty to use <public-ip-with-dashes>.sslip.io, which needs no DNS setup.
+domain = ""
+# Login for the site (HTTP basic auth). The password must be at least 12 characters.
+username = "admin"
+password = "change-me-to-a-long-password"
+
+[llm]
+# The LLM judges are optional. With enabled = false the dashboard works fully,
+# just without the judge panels (suspect answer keys, audit, topics, failure causes).
+enabled = false
+# Any OpenAI-compatible chat completions endpoint. OpenRouter is the default and the
+# best supported: its prices are read automatically and every call reports its cost.
+base_url = "https://openrouter.ai/api/v1"
+api_key = ""
+# One model for every role. It must support JSON-schema structured output.
+model = "deepseek/deepseek-chat"
+# Optional per-role overrides (unset roles use `model`):
+# judge_a = ""           # rules on every item
+# judge_b = ""           # re-checks what judge A flags; best from another model family
+# judge_b_fallback = ""  # used when judge B fails
+# judge_c = ""           # third opinion on keys both judges call wrong
+# judge_c_alt = ""       # third judge when judge B's ruling came from judge_c's model
+# classifier = ""        # cheap, high-volume passes: topics, failure causes, pool screen, labels
+# Hard cap on spend per UTC day. Work left over continues the next day.
+daily_budget_usd = 2.0
+# Price in USD per million tokens, needed only for models that are not on OpenRouter
+# (used to reserve budget and to count spend when the endpoint reports no cost).
+# Left unset, a high price is assumed: the cap still holds but spend is over-counted.
+# price_prompt_per_mtok = 0.5
+# price_completion_per_mtok = 1.5
+# reasoning_effort = "medium"   # low, medium, high or none (sent to OpenRouter only)
+# concurrency = 4
+
+[schedule]
+# Check affine.io every few minutes and rebuild at once when a round closes.
+poll = true
+poll_minutes = 2
+# Full refresh on a fixed interval, whatever the poll saw.
+refresh_minutes = 30
+# Local times (24-hour) of the nightly run (also reads the latest rounds' transcripts)
+# and of the daily judging run (only when [llm] enabled = true).
+nightly = "04:20"
+judge = "05:00"

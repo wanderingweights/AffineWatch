@@ -1,0 +1,33 @@
+/* trainhard.css - "How hard do entries train?" on Progress (trainhard.js): the head with the rounds read and the window switch,
+   three figures (weight change by round with training time under it, weight change against signal with its table by group,
+   the winners' updates), each with its key above it, and the limits the validator sets. Chart text is the page's 12 px
+   chart text (.pg-svg in progress.css); the marks take the theme's tokens at draw time. */
+
+.th { min-width: 0; }
+.th-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s1) var(--s3); }
+.th-range { margin: 0; font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.th-how { margin-top: var(--s1); }
+.th-how .ui-how-t { max-width: var(--measure); }
+
+/* the figures, one under another */
+.th-fig { margin-top: var(--s6); }
+.th .ui-fig-plot { margin-top: var(--s1); min-width: 0; }
+.th-axis { margin: var(--s2) 0 0; font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); }
+.th-axis.th-x { margin-top: 4px; }
+.th-plot { margin-top: var(--s1); min-width: 0; }
+.th-plot .pg-svg { overflow: visible; }
+.th .pg-tv { margin-top: var(--s2); }
+
+/* the table by group under the scatter, and the notes */
+.th-groups { margin-top: var(--s3); max-width: 46rem; overflow-x: auto; }
+.th-groups .ui-tbl { font-size: var(--fs-context); line-height: var(--lh-context); }
+.th-note { margin: var(--s1) 0 0; max-width: var(--measure); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); }
+
+/* the limits */
+.th-limits { margin-top: var(--s6); }
+.th-name { font-size: var(--fs-name); line-height: var(--lh-name); font-weight: 600; color: var(--ink); }
+.th-list { margin: var(--s1) 0 0; padding-left: 1.2em; max-width: var(--measure); font-size: var(--fs-body); line-height: var(--lh-body); color: var(--ink-2); }
+.th-list li + li { margin-top: 2px; }
+
+/* a mount waiting for its width (inside a closed fold-out): holds the section open, takes no room */
+.th-wait { height: 0; }

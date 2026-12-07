@@ -1,0 +1,146 @@
+/* styles for the board, Over time (board.js, stack.js). Tokens, type, spacing and the ui-* components come from styles.css.
+   A row is a 248 px head (name, reading, context, legend, how it is measured) beside its chart; below 760 px the head sits
+   above the chart. 36 px between rows; a hairline and 64 px between groups. Chart text classes are not scoped under .bd:
+   charts.js textWidth measures labels in an svg outside the board. */
+
+.bd { min-width: 0; }
+
+/* ---- header: the name, the window, the marker kinds, how to read the board */
+.bd-head { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 28px; }
+.bd-title { font-size: var(--fs-answer); line-height: var(--lh-answer); font-weight: 600; letter-spacing: -0.01em; color: var(--ink); }
+.bd-kinds { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-left: auto; }
+.bd-kind {
+  all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding-block: 4px;
+  font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); white-space: nowrap;
+}
+.bd-kind svg { flex: none; overflow: visible; }
+.bd-kind .n { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.bd-kind:hover { color: var(--ink); }
+.bd-kind[aria-pressed="false"] { color: var(--ink-3); text-decoration: line-through; text-decoration-color: var(--axis); }
+.bd-kind[aria-pressed="false"] svg { opacity: 0.3; }
+.bd-kind:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+.bd-howto { flex: 1 0 100%; margin-top: 0; }
+.bd-howto .ui-how-t { max-width: var(--measure); }
+
+/* ---- the stack */
+.bd-stack { position: relative; min-width: 0; outline: none; }
+.bd-stack:focus-visible .bd-lane .bd-cell > svg { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+.bd-row { display: grid; grid-template-columns: 248px minmax(0, 1fr); align-items: start; }
+.bd-row[hidden] { display: none; }
+.bd-cell { position: relative; min-width: 0; }
+.bd-cell svg { display: block; overflow: visible; }
+.bd-hit { cursor: crosshair; touch-action: pan-y; }
+
+/* the pinned round: one line above the rows that stays in view while the board scrolls */
+.bd-pin {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; min-height: 40px; margin-top: var(--s2);
+  padding-block: 10px; border-bottom: 1px solid transparent;
+  font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3);
+}
+.bd-pin.on { position: sticky; top: 0; z-index: 6; background: var(--page); color: var(--ink-2); border-bottom-color: var(--hair); }
+.bd-pin-t strong { color: var(--ink); font-weight: 600; }
+.bd-clear { all: unset; cursor: pointer; font-size: var(--fs-context); line-height: var(--lh-context); color: var(--accent); }
+.bd-clear:hover { text-decoration: underline; }
+.bd-clear:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+
+/* the marker lane: the incidents in view, the glyphs, the round numbers */
+.bd-lane { margin-top: var(--s1); }
+.bd-inc { display: flex; align-items: baseline; gap: 8px; margin: 0 0 var(--s1); padding-left: var(--bd-ml, 0px); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.bd-inc[hidden] { display: none; }
+.bd-inc-g { flex: none; overflow: visible; transform: translateY(1px); }
+.bd-inc-t { min-width: 0; }
+.bd-sep { color: var(--ink-3); }
+.bd-mkg { cursor: pointer; outline: none; }
+.bd-mkg:hover .bd-mkd, .bd-mkg:focus-visible .bd-mkd { opacity: 1; }
+.bd-mkg:focus-visible rect { stroke: var(--focus); stroke-width: 1.5; }
+
+/* groups: the question, a link to its page; a hairline and space between them */
+.bd-group { margin-top: var(--s8); padding-top: var(--s4); border-top: 1px solid var(--hair); }
+.bd-lane + .bd-group { margin-top: var(--s4); }
+.bd-ghead { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s2); margin-bottom: var(--s3); }
+.bd-ghead .ui-kicker { margin: 0; }
+.bd-group .bd-row + .bd-row { margin-top: 36px; }
+
+/* a row's head */
+.bd-hd { min-width: 0; padding-right: 28px; }
+.bd-name { margin: 0; font-size: var(--fs-name); line-height: var(--lh-name); font-weight: 600; color: var(--ink); text-wrap: pretty; }
+.bd-read { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 6px; }
+.bd-val { font-size: var(--fs-answer); line-height: var(--lh-answer); font-weight: 600; letter-spacing: -0.012em; color: var(--ink); }
+.bd-ctx { margin: 4px 0 0; max-width: var(--measure); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); }
+.bd-hd .ui-legend { margin-top: 10px; }
+.bd-hd .ui-how { margin-top: 8px; }
+.bd-row.compact .bd-nr { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.bd-row.compact .bd-read { flex: none; margin-top: 0; }
+.bd-row.compact .bd-val { font-size: var(--fs-title); line-height: var(--lh-title); letter-spacing: 0; }
+
+/* links to a round inside a sentence: quiet, but they read as links */
+a.bd-rl { color: inherit; text-decoration: underline; text-decoration-color: var(--axis); text-underline-offset: 2px; }
+a.bd-rl:hover { color: var(--ink); text-decoration-color: currentColor; }
+
+/* chart text (svg) */
+.svgtxt.bd-tick { fill: var(--ink-3); }
+.svgtxt.bd-tick.now { fill: var(--ink); font-weight: 600; }
+.svgtxt.bd-cursor { fill: var(--page); font-weight: 600; }
+
+/* the marker popover (a click on a glyph pins it) */
+.bd-pop {
+  position: absolute; z-index: 30; display: flex; flex-direction: column; gap: 6px; padding: 10px 12px 12px;
+  background: var(--page); color: var(--ink); border: 1px solid var(--axis); border-radius: var(--radius);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.16); font-size: var(--fs-context); line-height: var(--lh-context);
+}
+.bd-pop[hidden] { display: none; }
+.bd-pop-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.bd-pop-kind { font-size: var(--fs-label); line-height: var(--lh-label); letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-3); font-weight: 500; }
+.bd-pop-x { all: unset; cursor: pointer; width: 24px; height: 24px; text-align: center; line-height: 24px; font-size: var(--fs-title); color: var(--ink-3); border-radius: 4px; }
+.bd-pop-x:hover { color: var(--ink); background: var(--surface-2); }
+.bd-pop-x:focus-visible { outline: 2px solid var(--focus); }
+.bd-pop-title { font-size: var(--fs-body); line-height: var(--lh-body); font-weight: 600; }
+.bd-pop-detail { margin: 0; color: var(--ink-2); }
+.bd-pop-h { margin-top: 2px; font-size: var(--fs-label); line-height: var(--lh-label); letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-3); font-weight: 500; }
+.bd-pop-prs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--s1); }
+.bd-pop-prs li { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+/* a pull request: its plain label (the link) and number, the full title under them in the quiet colour */
+.bd-pr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s1); max-width: 100%; text-decoration: none; }
+.bd-pr-label { color: var(--accent); font-weight: 500; }
+a.bd-pr:hover .bd-pr-label { text-decoration: underline; text-underline-offset: 2px; }
+.bd-pr-num { font-size: var(--fs-label); color: var(--ink-3); }
+.bd-pr-title { flex: 1 0 100%; color: var(--ink-3); }
+.bd-pr-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px var(--s1); }
+.bd-guard { font-size: var(--fs-label); color: var(--ink); border: 1px solid color-mix(in srgb, var(--watch) 55%, var(--hair)); border-radius: 999px; padding: 0 7px; }
+.bd-pr-when { font-size: var(--fs-label); color: var(--ink-3); }
+/* where the marker's round number comes from: raw field names, so folded away */
+.bd-pop-src { font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); }
+.bd-pop-src > summary { cursor: pointer; width: max-content; max-width: 100%; }
+.bd-pop-src > summary:hover, .bd-pop-src[open] > summary { color: var(--ink-2); }
+.bd-pop-src > p { margin: var(--s1) 0 0; overflow-wrap: anywhere; }
+
+/* the hover of a marker (charts.js tip): each pull request's label, then its full title in the tip's quiet colour */
+.tip .bd-prnum { color: var(--tip-ink-2); }
+.tip .bd-tip-label { font-weight: 600; }
+.tip .bd-tip-title, .tip .bd-tip-guard { display: block; }
+
+/* under the rows: the round axis again, the more-rows switch, the table view */
+.bd-axis { margin-top: var(--s2); }
+.bd-foot { margin-top: var(--s3); }
+.bd-morebtn { all: unset; cursor: pointer; font-size: var(--fs-context); line-height: var(--lh-context); color: var(--accent); }
+.bd-morebtn:hover { text-decoration: underline; }
+.bd-morebtn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+.bd-tv { margin-top: var(--s2); font-size: var(--fs-context); line-height: var(--lh-context); }
+.bd-tv > summary { cursor: pointer; width: max-content; max-width: 100%; color: var(--ink-2); }
+.bd-tv > summary:hover { color: var(--ink); }
+.bd-tv-body { display: flex; flex-direction: column; gap: var(--s2); margin-top: var(--s2); min-width: 0; }
+.bd-tv-tabs { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+.bd-tv-tabs::-webkit-scrollbar { display: none; }
+
+@media (max-width: 759px) {
+  .bd-head { gap: 12px 20px; }
+  .bd-kinds { flex: 1 0 100%; margin-left: 0; gap: 2px 18px; }
+  .bd-row { grid-template-columns: minmax(0, 1fr); }
+  .bd-hd { padding: 0 0 12px; }
+  .bd-lane > .bd-hd, .bd-axis > .bd-hd { display: none; }
+  .bd-inc { padding-left: 0; }
+  .bd-group { margin-top: var(--s6); padding-top: var(--s3); }
+  .bd-lane + .bd-group { margin-top: var(--s3); }
+  .bd-ghead { margin-bottom: var(--s2); }
+  .bd-group .bd-row + .bd-row { margin-top: var(--s4); }
+}

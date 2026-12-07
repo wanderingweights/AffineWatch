@@ -1,0 +1,58 @@
+/* trainbands.css - "How hard is what winners train on?" on Progress (trainbands.js): the dot chart of each crowned file's
+   difficulty, held up against failed, and "More detail" with the heatmap by band. Chart text is the page's 12 px in the
+   muted inks (.pg-svg in progress.css); the heatmap's fills are computed from the theme's tokens at draw time.
+
+   --good: the colour of a crown that held up, the dataviz status "good" green, here until the page has a token for it.
+   Light #0aac23: 3.0:1 on the page, 9.3 apart from --alarm for deuteranopes. Dark #069b1e, the same green one step down:
+   5.0:1 on the page and 9.5 apart from the dark --alarm (the light step measures only 6.1 against that red). */
+.tb { --good: #0aac23; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .tb { --good: #069b1e; }
+}
+:root[data-theme="dark"] .tb { --good: #069b1e; }
+
+.tb .ui-fig-plot { margin-top: var(--s4); }
+.tb-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px var(--s3); }
+.tb-legend .ui-key { gap: 6px; }
+.tb-legend svg { flex: none; overflow: visible; }
+.tb-mk { display: inline-block; min-width: 12px; text-align: center; color: var(--ink-2); }
+
+/* the parts: a name, the chart's key, what its scale measures, the plot, then a note, a sentence or the table view */
+.tb-part + .tb-part { margin-top: var(--s6); }
+.tb-part { min-width: 0; }
+.tb-name { font-size: var(--fs-name); line-height: var(--lh-name); font-weight: 600; color: var(--ink); }
+.tb-part > .tb-legend { margin-top: var(--s1); }
+.tb-axis { margin: var(--s2) 0 0; font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); }
+.tb-plot { margin-top: var(--s1); min-width: 0; }
+.tb-note { margin: var(--s1) 0 0; max-width: var(--measure); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); }
+.tb-verdict { margin: var(--s2) 0 0; max-width: var(--measure); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.tb-part > .pg-tv, .tb-tv-slot > .pg-tv { margin-top: var(--s1); }
+
+/* More detail */
+.tb-fold { margin-top: var(--s6); }
+.tb-ctx { margin: 0; max-width: var(--measure); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); }
+.tb-fold .rv-fo-body > .tb-legend { margin-top: var(--s2); }
+.tb-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s3); margin-top: var(--s2); }
+
+/* the heatmap: the label column pinned at the left, the bands beside it; when they do not fit they scroll sideways inside
+   their own box, with a faint shadow at an edge that has more columns behind it, as the site's tables have */
+.tb-heat { margin-top: var(--s2); }
+.tb-pin { display: flex; align-items: flex-start; min-width: 0; max-width: 100%; }
+.tb-pin-l { flex: none; }
+.tb-pin-r {
+  flex: 1 1 auto; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; padding-bottom: 2px;
+  --edge: color-mix(in srgb, var(--ink) 14%, transparent);
+  background:
+    linear-gradient(to right, var(--page) 30%, transparent) left / 32px 100% no-repeat local,
+    linear-gradient(to left, var(--page) 30%, transparent) right / 32px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, var(--edge), transparent) left / 12px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, var(--edge), transparent) right / 12px 100% no-repeat scroll;
+}
+.tb-heat .pg-svg text.tb-in { font-size: var(--fs-label); font-weight: 500; }
+.tb-heat .pg-svg text.tb-mark { font-size: var(--fs-context); fill: var(--ink-3); }
+.tb-heat .pg-svg text.tb-mark.t2 { fill: var(--ink-2); }
+.tb-tv-slot { margin-top: var(--s1); }
+.tb-quiet { color: var(--ink-3); }
+
+/* a mount waiting for its width (inside a closed fold-out): holds the section open, takes no room */
+.tb-wait { height: 0; }

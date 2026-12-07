@@ -1,0 +1,12 @@
+[Unit]
+Description=Affine Watch: refresh public data, derive tables and rebuild the site
+After=docker.service network-online.target
+Requires=docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/docker run --rm --name affine-watch-refresh --user @UID@:@GID@ --cpus @CPUS@ --memory @MEM@ \
+    -v @BASE@/app:/app:ro -v @BASE@/data:/data affine-watch:latest all --archives 0
+ExecStopPost=-/usr/bin/docker rm -f affine-watch-refresh
+TimeoutStartSec=20min

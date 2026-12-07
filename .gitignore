@@ -1,0 +1,18 @@
+# local settings (holds the site password and the API key)
+config.toml
+# data directories (the pipeline's output; on a server they live in /opt/affine-watch/data)
+cache/
+seed/
+derived/
+dist/
+dist.tmp/
+dist.store/
+dist.old/
+state/
+dist_fixture/
+dist_sim/
+dist_fixture_entry/
+REVISION
+__pycache__/
+*.pyc
+.pytest_cache/

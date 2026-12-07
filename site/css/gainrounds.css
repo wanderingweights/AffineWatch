@@ -1,0 +1,91 @@
+/* styles for "Where the gain came from, round by round" on the Progress page (gainrounds.js). The rows are the board's
+   shared-axis stack (stack.js, css/board.css: a 248 px head beside each chart, the head above the chart below 760 px);
+   this file only sets what differs: the header, the readings of two numbers, the families of small panels, the table view.
+   Tokens, type, spacing and the ui-* components come from styles.css. */
+
+.gr { min-width: 0; }
+
+/* the header: the block title with the window and the unit at its right, the finding, how to read the rows */
+.gr .ui-block-aside { gap: var(--s1) var(--s2); }
+.gr-find { max-width: var(--measure); margin-bottom: var(--s1); font-size: var(--fs-body); line-height: var(--lh-body); color: var(--ink); }
+.gr-howto { margin-top: 0; }
+.gr-howto .ui-how-t { max-width: var(--measure); }
+
+/* the line above the rows: the key to the crown marks, then what pointing and clicking do */
+.gr .bd-pin { gap: 4px var(--s3); }
+.gr-key { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-2); white-space: nowrap; }
+.gr-key svg { flex: none; overflow: visible; }
+
+/* a head's reading line, words first: "Round 183: won 8.9% · lost 8.8% · unsure 36.5% · same 45.8% of questions". It is plain
+   inline text with real spaces between its parts (never a flex row, which drops them from copied text and screen readers):
+   each word with its number in the quiet small type, the numbers at the reading size; a word and its number never part */
+.gr .bd-val { display: block; }
+.gr-rd { font-size: var(--fs-context); line-height: var(--lh-context); font-weight: 600; letter-spacing: 0; color: var(--ink-2); }
+.gr-n { font-variant-numeric: tabular-nums; }
+.gr-w { font-size: var(--fs-context); line-height: var(--lh-context); font-weight: 400; letter-spacing: 0; color: var(--ink-3); }
+.gr-sep { font-size: var(--fs-context); line-height: var(--lh-context); font-weight: 400; color: var(--ink-3); }
+.gr-pair { white-space: nowrap; }
+.gr-many { font-size: var(--fs-title); line-height: var(--lh-title); }
+.gr-unit { white-space: nowrap; }
+
+/* the key above a chart: its series in the order they are drawn (no names on the plot) */
+.gr-keyabove { margin: 0 0 var(--s1); }
+.gr .bd-cell > .gr-keyabove { padding-left: var(--bd-ml, 0px); }
+.gr .bd-group > .gr-keyabove { margin: var(--s1) 0 var(--s2); }
+
+/* the line above the rows: the round every head reads, its outcome, its record, and the way back to the newest crown */
+.gr-sel { color: var(--ink-2); }
+.gr-sel strong { color: var(--ink); font-weight: 600; }
+.gr-sel-out { color: var(--ink-3); }
+
+/* families of rows: a hairline and 48 px between them (the board's 64 is for its four questions) */
+.gr .bd-group { margin-top: var(--s6); padding-top: var(--s3); }
+.gr .bd-lane + .bd-group { margin-top: var(--s3); }
+
+/* a family of small panels: how they are measured once, under the heading; at its right its own switch, if any, and its
+   table view; the panels closer together than rows */
+.gr .bd-ghead { flex-wrap: wrap; row-gap: var(--s1); }
+.gr-ghead-aside { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s3); margin-left: auto; }
+.gr .bd-ghead .gr-tvlink { margin-top: 0; }
+.gr-famhow { margin: calc(-1 * var(--s2)) 0 var(--s3); }
+.gr-famhow .ui-how-t { max-width: var(--measure); }
+.gr .bd-group[data-group="group"] .bd-row + .bd-row,
+.gr .bd-group[data-group="source"] .bd-row + .bd-row,
+.gr .bd-group[data-group="topic"] .bd-row + .bd-row { margin-top: var(--s3); }
+/* the size of a group, a quiet second number in its context line */
+.gr-q { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+
+/* the table view of a row, under "How it is measured" */
+.gr-tvlink {
+  all: unset; display: table; margin-top: 4px; cursor: pointer;
+  font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3);
+  text-decoration: underline dotted var(--axis); text-underline-offset: 3px;
+}
+.gr-tvlink:hover { color: var(--ink-2); }
+.gr-tvlink:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+
+/* the table view: one tab per row, the table of the rounds shown */
+.gr-tv { margin-top: var(--s3); font-size: var(--fs-context); line-height: var(--lh-context); scroll-margin-top: var(--s2); }
+.gr-tv > summary { cursor: pointer; width: max-content; max-width: 100%; color: var(--ink-2); }
+.gr-tv > summary:hover { color: var(--ink); }
+.gr-tv-body { display: flex; flex-direction: column; gap: var(--s2); margin-top: var(--s2); min-width: 0; }
+.gr-tv-tabs { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+.gr-tv-tabs::-webkit-scrollbar { display: none; }
+.gr-tv-note { margin-bottom: var(--s1); max-width: var(--measure); color: var(--ink-3); }
+.gr-tv-table .ui-tbl { font-size: var(--fs-context); line-height: var(--lh-context); }
+.gr-tv-table .ui-tbl td { padding-block: 6px; }
+
+@media (max-width: 759px) {
+  .gr .bd-group { margin-top: var(--s5); padding-top: var(--s3); }
+  .gr .bd-lane + .bd-group { margin-top: var(--s3); }
+}
+
+/* gainbars.js: the round page's single-round charts (gainBars, classBar): a key above, the row names and the value column in
+   the svg's own type, the values at the reading's weight */
+.gb-key { margin: 0 0 var(--s1); }
+.gb-svg { display: block; max-width: 100%; overflow: visible; }
+.svgtxt.gb-name { fill: var(--ink-2); font-size: var(--fs-context); } /* no ancestor in the selector: the layout measures it alone */
+.svgtxt.gb-val { fill: var(--ink); font-size: var(--fs-context); font-weight: 600; }
+.gb-row, .gb-part { outline: none; }
+.gb-row:focus-visible > rect:first-child, .gb-part:focus-visible > rect { stroke: var(--focus); stroke-width: 1.5; }
+

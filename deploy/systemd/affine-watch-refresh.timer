@@ -1,0 +1,11 @@
+[Unit]
+Description=Affine Watch: refresh every @REFRESH_MIN@ minutes
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=@REFRESH_MIN@min
+Persistent=true
+Unit=affine-watch-refresh.service
+
+[Install]
+WantedBy=timers.target

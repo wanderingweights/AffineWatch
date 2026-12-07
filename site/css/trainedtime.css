@@ -1,0 +1,38 @@
+/* styles for "Questions trained on before" on the Progress page (trainedtime.js). Its rows on the round axis are the gain
+   section's (css/gainrounds.css, css/board.css): the block's root carries both classes, gr and tt. This file sets only the
+   two pooled figures above the rows and their table views.
+   Tokens, type, spacing and the ui-* components come from styles.css. */
+
+.tt { min-width: 0; }
+
+/* the two pooled figures side by side (ui.pair), the fade under the first; then the rows, 64 px further down */
+.tt-col { display: flex; flex-direction: column; gap: var(--s6); min-width: 0; }
+.tt-rows { margin-top: var(--s8); }
+.tt-leftout { margin-top: var(--s3); max-width: var(--measure); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); }
+.tt .gr-howto { margin-bottom: var(--s3); }
+.tt-fig { min-width: 0; }
+.tt-reading { font-size: var(--fs-title); line-height: var(--lh-title); font-weight: 600; letter-spacing: 0; }
+.tt-plot { min-width: 0; }
+.tt-svg { display: block; max-width: 100%; overflow: visible; }
+.tt-svg .tt-tick { fill: var(--ink-2); }
+.tt-mark { outline: none; }
+.tt-mark:focus-visible rect { stroke: var(--focus); stroke-width: 1.5; }
+.tt-sub { margin-top: 2px; font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); }
+.tt-fig .gr-keyabove { margin: 0 0 var(--s1); }
+.tt-axisnote { margin-top: var(--s1); max-width: var(--measure); font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); }
+
+/* a figure's table view: the quiet disclosure of the Progress figures; a thin group is greyed */
+.tt-tv { margin-top: var(--s2); }
+.tt-tv > summary { display: inline-block; cursor: pointer; list-style: none; font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); text-decoration: underline dotted var(--axis); text-underline-offset: 3px; }
+.tt-tv > summary::-webkit-details-marker { display: none; }
+.tt-tv > summary:hover, .tt-tv[open] > summary { color: var(--ink-2); }
+.tt-tv > .ui-table { margin-top: var(--s2); }
+.tt-tvcap { margin: var(--s2) 0 0; font-size: var(--fs-label); line-height: var(--lh-label); font-weight: 600; color: var(--ink-2); }
+.tt-tvcap + .ui-table { margin-top: var(--s1); }
+.tt-tv .ui-tbl { font-size: var(--fs-context); line-height: var(--lh-context); }
+.tt-tv .ui-tbl td { padding-block: 6px; }
+.tt-tv tr.tt-thin > td { color: var(--ink-3); }
+
+@media (max-width: 759px) {
+  .tt-rows { margin-top: var(--s6); }
+}

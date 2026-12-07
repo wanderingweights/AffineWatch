@@ -1,0 +1,1653 @@
+{
+ "seed": 20261129,
+ "rounds": [
+  176,
+  177,
+  178,
+  179,
+  180,
+  181
+ ],
+ "union_size": 8339,
+ "union_mix": {
+  "gen": 4827,
+  "dapo": 1920,
+  "nmv2": 576,
+  "math": 411,
+  "dmath": 275,
+  "polaris": 218,
+  "crys": 101,
+  "omr": 4,
+  "arxm": 3,
+  "numina": 2,
+  "or1": 2
+ },
+ "draw_weighted_mix": {
+  "gen": 8090,
+  "dapo": 3162,
+  "nmv2": 967,
+  "math": 563,
+  "dmath": 449,
+  "polaris": 378,
+  "crys": 173,
+  "omr": 7,
+  "arxm": 5,
+  "numina": 3,
+  "or1": 3
+ },
+ "alloc": {
+  "gen": 116,
+  "dapo": 46,
+  "nmv2": 14,
+  "math": 10,
+  "dmath": 7,
+  "polaris": 5,
+  "crys": 2,
+  "numina": 0,
+  "omr": 0,
+  "or1": 0,
+  "arxm": 0
+ },
+ "items": [
+  {
+   "id": "gen:6037",
+   "source": "gen",
+   "problem": "Given that the sum of the first $n$ terms of a sequence $\\{a_{n}\\}$ is $S_{n}=3n^{2}-2n+1$, then the general term of the sequence $a_{n}$ is ______.",
+   "answer": "{a_n}=\\begin{cases} 2, & n=1 \\\\ 6n-5, & n\\geq 2 \\end{cases}",
+   "origin": "0117-sn120-generator-20261123t1600z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:2630",
+   "source": "gen",
+   "problem": "If $\\omega$ is a faithful normal state on a von Neumann algebra $R$ and there are projection operators $P_1, P_2, \\ldots \\in R$ such that $\\omega(P_n) \\rightarrow 0$ as $n \\rightarrow \\infty$, does this imply that the $P_n$ converge to $0$ in the strong operator topology? Assume $R$ admits a separating vector and the faithful normal states are induced by such vectors.",
+   "answer": "Yes",
+   "origin": "0080-sn120-generator-20261121t1600z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4586",
+   "source": "gen",
+   "problem": "In an isosceles triangle \\(ABC\\) with \\(AB = BC\\), an interior point \\(O\\) has distances to sides \\(AB\\), \\(BC\\), and \\(AC\\) of 2, 3, and 5 respectively. If the sum of the height measurements of triangle \\(ABC\\) is 30, calculate the measure of the height relative to \\(BC\\).",
+   "answer": "\\dfrac{15}{2}",
+   "origin": "0106-sn120-generator-20261122t1200z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:7216",
+   "source": "dapo",
+   "problem": "An integer is called parity-monotonic if its decimal representation $a_{1}a_{2}a_{3}\\cdots a_{k}$ satisfies $a_{i}<a_{i+1}$ if $a_{i}$ is odd, and $a_{i}>a_{i+1}$ if $a_{i}$ is even. How many four-digit parity-monotonic integers are there?",
+   "answer": "640",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:7183",
+   "source": "gen",
+   "problem": "What is the least surface area of a box that can contain 24 cylindrical candies, each with a diameter of 1 and height of 1? The box should be constructible out of paper.",
+   "answer": "30+12\\sqrt3",
+   "origin": "0127-sn120-generator-20261124t0000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:13054",
+   "source": "dapo",
+   "problem": "Example 4.10. Solve the differential equation:\n\n$$\ny^{\\prime}+y \\cdot \\tan x=\\cos ^{2} x\n$$",
+   "answer": "\\cosx(\\sinx+C)",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dmath:7",
+   "source": "dmath",
+   "problem": "Determine whether the following implication is true or false: For a sequence \\(\\{a_n\\}\\) of positive operators in \\(B(H)\\), if \\(\\|a_n-a\\| \\to 0\\), then \\(\\|a_n^{\\frac{1}{2}}-a^{\\frac{1}{2}}\\| \\to 0\\).",
+   "answer": "True",
+   "origin": "0016-zwhe99-deepmath-103k-5cf055d1.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:12053",
+   "source": "dapo",
+   "problem": "13. (BUL) ${ }^{\\mathrm{IMO} 6}$ Determine the least possible value of $f(1998)$, where $f$ is a function from the set $\\mathbb{N}$ of positive integers into itself such that for all $m, n \\in \\mathbb{N}$,  $$ f\\left(n^{2} f(m)\\right)=m[f(n)]^{2} $$",
+   "answer": "120",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:281",
+   "source": "gen",
+   "problem": "B1. For the linear function $f$, the following holds:\n\na) If its slope is increased by 1 and the y-intercept by 2, its value at some $x_{0}$ increases by 5.\n\nb) If this $x_{0}$ is decreased by 2, the function $f$ has six times the value at $x_{0}$.\n\nc) The graph of the function $f$ passes through the point $A(4,-3)$.\n\nWrite the appropriate relationships and calculate the formula for $f(x)$ and the value of $x_{0}$.",
+   "answer": "f(x)=-5x+17x_0=3",
+   "origin": "0027-sn120-generator-20261120t0400z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:10297",
+   "source": "dapo",
+   "problem": "fantasticbobob is proctoring a room for the SiSiEyMB with $841$ seats arranged in $29$ rows and $29$ columns. The contestants sit down, take part 1 of the contest, go outside for a break, and come back to take part 2 of the contest. fantasticbobob sits among the contestants during part 1, also goes outside during the break, but when he returns, he finds that his seat has been taken. Furthermore, each of the $840$ contestants now sit in a chair horizontally or vertically adjacent to their original chair. How many seats could fantasticbobob have started in?",
+   "answer": "421",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:418",
+   "source": "nmv2",
+   "problem": "Let \\(a, b, c\\) be positive numbers, not all equal, such that \\(a + b + c = 3\\). Find the best constant \\(k\\) such that\n\\[\n\\frac{a^4 + b^4 + c^4 - 3}{a^3 + b^3 + c^3 - 3} \\geq k.\n\\]",
+   "answer": "\\( 6\\sqrt{7} - 14 \\)",
+   "origin": "0001-nvidia-nemotron-math-v2-8e793210e175b6406c752a870f.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:108",
+   "source": "gen",
+   "problem": "## Task 3 - 240623\n\nThree motorcyclists, Rainer, J\u00fcrgen, and Frank, start from the same place in Karl-Marx-City at the same time; they drive on the same road in the direction of Leipzig.\n\nRainer covers a distance of 9 kilometers in every 10 minutes with his motorcycle, J\u00fcrgen drives 8 kilometers in every 10 minutes, and Frank only 6 kilometers.\n\nHow great are the distances between Rainer and J\u00fcrgen, between Rainer and Frank, and between J\u00fcrgen and Frank after one hour, if each driver has maintained their speed up to this point?",
+   "answer": "6",
+   "origin": "0027-sn120-generator-20261120t0400z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6118",
+   "source": "gen",
+   "problem": "Solve the equation $a^4 + b^4 - c^4 - d^4 = 2016$ for $a, b, c, d \\in \\mathbb{N}$.",
+   "answer": "(a,b,c,d)=(7,4,5,2)",
+   "origin": "0118-sn120-generator-20261123t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3281",
+   "source": "gen",
+   "problem": "How many digits does the number \\(2^{100}\\) have? What are its last three digits? (Give the answers without calculating the power directly or using logarithms!) If necessary, how could the power be quickly calculated?",
+   "answer": "376",
+   "origin": "0091-sn120-generator-20261122t0000z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:5279",
+   "source": "gen",
+   "problem": "How many permutations of the string \"AAABBBCCC\" are there such that no two A's, B's, or C's are adjacent?",
+   "answer": "174",
+   "origin": "0111-sn120-generator-20261122t1600z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:2840",
+   "source": "gen",
+   "problem": "Consider the group action of $GL(m,k)\\times GL(n,k)$ on the set $M(m\\times n, k)$ defined by $(g_1,g_2)\\circ x = g_1 x g_2^{-1}$. Is it true that for any two matrices $x$ and $y$ of the same rank, there exist matrices $g_1 \\in GL(m,k)$ and $g_2 \\in GL(n,k)$ such that $g_1 x g_2^{-1} = y$?",
+   "answer": "Yes",
+   "origin": "0080-sn120-generator-20261121t1600z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dmath:242",
+   "source": "dmath",
+   "problem": "Determine whether the Sorgenfrey Line is monotonically monolithic.",
+   "answer": "No",
+   "origin": "0016-zwhe99-deepmath-103k-5cf055d1.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6905",
+   "source": "gen",
+   "problem": "Find all positive real numbers \\( a \\) such that for all positive real numbers \\( t_1, t_2, t_3, t_4 \\) with \\( t_1 t_2 t_3 t_4 = a^4 \\), the inequality \n\\[ \\frac{1}{\\sqrt{1+t_1}} + \\frac{1}{\\sqrt{1+t_2}} + \\frac{1}{\\sqrt{1+t_3}} + \\frac{1}{\\sqrt{1+t_4}} \\leq \\frac{4}{\\sqrt{1+a}} \\]\nholds.",
+   "answer": "\\;0<a\\le\\frac{7}{9}\\;",
+   "origin": "0122-sn120-generator-20261123t2000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:739",
+   "source": "nmv2",
+   "problem": "For which integers $ n>1$ and real numbers $ r$ does the curve $ y=x^{n}+rx$ contain the vertices of a rectangle?",
+   "answer": "\\( n \\) is odd and \\( r < -\\frac{2\\sqrt{n}}{n-1} \\)",
+   "origin": "0018-nvidia-nemotron-math-v2-8e793210.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dmath:109",
+   "source": "dmath",
+   "problem": "Let $D$ be a finite central division algebra over its center $Z$. Consider a maximum subfield $F$ of $D$, meaning there is no larger subfield $G$ of $D$ such that $G$ properly includes $F$. Is the dimension of $F$ over $Z$ an invariant, i.e., is $\\dim_Z F$ the same for all maximum subfields of $D$?",
+   "answer": "Yes",
+   "origin": "0016-zwhe99-deepmath-103k-5cf055d1.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:294",
+   "source": "nmv2",
+   "problem": "Triangle $ABC$ has side lengths $AB=15$, $BC=13$, and $AC=14$. A semicircle is inscribed in $\\triangle ABC$ with its base on $\\overline{AC}$ and center $D$. Another semicircle is tangent to $\\overline{AB}$, $\\overline{BC}$, and the first semicircle with its base parallel to $\\overline{AC}$. This sequence is continued infinitely. The sum of the perimeters of the semicircles can be expressed as $a+b\\pi$ for positive integers $a$ and $b$. Find $a+b$.",
+   "answer": "36",
+   "origin": "0001-nvidia-nemotron-math-v2-8e793210e175b6406c752a870f.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4464",
+   "source": "gen",
+   "problem": "Alexey has a device that measures the distance from all the vertices of a cube and the intersection points of the diagonals of the faces to a selected plane. He observed that there are only two different numbers among all the measurements, with the smallest being $2$. What is the edge length of the cube?",
+   "answer": "8",
+   "origin": "0104-sn120-generator-20261122t1200z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "math:7085",
+   "source": "math",
+   "problem": "Let $ABC$ be a triangle.  There exists a positive real number $k$, such that if the altitudes of triangle $ABC$ are extended past $A$, $B$, and $C$, to $A'$, $B'$, and $C'$, as shown, such that $AA' = kBC$, $BB' = kAC$, and $CC' = kAB$, then triangle $A'B'C'$ is equilateral.\n\n[asy]\nunitsize(0.6 cm);\n\npair[] A, B, C;\npair D, E, F;\n\nA[0] = (2,4);\nB[0] = (0,1);\nC[0] = (5,0);\nD = (A[0] + reflect(B[0],C[0])*(A[0]))/2;\nE = (B[0] + reflect(C[0],A[0])*(B[0]))/2;\nF = (C[0] + reflect(A[0],B[0])*(C[0]))/2;\nA[1] = A[0] + (1/sqrt(3))*(rotate(90)*(C[0] - B[0]));\nB[1] = B[0] + (1/sqrt(3))*(rotate(90)*(A[0] - C[0]));\nC[1] = C[0] + (1/sqrt(3))*(rotate(90)*(B[0] - A[0]));\n\ndraw(A[0]--B[0]--C[0]--cycle);\ndraw(A[1]--D);\ndraw(B[1]--E);\ndraw(C[1]--F);\n\nlabel(\"$A$\", A[0], NW);\ndot(\"$A'$\", A[1], N);\nlabel(\"$B$\", B[0], S);\ndot(\"$B'$\", B[1], SW);\nlabel(\"$C$\", C[0], S);\ndot(\"$C'$\", C[1], SE);\n[/asy]\n\nFind $k$.",
+   "answer": "\\frac{1}{\\sqrt{3}}",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:125",
+   "source": "gen",
+   "problem": "For \\( A, B > 0 \\), determine the range of \\( X \\) such that \\(\\left(\\frac{A^X + B^X}{2}\\right)^{1/X} \\geq (AB)^{1/2}\\).",
+   "answer": "\\( X > 0 \\)",
+   "origin": "0030-sn120-generator-20261120t0400z-cc-by-4-0-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:4062",
+   "source": "dapo",
+   "problem": "Evaluate the double series\n$$\n\\sum_{j=0}^{\\infty} \\sum_{k=0}^{\\infty} 2^{-3 k-j-(k+n)^{2}}\n$$The answer is in the form \\frac{m}{n}, where gcd(m, n) = 1. Please provide the value of m + n.",
+   "answer": "7",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3899",
+   "source": "gen",
+   "problem": "Does the Witten-Reshetikhin-Turaev invariant detect the hyperelliptic involution on a genus 2 surface? Specifically, if $-I \\in \\mathrm{Mod}(\\Sigma_2)$ is the hyperelliptic involution on the genus 2 surface, is there any $U \\in \\mathrm{Mod}(\\Sigma_2)$ for which $Z(M_U) \\neq Z(M_{-U})$?",
+   "answer": "Yes",
+   "origin": "0096-sn120-generator-20261122t0400z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "math:4523",
+   "source": "math",
+   "problem": "Let $f(n)$ be the integer closest to $\\sqrt[4]{n}.$ Find $\\sum_{k=1}^{1995}\\frac 1{f(k)}.$",
+   "answer": "400",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:2253",
+   "source": "gen",
+   "problem": "Suppose the total population of hominids, $N(t)$, consists of a population of Neanderthals, $x(t)$, and humans, $y(t)$, such that $N(t) = x(t) + y(t)$. The total population satisfies the logistic equation: \n\\[ \\frac{dN}{dt} = rN\\left(1 - \\frac{N}{K}\\right) - \\beta N, \\]\nwhere $K$ is the total carrying capacity for all hominids combined and $\\beta$ is their mortality rate. Assume $r > \\beta > 0$. \n\nWrite down two coupled differential equations for $x(t)$ and $y(t)$ in the form:\n\\[ \\frac{dx}{dt} = x(F(x,y) - \\beta), \\]\n\\[ \\frac{dy}{dt} = y(F(x,y) - \\beta), \\]\nwhere $F(x,y)$ is the same in both equations.",
+   "answer": "\\( F(x,y) = r\\left(1 - \\frac{x+y}{K}\\right) \\)",
+   "origin": "0068-sn120-generator-20261121t0400z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:11315",
+   "source": "dapo",
+   "problem": "In a party of $2020$ people, some pairs of people are friends. We define a person's popularity as the size of the largest group of people in the party containing them such that every pair of people in that group are friends. A person has a popularity number of $1$ if they have no friends. What is the largest possible number of distinct popularities in the party?",
+   "answer": "1010",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6471",
+   "source": "gen",
+   "problem": "Determine the values of $x$ for which the series \\(\\sum_{n=2}^\\infty \\Bigg|\\frac{x^n}{n(\\log n)^2}\\Bigg|\\) converges. Analyze the limit obtained from the Ratio Test:\n\\[ \\lim_{n\\to\\infty}(x)\\Bigg(\\frac{2\\log n + (\\log n)^2}{2\\log(n+1)+\\big(\\log(n+1)\\big)^2}\\Bigg) \\] to find the convergence region of the series.",
+   "answer": "[-1, 1]",
+   "origin": "0120-sn120-generator-20261123t1600z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:532",
+   "source": "gen",
+   "problem": "Each block on the grid shown in the figure is 1 unit by 1 unit. Suppose we wish to walk from $A$ to $B$ via an 8 unit path, but we must stay on the grid \u2014 no cutting across blocks. How many different paths can we take? Assume the grid is 6 units wide and 5 units tall.",
+   "answer": "56",
+   "origin": "0033-sn120-generator-20261120t0800z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3330",
+   "source": "gen",
+   "problem": "Find two such common fractions - one with a denominator of 8, the other with a denominator of 13 - so that they are not equal, but the difference between the larger and the smaller of them is as small as possible.\n\n#",
+   "answer": "\\frac{3}{8},\\frac{5}{13}",
+   "origin": "0087-sn120-generator-20261122t0000z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:484",
+   "source": "gen",
+   "problem": "How many ways are there to arrange in a row 6 red balls, 6 yellow balls, and 2 blue balls such that there are no adjacent red balls and no adjacent blue balls?",
+   "answer": "2156",
+   "origin": "0036-sn120-generator-20261120t0800z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3122",
+   "source": "gen",
+   "problem": "The Megatek Corporation is displaying its distribution of employees by department in a circle graph. The size of each sector of the graph represents a department and is proportional to the percentage of total employees in that department. The following information is given about the departments and their respective angles in the circle graph:\n\n- Manufacturing department takes up 54\u00b0 of the circle,\n- HR department takes up twice the angle of the manufacturing department,\n- Sales department takes up half the angle of the HR department,\n- R&D department takes up the remaining angle of the circle.\n\nUsing the given information, determine the percentage of Megatek employees in each department.",
+   "answer": "40\\%",
+   "origin": "0081-sn120-generator-20261121t2000z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4412",
+   "source": "gen",
+   "problem": "Given a weighted \\( n \\times n \\) matrix, place \\( n \\) non-attacking rooks such that the sum of the values of the squares they occupy is minimal.",
+   "answer": "\\displaystyle \\min_{\\sigma\\in S_n}\\;\\sum_{i=1}^{n} a_{i,\\sigma(i)}",
+   "origin": "0106-sn120-generator-20261122t1200z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:5390",
+   "source": "gen",
+   "problem": "Find all functions \\( f: \\mathbb{R}^{+} \\rightarrow \\mathbb{R}^{+} \\) such that\n\\[ f(x + f(y + xy)) = (y + 1) f(x + 1) - 1 \\]\nfor all \\( x, y \\in \\mathbb{R}^+ \\).\n(Note: \\(\\mathbb{R}^+\\) denotes the set of positive real numbers.)",
+   "answer": "f(x)=x",
+   "origin": "0113-sn120-generator-20261122t2000z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:1569",
+   "source": "gen",
+   "problem": "Let $G$ and $G'$ be two finite simple groups, and let $p$ be a prime divisor of both $|G|$ and $|G'|$. Suppose every Sylow $p$-subgroup of $G$ and $G'$ is a cyclic group of prime order $C_p$. If the number of Sylow $p$-subgroups of $G$ is equal to the number of Sylow $p$-subgroups of $G'$, is it true that $G \\cong G'$?",
+   "answer": "No",
+   "origin": "0057-sn120-generator-20261120t1600z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "math:7191",
+   "source": "math",
+   "problem": "Find $x.$\n\n[asy]\nunitsize(0.7 cm);\n\npair A, B, C, D, O;\n\nO = (0,0);\nA = 4*dir(160);\nB = 5*dir(160 + 180);\nC = 8*dir(20);\nD = 4*dir(20 + 180);\n\ndraw(A--B);\ndraw(C--D);\ndraw(A--C);\ndraw(B--D);\n\nlabel(\"$4$\", (A + O)/2, SW);\nlabel(\"$10$\", (C + O)/2, SE);\nlabel(\"$4$\", (D + O)/2, NW);\nlabel(\"$5$\", (B + O)/2, NE);\nlabel(\"$8$\", (B + D)/2, S);\nlabel(\"$x$\", (A + C)/2, N);\nlabel(\"$A$\", A, W);\nlabel(\"$B$\", B, E);\nlabel(\"$C$\", C, E);\nlabel(\"$D$\", D, W);\nlabel(\"$O$\", O, N);\n[/asy]",
+   "answer": "9 \\sqrt{2}",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:1668",
+   "source": "gen",
+   "problem": "Alan writes down a 23-element subset \\( T \\) of \\( S = \\{1, 2, \\dots, 2000\\} \\). Bernard tries to guess \\( T \\) by asking questions where he specifies a subset \\( R \\) of \\( S \\), and Alan responds whether \\( T \\) is a subset of \\( R \\). What is the minimum number of questions Bernard must ask to determine \\( T \\) with certainty?",
+   "answer": "178",
+   "origin": "0053-sn120-generator-20261120t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:2786",
+   "source": "gen",
+   "problem": "Determine whether every field extension of degree 2018 is primitive. That is, for a field extension $L/K$ with $[L:K]=2018$, does there exist an element $\\alpha \\in L$ such that $L=K(\\alpha)$? Answer true or false.",
+   "answer": "True",
+   "origin": "0080-sn120-generator-20261121t1600z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:5981",
+   "source": "dapo",
+   "problem": "In the representation of numbers A and B as decimal fractions, the lengths of their minimal periods are equal to 6 and 12, respectively. What might the length of the minimal period in the similar representation of $A + B$ be? Find all answers and provide the sum of these possible lengths.",
+   "answer": "16",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:4072",
+   "source": "dapo",
+   "problem": "\u6c42\u6700\u5927\u7684\u5b9e\u6570 C\uff0c\u4f7f\u5f97\u4e0d\u7b49\u5f0f\\left(\\ds{k=1}{100}\\df{1}{x_k}\\right)\\left(\\ds{k=1}{100}(x_k^3+2x_k)\\right)-\\left(\\ds{k=1}{100}\\sqrt{x_k^2+1}\\right)^2\\geq C\u5bf9\u4efb\u610f\u4e24\u4e24\u4e0d\u540c\u7684\u6b63\u6574\u6570 x_1, x_2, \\cdots, x_{100} \u6210\u7acb.",
+   "answer": "33340000",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "polaris:99",
+   "source": "polaris",
+   "problem": "On the segment \\( AB \\), point \\( C \\) is taken, and segments \\( AB \\) and \\( CB \\) serve as diameters of circles. Chord \\( AM \\) touches the smaller circle at point \\( D \\). Line \\( BD \\) intersects the larger circle at point \\( N \\). Given that \\( \\angle DAB = \\boldsymbol{\\alpha} \\) and \\( AB = 2R \\), find the area of quadrilateral \\( ABMN \\).",
+   "answer": "R^2\\cos\\alpha(1+\\sin\\alpha)",
+   "origin": "0017-polaris-project-polaris-dataset-53k-296f8e34.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6544",
+   "source": "gen",
+   "problem": "Determine whether the set of all $n \\times n$ symmetric copositive matrices, defined by the condition $x^T A x \\geq 0$ for all $x \\in \\mathbb{R}^n$ and $x \\geq 0$, is convex.",
+   "answer": "Yes",
+   "origin": "0124-sn120-generator-20261123t2000z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "math:5502",
+   "source": "math",
+   "problem": "Find $1_6 + 2_6 + 3_6 + \\cdots + 45_6$. Express your answer in base $6$.",
+   "answer": "2003",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:98",
+   "source": "nmv2",
+   "problem": "Let \\(a, b, c, d\\) be positive real numbers satisfying \\(abcd = 4\\) and \\(a^2 + b^2 + c^2 + d^2 = 10\\). Find the possible maximum value of \\(ab + bc + cd + da\\).",
+   "answer": "\\(\\sqrt{82}\\)",
+   "origin": "0001-nvidia-nemotron-math-v2-8e793210e175b6406c752a870f.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:10780",
+   "source": "dapo",
+   "problem": "Five congruent circles have centers at the vertices of a regular pentagon so that each of the circles is tangent to its two neighbors. A sixth circle (shaded in the diagram below) congruent to the other fi\fve is placed tangent to two of the \ffive. If this sixth circle is allowed to roll without slipping around the exterior of the \ffigure formed by the other fi\fve circles, then it will turn through an angle of $k$ degrees before it returns to its starting position. Find $k$.",
+   "answer": "1320",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:7355",
+   "source": "gen",
+   "problem": "Suppose there are functions $g,h:\\mathbb{R}^2\\rightarrow\\mathbb{R}$ such that \\(\\dfrac{\\partial}{\\partial y}g(x,y)=\\dfrac{\\partial}{\\partial x}h(x,y)\\) for all $x,y\\in\\mathbb{R}$. Determine if there necessarily exists a function $f:\\mathbb{R}^2\\rightarrow\\mathbb{R}$ such that \\(\\dfrac{\\partial}{\\partial x}f(x,y)=g(x,y)\\) and \\(\\dfrac{\\partial}{\\partial y}f(x,y)=h(x,y)\\) for all $x,y\\in\\mathbb{R}$. Provide a justification for your answer.",
+   "answer": "Yes",
+   "origin": "0129-sn120-generator-20261124t0000z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:8239",
+   "source": "gen",
+   "problem": "Let $p_1, p_2, \\ldots, p_k$ be distinct prime numbers. Define $f(n, l)$ as the number of elements in the set $\\{n+1, n+2, \\ldots, n+l\\}$ that are divisible by at least one of the primes $p_1, p_2, \\ldots, p_k$. Determine if the following statement is true:\n\\[ \\sup_{n, m, l \\in \\mathbb{N}} |f(n, l) - f(m, l)| = O(k). \\]",
+   "answer": "True",
+   "origin": "0144-sn120-generator-20261124t1200z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:270",
+   "source": "gen",
+   "problem": "Let $f$ be a function from $\\{1,2, \\ldots, 22\\}$ to the positive integers such that $m n \\mid f(m)+f(n)$ for all $m, n \\in\\{1,2, \\ldots, 22\\}$. If $d$ is the number of positive divisors of $f(20)$, compute the minimum possible value of $d$.",
+   "answer": "2016",
+   "origin": "0027-sn120-generator-20261120t0400z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:329",
+   "source": "gen",
+   "problem": "Consider the complex numbers \\( z, z^2, z^3, z^4 \\) in that order. They form a cyclic quadrilateral for certain values of the argument of \\( z \\). Let \\( \\arg z = \\alpha \\), where \\( \\alpha \\) is measured in degrees. If \\( \\alpha \\) is an integer satisfying \\( 1 \\le \\alpha \\le 359 \\), how many such integer values of \\( \\alpha \\) result in a cyclic quadrilateral?",
+   "answer": "238",
+   "origin": "0035-sn120-generator-20261120t0800z-cc-by-4-0-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:700",
+   "source": "nmv2",
+   "problem": "In an acute scalene triangle, draw all the medians and altitudes. How many triangles are formed in the resulting figure?",
+   "answer": "70",
+   "origin": "0018-nvidia-nemotron-math-v2-8e793210.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6795",
+   "source": "gen",
+   "problem": "Solve the following inequality: $\\frac{x-2}{2}\u2265\\frac{7-x}{3}$.",
+   "answer": "x \\geq 4",
+   "origin": "0121-sn120-generator-20261123t2000z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6332",
+   "source": "gen",
+   "problem": "What is the maximum number of regions you can create using 2 equal-sized circles and 3 straight lines?",
+   "answer": "22",
+   "origin": "0118-sn120-generator-20261123t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:7461",
+   "source": "gen",
+   "problem": "The dominating graph $\\mathcal{D}(H)$ of a graph $H$ is defined as the graph whose vertices are all dominating sets of $H$, with an edge between two dominating sets if one can be obtained from the other by the addition or deletion of a single vertex of $H$. Let $C_n$ be a cycle on $n$ vertices ($n \\ge 3$). It is established that $\\mathcal{D}(C_n)$ has a Hamilton path if and only if $n \\not\\equiv 0 \\pmod k$ for a specific positive integer $k$. What is the exact value of $k$?",
+   "answer": "4",
+   "origin": "0131-sn120-generator-20261124t0400z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:5464",
+   "source": "gen",
+   "problem": "In the PokeMarket, a Pokeball costs 200 Pokedollars and a Potion costs 300 Pokedollars. How many different combinations of items can be bought with 12,000 Pokedollars?",
+   "answer": "21",
+   "origin": "0114-sn120-generator-20261122t2000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "math:6331",
+   "source": "math",
+   "problem": "How many square units are in the area of the pentagon shown here   with sides of length 15, 20, 27, 24 and 20 units?\n\n[asy]\npair a,b,c,d,e;\na=(0,0);\nb=(24,0);\nc=(24,27);\nd=(5.3,34);\ne=(0,20);\ndraw((0,0)--(24,0)--(24,27)--(5.3,34)--(0,20)--cycle);\ndraw((4.8,32.7)--(6.1,32.2)--(6.6,33.5));\nlabel(\"24\",(12,0),S);\nlabel(\"27\",(24,13.5),E);\nlabel(\"20\",(15,30.5),NE);\nlabel(\"15\",(2.6,27),NW);\nlabel(\"20\",(0,10),W);\ndraw((1.5,0)--(1.5,1.5)--(0,1.5));\ndraw((22.5,0)--(22.5,1.5)--(24,1.5));\n[/asy]",
+   "answer": "714",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:5744",
+   "source": "dapo",
+   "problem": "\u5bf9\u4e00\u5207\u6620\u5c04 f:\\{0,1,2,\\cdots,99\\}\\rightarrow\\{0,1,2,\\cdots,99\\}\uff0c\u6c42\u4e0b\u5f0f\u7684\u6700\u5c0f\u53ef\u80fd\u503c\uff1aS=\\ds{x=0}{99}|f(f(x))-((x+1) \\text{mod} 100)|.\u8fd9\u91cc\u7684\u8bb0\u53f7 a \\text{mod} 100 \u8868\u793a\u6b63\u6574\u6570 a \u9664\u4ee5 100 \u6240\u5f97\u7684\u4f59\u6570.\uff08\u8463\u5b50\u8d85\u3001\u5434\u8301\u4f9b\u9898\uff09",
+   "answer": "1",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:12611",
+   "source": "dapo",
+   "problem": "# Task No. 8.1\n\n## Condition:\n\nPostman Pechkin thinks that his watch is 10 minutes slow, but in reality, it is 20 minutes fast. He agreed with Uncle Fyodor to meet at the post office at $12:00$, and then called and said that he wouldn't make it on time and would be 17 minutes late. At what time will Pechkin actually arrive for the meeting?",
+   "answer": "11:47",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:598",
+   "source": "nmv2",
+   "problem": "In a convex quadrilateral $ABCD$, the angles $\\angle A$ and $\\angle C$ are equal, and the bisector of $\\angle B$ passes through the midpoint of the side $CD$. Given that $CD = 3AD$, calculate the ratio $\\frac{AB}{BC}$.",
+   "answer": "\\(\\frac{5}{3}\\)",
+   "origin": "0001-nvidia-nemotron-math-v2-8e793210e175b6406c752a870f.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:13945",
+   "source": "dapo",
+   "problem": "Triangle  $ABC$  has circumcircle  $\\Omega$ . Chord  $XY$  of  $\\Omega$  intersects segment  $AC$  at point  $E$  and segment  $AB$  at point  $F$  such that  $E$  lies between  $X$  and  $F$ . Suppose that  $A$  bisects arc  $\\widehat{XY}$ . Given that  $EC = 7, FB = 10, AF = 8$ , and  $YF - XE = 2$ , find the perimeter of triangle  $ABC$ .",
+   "answer": "51",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6174",
+   "source": "gen",
+   "problem": "Find the number of solutions of the matricial system $(*)$ $ABA=AB+BA-I_3$, $A^3=A$, where $A,B\\in M_3(\\mathbb{Z}/6\\mathbb{Z})$.",
+   "answer": "22",
+   "origin": "0118-sn120-generator-20261123t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "polaris:281",
+   "source": "polaris",
+   "problem": "4.1. A train of length $L=600$ m, moving by inertia, enters a hill with an angle of inclination $\\alpha=30^{\\circ}$ and stops when exactly a quarter of the train is on the hill. What was the initial speed of the train $V$ (in km/h)? Provide the nearest whole number to the calculated speed. Neglect friction and assume the acceleration due to gravity is $g=10 \\mathrm{m} /$ sec $^{2}$.",
+   "answer": "49",
+   "origin": "0017-polaris-project-polaris-dataset-53k-296f8e34.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:831",
+   "source": "gen",
+   "problem": "14th APMO 2002 Problem 3 ABC is an equilateral triangle. M is the midpoint of AC and N is the midpoint of AB. P lies on the segment MC, and Q lies on the segment NB. R is the orthocenter of ABP and S is the orthocenter of ACQ. The lines BP and CQ meet at T. Find all possible values for angle BCQ such that RST is equilateral.",
+   "answer": "15",
+   "origin": "0033-sn120-generator-20261120t0800z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4829",
+   "source": "gen",
+   "problem": "Find the best (minimum) constant \\( k \\) such that \\( F_3(k,3) \\leq 0 \\) holds for all \\( x_1, x_2, x_3 \\geq 0 \\) satisfying \\( x_1^2 + x_2^2 + x_3^2 \\leq 3 \\).",
+   "answer": "3",
+   "origin": "0104-sn120-generator-20261122t1200z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:444",
+   "source": "gen",
+   "problem": "Square ABCD is inscribed in a circle. Point X is on the minor arc AC such that the area of triangle XDC is 993 and the area of triangle XAB is 1. Find the sum of the areas of triangles XAD and XBC.",
+   "answer": "992",
+   "origin": "0034-sn120-generator-20261120t0800z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:12295",
+   "source": "dapo",
+   "problem": "## Problem B1\n\nA 98 x 98 chess board has the squares colored alternately black and white in the usual way. A move consists of selecting a rectangular subset of the squares (with boundary parallel to the sides of the board) and changing their color. What is the smallest number of moves required to make all the squares black?",
+   "answer": "98",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:5135",
+   "source": "gen",
+   "problem": "In rectangle \\(ABCD\\), point \\(E\\) is chosen in the interior of \\(AD\\) and point \\(F\\) in the interior of \\(BC\\). Let \\(AF\\) and \\(BE\\) meet at \\(G\\), and \\(CE\\) and \\(DF\\) at \\(H\\). The areas of the regions are known as follows: area of \\(\\triangle AGB\\) is 9, area of \\(\\triangle BGF\\) is 16, area of \\(\\triangle CHF\\) is 11, and area of \\(\\triangle CHD\\) is 15. Find the area of quadrilateral \\(EGFH\\).",
+   "answer": "24",
+   "origin": "0110-sn120-generator-20261122t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:630",
+   "source": "nmv2",
+   "problem": "Given the fraction $\\frac{503}{2022}$, find the resulting fraction after Alina's transformation. Alina's transformation involves finding the minimum preperiod of the fraction, then taking the number that makes up the period and rearranging the last digit to the beginning of the number.",
+   "answer": "\\(\\frac{2779}{10110}\\)",
+   "origin": "0001-nvidia-nemotron-math-v2-8e793210e175b6406c752a870f.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3422",
+   "source": "gen",
+   "problem": "Consider two sets $X$ and $Y$ that partition the real numbers. Suppose that both sets are dense in every non-empty sub-interval of $\\mathbb{R}$. Is it possible to construct an example where the following limits are both greater than zero but neither equal to $1/2$?\n\n$$\\lim\\limits_{t\\to\\infty}\\frac{\\lambda(X\\cap [-t,t])}{2t}$$ and $$\\lim\\limits_{t\\to\\infty}\\frac{\\lambda(Y\\cap [-t,t])}{2t}$$",
+   "answer": "Yes",
+   "origin": "0091-sn120-generator-20261122t0000z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "polaris:1",
+   "source": "polaris",
+   "problem": "Jamie, a sports broadcaster, is preparing for a live basketball game commentary. To make the commentary more engaging, Jamie relies on video clips edited by Alex, the video editor. Alex has prepared 5 highlights for the first quarter, 7 for the second quarter, 4 for the third quarter, and 6 for the fourth quarter. During the game, Jamie plans to show 3 highlights in the first quarter, 2 in the second, 3 in the third, and the remaining in the fourth quarter. How many highlights will Jamie show in the fourth quarter?",
+   "answer": "14",
+   "origin": "0014-polaris-project-polaris-dataset-53k-296f8e34.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:12596",
+   "source": "dapo",
+   "problem": "428. Someone bought a horse and after some time sold it for 24 pistoles. In this sale, he lost as many percent as the horse cost him. The question is: for what amount did he buy it?",
+   "answer": "x_{1}=40,x_{2}=60",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dmath:287",
+   "source": "dmath",
+   "problem": "Determine whether the spectral radius formula holds for normal elements in a $C^*$-algebra.",
+   "answer": "Yes",
+   "origin": "0016-zwhe99-deepmath-103k-5cf055d1.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "crys:10",
+   "source": "crys",
+   "problem": "A regular hexagon $P R O F I T$ has area 1. Every minute, greedy George places the largest possible equilateral triangle that does not overlap with other already-placed triangles in the hexagon, with ties broken arbitrarily. How many triangles would George need to cover at least $90 \\%$ of the hexagon's area?",
+   "answer": "46",
+   "origin": "0002-ycchen-crystal-math-preview-03fc77140fc0fe9f9f9fb3.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:5726",
+   "source": "gen",
+   "problem": "A square grid of 16 dots contains the corners of nine \\( 1 \\times 1 \\) squares, four \\( 2 \\times 2 \\) squares, and one \\( 3 \\times 3 \\) square, for a total of 14 squares whose sides are parallel to the sides of the grid. What is the smallest possible number of dots you can remove so that, after removing those dots, each of the 14 squares is missing at least one corner? Justify your answer by showing both that the number of dots you claim is sufficient and by explaining why no smaller number of dots will work.",
+   "answer": "4",
+   "origin": "0113-sn120-generator-20261122t2000z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:51",
+   "source": "gen",
+   "problem": "Let $S$ be a Boolean topos and $f : E \\rightarrow S$ be a hyperconnected geometric morphism. For $s$ in $S$ and $x$ in $E$, let $\\pi : f^* s \\times x \\rightarrow x$ be the projection in $E$. If $u \\rightarrow f^* s \\times x$ is a complemented subobject, is the image of $u$ along $\\pi$ a complemented subobject of $x$?",
+   "answer": "Yes",
+   "origin": "0032-sn120-generator-20261120t0400z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:4156",
+   "source": "dapo",
+   "problem": "Three planets orbit a star circularly in the same plane. Each moves in the same direction and moves at constant speed. Their periods are $60, 84$, and $140$ years. The three planets and the star are currently collinear . What is the fewest number of years from now that they will all be collinear again?",
+   "answer": "105",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:13645",
+   "source": "dapo",
+   "problem": "3. On each of the lines $x=2$ and $x=9$, there are 400 points with ordinates $1,2,3, \\ldots, 400$. In how many ways can three points be chosen from the 800 marked points so that they form the vertices of a right triangle?",
+   "answer": "321372",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:5366",
+   "source": "gen",
+   "problem": "Given the knots vector $U=\\{0, 0, 0, 0, 1/5, 1/4, 1/3, 1/2, 1, 1, 1, 1\\}$ and the degree of the basis function $p=3$, find the maximal value point of the B-spline basis function $N_{3,3}(u)$.",
+   "answer": "\\( \\frac{1}{73} \\left(23-3 \\sqrt{2}\\right) \\)",
+   "origin": "0115-sn120-generator-20261122t2000z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:5117",
+   "source": "gen",
+   "problem": "What is the area that is swept out by a regular hexagon of side length $1$ as it rotates $30^\\circ$ about its center?",
+   "answer": "\\displaystyle \\frac{\\pi}{2}+6\\sqrt{3}-9",
+   "origin": "0110-sn120-generator-20261122t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:2698",
+   "source": "gen",
+   "problem": "Solve the system of equations:\n\\[ xy - z = 15, \\]\n\\[ xz - y = 0, \\]\n\\[ yz - x = 0. \\]\nDoes the observation that if two equations are interchangeable but the third is not, then at least the absolute values of two of the three variables are equal, hold true?",
+   "answer": "(x,y,z)=(4,4,1),\\;(-4,-4,1),\\;(0,0,-15)",
+   "origin": "0078-sn120-generator-20261121t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:453",
+   "source": "nmv2",
+   "problem": "Given the function \\( f \\) such that \\( f(x + f(x + 1)) = x + 3 \\) and \\( f(2) = 0 \\), find the value of \\( f(1452) \\).",
+   "answer": "899",
+   "origin": "0001-nvidia-nemotron-math-v2-8e793210e175b6406c752a870f.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:982",
+   "source": "gen",
+   "problem": "Given the differential equation \\( y'' + 4y = \\sin x \\) with the general solution \\( y = c_3 \\cos 2x + c_4 \\sin 2x + \\frac{\\sin x}{3} \\), how can the coefficients \\( c_3 \\) and \\( c_4 \\) be determined using the given initial conditions?",
+   "answer": "c_{3}=y(0),\\qquad c_{4}= \\dfrac{y'(0)-\\tfrac13}{2}",
+   "origin": "0041-sn120-generator-20261121t0000z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6632",
+   "source": "gen",
+   "problem": "[ Properties and characteristics of an isosceles triangle. ]\n\nIn triangle $A B C$, angle bisectors are drawn from vertices $A$ and $B$, and a median is drawn from vertex $C$. It turns out that the points of their pairwise intersections form a right isosceles triangle. Find the angles of triangle $A B C$.",
+   "answer": "90,60,30",
+   "origin": "0121-sn120-generator-20261123t2000z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:8618",
+   "source": "dapo",
+   "problem": "Find the sum of all 4-digit numbers using the digits \\(2, 3, 4, 5, 6\\) without repeating any digit.",
+   "answer": "533280",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:1090",
+   "source": "gen",
+   "problem": "Consider a regular $2024$-sided polygon. We define a line as suitable if it intersects the interior of this polygon.  Draw $n$ distinct suitable lines, which divide the polygon into several smaller polygons. Determine the minimum value of $n$ such that at least one of the smaller polygons has either $3$ or $4$ sides.",
+   "answer": "2020",
+   "origin": "0046-sn120-generator-20261120t1200z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:1045",
+   "source": "gen",
+   "problem": "The intermediate dimensions $\\dim_\\theta$ for $\\theta \\in (0,1)$ interpolate between the Hausdorff dimension $\\dim_H$ and the box dimension $\\dim_B$ by requiring covering sets to satisfy $\\text{diam}(U) \\leq (\\text{diam}(V))^\\theta$. Let $F$ be the limit set of an infinite conformal iterated function system, and let $E$ be the set of fixed points of the contractions in the system. What is the exact expression for the intermediate dimensions $\\dim_\\theta(F)$ of the limit set $F$, in terms of its Hausdorff dimension $\\dim_H(F)$ and the intermediate dimension $\\dim_\\theta(E)$ of the set of fixed points $E$?",
+   "answer": "\\max(\\dim_H(F), \\dim_\\theta(E))",
+   "origin": "0046-sn120-generator-20261120t1200z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4615",
+   "source": "gen",
+   "problem": "Let \\(ABC\\) be a triangle with \\(BC = 2007\\), \\(CA = 2008\\), and \\(AB = 2009\\). Let \\(\\omega\\) be an excircle of \\(\\triangle ABC\\) that touches the line segment \\(BC\\) at \\(D\\), and touches the extensions of lines \\(AC\\) and \\(AB\\) at \\(E\\) and \\(F\\), respectively. Let \\(O\\) be the center of \\(\\omega\\). Let \\(\\ell\\) be the line through \\(O\\) perpendicular to \\(AD\\). Let \\(\\ell\\) meet line \\(EF\\) at \\(G\\). Compute the length \\(DG\\).",
+   "answer": "2014024",
+   "origin": "0104-sn120-generator-20261122t1200z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:4005",
+   "source": "dapo",
+   "problem": "$24! = 620,448,401,733,239,439,360,000$ ends in four zeros, and $25!=15,511,210,043,330,985,984,000,000$ ends in six zeros. Thus, there is no integer $n$ such that  $n!$ ends in exactly five zeros. Let $S$ be the set of all $k$ such that for no integer n does $n!$ end in exactly $k$ zeros. If the numbers in $S$ are listed in increasing order, 5 will be the first number. Find the 100th number in that list.",
+   "answer": "504",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:203",
+   "source": "dapo",
+   "problem": "In the plane, there are $2020$ points, some of which are black and the rest are green. For every black point, the following condition holds: there are exactly two green points that are at a distance of $2020$ from that black point. Find the smallest possible number of green dots.",
+   "answer": "45",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:8379",
+   "source": "gen",
+   "problem": "Find the minimum value of \\( a \\) such that the following integral equation holds:\n\\[ \\int^{a}_{0}\\bigg\\lfloor \\tan^{-1}(\\sqrt{x})\\bigg\\rfloor dx = \\int^{a}_{0}\\bigg\\lfloor \\cot^{-1}(\\sqrt{x})\\bigg\\rfloor dx \\]\nwhere \\([ \\cdot ]\\) represents the greatest integer function.",
+   "answer": "\\( \\tan^2(1) + \\cot^2(1) \\)",
+   "origin": "0143-sn120-generator-20261124t1200z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:13921",
+   "source": "dapo",
+   "problem": "8. Given the function $f: \\mathbf{R} \\rightarrow \\mathbf{R}$ satisfies for any $x, y \\in \\mathbf{R}$,\n$$\nf\\left(x^{2}\\right)+f\\left(y^{2}\\right)=f^{2}(x+y)-2 x y .\n$$\n\nLet $S=\\sum_{n=-2020}^{2020} f(n)$. Then $S$ has $\\qquad$ possible values (answer with a number).",
+   "answer": "2041211",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6856",
+   "source": "gen",
+   "problem": "Initially, on a board the $n$-tuple $(0,0,...,0)$ is written ($n$ is a given positive integer). On a move, you can erase $a_k$ in $(a_1, a_2,..., a_n)$ and change it to $-(a_1+a_2+...+a_n+k)$. How many different sequences can you obtain?",
+   "answer": "(n+1)!",
+   "origin": "0122-sn120-generator-20261123t2000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:7697",
+   "source": "gen",
+   "problem": "Find the equation of the tangent line to the curve given by the equation f(x) = x^3 - 3x^2 + 5x - 8 at the point P(4, f(4)). What is the slope of the tangent line at this point?",
+   "answer": "29",
+   "origin": "0135-sn120-generator-20261124t0800z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:1149",
+   "source": "gen",
+   "problem": "Find the maximum possible number of diagonals of equal length in a convex hexagon.",
+   "answer": "7",
+   "origin": "0044-sn120-generator-20261120t1200z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3387",
+   "source": "gen",
+   "problem": "Suppose $f(z)$ is a holomorphic function such that $|f(z)| \\leq M|z|^k$ for some constant $M$ and all $z$ in the complex plane, except possibly at the origin. What can we conclude about the degree of the polynomial representing $f(z)$?",
+   "answer": "\\leq k",
+   "origin": "0091-sn120-generator-20261122t0000z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:10060",
+   "source": "dapo",
+   "problem": "\u82e5\u51fd\u6570 $f(x)=-\\frac{1}{2} x^{2}+\\frac{13}{2}$ \u5728\u533a\u95f4 $[a, b]$ \u4e0a\u7684\u6700\u5c0f\u503c\u4e3a $2 a$, \u6700\u5927\u503c\u4e3a $2 b$, \u6c42 $[a, b]$. \u6807\u51c6\u7b54\u6848\u683c\u5f0f\u4e3a$[a,b]=[m,n]$ \u6216 $\\Big[-a-\\sqrt{b},\\frac{c}{d}\\Big]$\uff0c\u8bf7\u63d0\u4f9b\u533a\u95f4 $[a, b]$ \u7684\u7aef\u70b9m+n+a+b+c+d\u548c\u3002",
+   "answer": "40",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6265",
+   "source": "gen",
+   "problem": "Suppose that 50 tickets are sold for a particular live music event but that there are only 48 seats available. Assume that each person does not show up, independently of the others, with probability 0.05. Evaluate (to 4 decimal places) the exact Binomial probability and the corresponding Poisson approximation probability that there will be enough seats for all the people who show up.",
+   "answer": "\\;P_{\\text{exact}} = 0.7206,\\qquad P_{\\text{Poisson}} = 0.7127\\;",
+   "origin": "0119-sn120-generator-20261123t1600z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:2543",
+   "source": "gen",
+   "problem": "Example 4. The three vertices of a triangle are $(0,0)$, $(2,3)$, and $(3,-2)$. When the triangle is translated, the translation path of $(0,0)$ is $\\mathrm{y}^{2}=2 \\mathrm{x}$. Find the translation paths of the other two points.",
+   "answer": "(y-3)^{2}=2(x-2) \\text{ and } (y+2)^{2}=2(x-3)",
+   "origin": "0077-sn120-generator-20261121t1600z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:8146",
+   "source": "dapo",
+   "problem": "\u6c42 1,2,\\cdots,2014 \u7684\u6392\u5217\u6570\u76ee\u7684\u6700\u5927\u503c\uff0c\u4f7f\u5f97\u5bf9\u4efb\u610f\u4e0d\u540c\u7684 a,b\\in\\{1,2,\\cdots,2014\\}\uff0c\u6700\u591a\u5728\u4e00\u4e2a\u6392\u5217\u4e2d\uff0cb \u6070\u4f4d\u4e8e a \u7684\u540e\u9762.",
+   "answer": "2014",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4954",
+   "source": "gen",
+   "problem": "Find the value of \\( m \\) such that the equation \\( \\cos 4x + 6 \\sin x \\cos x = m \\) has exactly two solutions in the interval \\( \\left[ 0, \\frac{\\pi}{4} \\right] \\).",
+   "answer": "\\( 2 \\le m < \\frac{17}{8} \\)",
+   "origin": "0110-sn120-generator-20261122t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3462",
+   "source": "gen",
+   "problem": "Is the product of $k$ pairwise distinct Galois radii of an integer $n$ always a $k$-quasi-Galois radius of $n$?",
+   "answer": "No",
+   "origin": "0091-sn120-generator-20261122t0000z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6506",
+   "source": "gen",
+   "problem": "A point $P$ moves such that the sum of the distances from $P$ to the coordinate axes is equal to the distance from $P$ to the point $(1, 1)$. Determine the equation of the locus of $P$.",
+   "answer": "|xy|+x+y=1",
+   "origin": "0122-sn120-generator-20261123t2000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:313",
+   "source": "gen",
+   "problem": "Task 3. Add a digit to the left and a digit to the right of the number 10 so that the resulting four-digit number is divisible by 9 and by 4.",
+   "answer": "8100,4104,9108",
+   "origin": "0027-sn120-generator-20261120t0400z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3906",
+   "source": "gen",
+   "problem": "Given a polynomial function of degree \\( n \\) with positive integer coefficients, how many real or complex values must be queried to determine the polynomial expression completely?",
+   "answer": "2",
+   "origin": "0093-sn120-generator-20261122t0400z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4541",
+   "source": "gen",
+   "problem": "Two pedestrians left at dawn. Each walked at a constant speed. One walked from point $A$ to point $B$, and the other walked from point $B$ to point $A$. They met at noon (exactly at 12 o'clock) and continued walking without stopping: one arrived at $B$ at 4 PM, while the other arrived at $A$ at 9 PM. At what time was dawn that day?",
+   "answer": "6",
+   "origin": "0102-sn120-generator-20261122t1200z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3571",
+   "source": "gen",
+   "problem": "What is the surface area of a 3-dimensional model formed by vertically cutting a cone in half and attaching the apexes of each half, if the uncut cone had a radius of 4 cm and a height of 3 cm?",
+   "answer": "36\\pi + 24\\ \\text{cm}^2",
+   "origin": "0093-sn120-generator-20261122t0400z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:5522",
+   "source": "gen",
+   "problem": "What is the smallest sum of digits that $5^n + 6^n + 2022^n$ can take, where $n$ is a positive integer?",
+   "answer": "8",
+   "origin": "0114-sn120-generator-20261122t2000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6557",
+   "source": "gen",
+   "problem": "Given an $n \\times n$ chessboard, find a natural number $n$ such that it is possible to color the cells with 2024 different colors, satisfying that for every triplet $(i, j, k)$ with $1 \\le i, j, k \\le n$, $i \\neq j$, $j \\neq k$, the color of the cell in row $i$ and column $j$ is different from the color of the cell in row $j$ and column $k$.",
+   "answer": "\\( n = 2024 \\)",
+   "origin": "0122-sn120-generator-20261123t2000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:1887",
+   "source": "dapo",
+   "problem": "A square is drawn in the Cartesian coordinate plane with vertices at $(2, 2)$, $(-2, 2)$, $(-2, -2)$, $(2, -2)$. A particle starts at $(0,0)$. Every second it moves with equal probability to one of the eight lattice points (points with integer coordinates) closest to its current position, independently of its previous moves. In other words, the probability is $\\frac{1}{8}$ that the particle will move from $(x, y)$ to each of $(x, y + 1)$, $(x + 1, y + 1)$, $(x + 1, y)$, $(x + 1, y - 1)$, $(x, y - 1)$, $(x - 1, y - 1)$, $(x - 1, y)$, or $(x - 1, y + 1)$. The particle will eventually hit the square for the first time, either at one of the $4$ corners of the square or at one of the $12$ lattice points in the interior of one of the sides of the square. The probability that it will hit at a corner rather than at an interior point of a side is $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. What is $m + n$?",
+   "answer": "39",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:5267",
+   "source": "gen",
+   "problem": "Find a pair of positive integers \\( (a, b) \\) such that \\( ab(a+b) \\) is not divisible by \\( 7 \\) and \\( (a+b)^7 - a^7 - b^7 \\) is divisible by \\( 7^7 \\).",
+   "answer": "(a,b)=(18,\\,1)",
+   "origin": "0110-sn120-generator-20261122t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:837",
+   "source": "gen",
+   "problem": "Let $d(n)$ denote the number of positive divisors of the positive integer $n$. Determine those numbers $n$ for which\n\n$$\nd\\left(n^{3}\\right)=5 \\cdot d(n)\n$$",
+   "answer": "p^{3}\\cdotq",
+   "origin": "0033-sn120-generator-20261120t0800z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4981",
+   "source": "gen",
+   "problem": "Given a parallelogram \\(ABCD\\) where \\(AB < AC < BC\\). Points \\(E\\) and \\(F\\) are chosen on the circumcircle \\(\\omega\\) of triangle \\(ABC\\) such that the tangents to \\(\\omega\\) at these points pass through \\(D\\). Moreover, segments \\(AD\\) and \\(CE\\) intersect. It is found that \\(\\angle ABF = \\angle DCE\\). Find the angle \\(\\angle ABC\\).",
+   "answer": "60",
+   "origin": "0109-sn120-generator-20261122t1600z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:1369",
+   "source": "gen",
+   "problem": "Let \\( a_1, a_2, \\cdots, a_{17} \\) be a permutation of \\( 1, 2, \\cdots, 17 \\), and satisfy \\( (a_1 - a_2)(a_2 - a_3) \\cdots (a_{16} - a_{17})(a_{17} - a_1) = n^{17} \\). Find the maximum value of the positive integer \\( n \\).",
+   "answer": "6",
+   "origin": "0044-sn120-generator-20261120t1200z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:13846",
+   "source": "dapo",
+   "problem": "18. (17 points) Let $a_{1}, a_{2}, \\cdots, a_{n}$ be a permutation of the integers 1, 2, $\\cdots, n$, and satisfy the following conditions:\n(1) $a_{1}=1$;\n(2) $\\left|a_{i}-a_{i+1}\\right| \\leqslant 2(i=1,2, \\cdots, n-1)$.\nLet the number of such permutations be $f(n)$. Find the remainder when $f(2010)$ is divided by 3.",
+   "answer": "1",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:1503",
+   "source": "gen",
+   "problem": "Consider the scaling limit of random quadrangulations decorated by a self-avoiding polygon. This limit converges to a Liouville quantum gravity (LQG) sphere decorated by an $\\text{SLE}_{\\kappa}$ loop. What is the exact value of the parameter $\\kappa$?",
+   "answer": "\\frac{8}{3}",
+   "origin": "0053-sn120-generator-20261120t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:38",
+   "source": "gen",
+   "problem": "In the fictional country of Mahishmati, there are  $50$  cities, including a capital city. Some pairs of cities are connected by two-way flights. Given a city  $A$ , an ordered list of cities  $C_1,\\ldots, C_{50}$  is called an *antitour* from  $A$  if\n\n\n- every city (including  $A$ ) appears in the list exactly once, and\n- for each  $k\\in \\{1,2,\\ldots, 50\\}$ , it is impossible to go from  $A$  to  $C_k$  by a sequence of exactly  $k$  (not necessarily distinct) flights.\n\nBaahubali notices that there is an antitour from  $A$  for any city  $A$ . Further, he can take a sequence of flights, starting from the capital and passing through each city exactly once. Find the least possible total number of antitours from the capital city.\n\n*Proposed by Sutanay Bhattacharya*",
+   "answer": "(25!)^2",
+   "origin": "0027-sn120-generator-20261120t0400z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:8162",
+   "source": "gen",
+   "problem": "A random decimal between 0 and 1 is selected and added to a sum. This process is repeated until the sum is greater than 7. What is the probability that the process was repeated 12 or 13 times?",
+   "answer": "\\displaystyle \\frac{24364411}{94348800}\\;\\approx\\;0.2582",
+   "origin": "0141-sn120-generator-20261124t1200z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:10350",
+   "source": "dapo",
+   "problem": "\u7ed9\u5b9a\u51f8 20 \u8fb9\u5f62 P. \u7528 P \u7684 17 \u6761\u5728\u5185\u90e8\u4e0d\u76f8\u4ea4\u7684\u5bf9\u89d2\u7ebf\u5c06 P \u5206\u5272\u6210 18 \u4e2a\u4e09\u89d2\u5f62\uff0c\u6240\u5f97\u56fe\u5f62\u79f0\u4e3a P \u7684\u4e00\u4e2a\u4e09\u89d2\u5256\u5206\u56fe. \u5bf9 P \u7684\u4efb\u610f\u4e00\u4e2a\u4e09\u89d2\u5256\u5206\u56fe T\uff0cP \u7684 20 \u6761\u8fb9\u4ee5\u53ca\u6dfb\u52a0\u7684 17 \u6761\u5bf9\u89d2\u7ebf\u5747\u79f0\u4e3a T \u7684\u8fb9. T \u7684\u4efb\u610f 10 \u6761\u4e24\u4e24\u65e0\u516c\u5171\u7aef\u70b9\u7684\u8fb9\u7684\u96c6\u5408\u79f0\u4e3a T \u7684\u4e00\u4e2a\u5b8c\u7f8e\u5339\u914d. \u5f53 T \u53d6\u904d P \u7684\u6240\u6709\u4e09\u89d2\u5256\u5206\u56fe\u65f6\uff0c\u6c42 T \u7684\u5b8c\u7f8e\u5339\u914d\u4e2a\u6570\u7684\u6700\u5927\u503c.",
+   "answer": "89",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "math:4779",
+   "source": "math",
+   "problem": "A box contains tiles, numbered 1, 2, 3,..., 49, 50. Only tiles which are marked with a number congruent to $2 \\pmod{5}$ are blue. One tile is chosen randomly from the box. What is the probability that the tile is blue?",
+   "answer": " \\frac{1}{5} ",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6587",
+   "source": "gen",
+   "problem": "Given non-negative real numbers \\(a\\) and \\(b\\) such that \\(\\sqrt{1+2a^2} + \\sqrt{1+2b^2} = 6\\), find the maximum value and the minimum value of the expression \\(P = a + b\\).",
+   "answer": "\\displaystyle\\min P=2\\sqrt3,\\qquad\\max P=4",
+   "origin": "0122-sn120-generator-20261123t2000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4127",
+   "source": "gen",
+   "problem": "Find a conformal mapping from the intersection of the regions $\\{z\\in \\mathbb{C}: |z-i|< \\sqrt2\\}$ and $\\{z\\in \\mathbb{C}: |z+i|>\\sqrt2\\}$ onto the open unit disk.",
+   "answer": "\\displaystyle f(z)=\\frac{z^{2}+1}{2z}",
+   "origin": "0100-sn120-generator-20261122t0800z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "crys:41",
+   "source": "crys",
+   "problem": "Call a set of positive integers good if there is a partition of it into two sets $S$ and $T$, such that there do not exist three elements $a, b, c \\in S$ such that $a^{b}=c$ and such that there do not exist three elements $a, b, c \\in T$ such that $a^{b}=c$ ( $a$ and $b$ need not be distinct). Find the smallest positive integer $n$ such that the set $\\{2,3,4, \\ldots, n\\}$ is not good.",
+   "answer": "65536",
+   "origin": "0002-ycchen-crystal-math-preview-03fc77140fc0fe9f9f9fb3.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4920",
+   "source": "gen",
+   "problem": "Find another method to evaluate the series $\\sum_{n=2}^{\\infty}\\frac{\\zeta(n)}{k^n}$.",
+   "answer": "\\(-\\frac{1}{k}\\left(\\gamma + \\Psi\\left(1 - \\frac{1}{k}\\right)\\right)\\)",
+   "origin": "0111-sn120-generator-20261122t1600z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6622",
+   "source": "gen",
+   "problem": "Determine the splitting type of a rank 2 vector bundle $\\mathcal{G}$ fitted in the exact sequence\n$$0 \\rightarrow \\mathcal{O}_{\\mathbb{P}^1} \\oplus \\mathcal{O}_{\\mathbb{P}^1}(-2) \\rightarrow \\mathcal{G}|_{\\mathbb{P}^1} \\rightarrow \\mathcal{O}_{p} \\oplus \\mathcal{O}_{q} \\rightarrow 0,$$\nwhere $p \\ne q$ are points of degree 1 in $\\mathbb{P}^1$. The candidates for the splitting type are (2, -2), (1, -1), or (0, 0).",
+   "answer": "(0,0)",
+   "origin": "0123-sn120-generator-20261123t2000z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:2414",
+   "source": "dapo",
+   "problem": "Let $ABC$ be a triangle with sides 3, 4, and 5, and $DEFG$ be a 6-by-7 rectangle. A segment is drawn to divide triangle $ABC$ into a triangle $U_1$ and a trapezoid $V_1$ and another segment is drawn to divide rectangle $DEFG$ into a triangle $U_2$ and a trapezoid $V_2$ such that $U_1$ is similar to $U_2$ and $V_1$ is similar to $V_2.$ The minimum value of the area of $U_1$ can be written in the form $m/n,$ where $m$ and $n$ are relatively prime positive integers. Find $m+n.$",
+   "answer": "35",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:10869",
+   "source": "dapo",
+   "problem": "Let $a_1, a_2, a_3, \\ldots$ be an infinite sequence where for all positive integers $i$, $a_i$ is chosen to be a random positive integer between $1$ and $2016$, inclusive. Let $S$ be the set of all positive integers $k$ such that for all positive integers $j < k$, $a_j \\neq a_k$. (So $1 \\in S$; $2 \\in S$ if and only if $a_1 \\neq a_2$; $3 \\in S$ if and only if $a_1 \\neq a_3$ and $a_2 \\neq a_3$; and so on.) In simplest form, let $\\frac{p}{q}$ be the expected number of positive integers $m$ such that $m$ and $m+1$ are in $S$. Compute $pq$.",
+   "answer": "4030",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6598",
+   "source": "gen",
+   "problem": "Let $X_n$ be a random variable with an exponential distribution with mean $n$ for each $n \\geq 1$. Define $Y_n = X_n - 10 \\left[\\frac{X_n}{10}\\right]$, where $[u]$ denotes the greatest integer less than or equal to $u$. Determine the distribution function of $Y_n$ and find the limit of this distribution function as $n \\to \\infty$.",
+   "answer": "\\frac{y}{10}",
+   "origin": "0124-sn120-generator-20261123t2000z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:7239",
+   "source": "dapo",
+   "problem": "Let $p$ be a prime and $a$ and $n$ be natural numbers such that \\( \\frac{p^a - 1}{p-1} = 2^n \\). Find the number of natural divisors of $na$.",
+   "answer": "4",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4533",
+   "source": "gen",
+   "problem": "How many ways can elements be picked from two sets, Set 1: \\(\\{a, b\\}\\) and Set 2: \\(\\{c, d\\}\\), such that the relative order within each set is maintained? (i.e., \\(a\\) comes before \\(b\\) and \\(c\\) comes before \\(d\\)).",
+   "answer": "6",
+   "origin": "0106-sn120-generator-20261122t1200z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:1736",
+   "source": "gen",
+   "problem": "A result establishes a new unconditional exponent of the form $c+\\varepsilon$ for the error term in the prime geodesic theorem for the modular surface, improving upon the long-standing exponent $\\frac{25}{36}+\\varepsilon$ due to Soundararajan and Young (2013). This improvement is achieved by combining hybrid Weyl-strength subconvex bounds for quadratic Dirichlet $L$-functions, zero density estimates near the edge of the critical strip, and an asymptotic for averages of Zagier $L$-series. What is the value of the constant $c$?",
+   "answer": "\\frac{2}{3}",
+   "origin": "0053-sn120-generator-20261120t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:13668",
+   "source": "dapo",
+   "problem": "3. A natural number was added to its doubled sum of digits. The result was 4023. Find the greatest and the smallest possible value of the original number.",
+   "answer": "3969,4011",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3074",
+   "source": "gen",
+   "problem": "Find at least one quadruple \\((a, b, c, d)\\) of positive integers such that the numbers \\(a^2, b^2, c^2, d^2 + 1\\) are consecutive terms of an increasing arithmetic progression.",
+   "answer": "(a,b,c,d)=(17,\\;25,\\;31,\\;36)",
+   "origin": "0083-sn120-generator-20261121t2000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:729",
+   "source": "gen",
+   "problem": "## Task 2 - 230932\n\nIn the figure, a body $K$ is sketched. It consists of three cubes with an edge length of $1 \\mathrm{~cm}$, which are firmly joined in the specified arrangement.\n\nFrom a sufficient number of bodies of this shape $K$, a (completely filled) cube $W$ (edge length $n$ centimeters) is to be assembled.\n\nDetermine all natural numbers $n>0$ for which this is possible!\n\n![](https://cdn.mathpix.com/cropped/2024_06_06_b85a894aa8dbf722a7b3g-1052.jpg?height=368&width=374&top_left_y=1044&top_left_x=1326)",
+   "answer": "3k",
+   "origin": "0033-sn120-generator-20261120t0800z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:7526",
+   "source": "gen",
+   "problem": "The value of $y$ varies inversely as $x^2$. If $y=8$ when $x=1$, find the value of $x$ when $y=0.5$.",
+   "answer": "4",
+   "origin": "0130-sn120-generator-20261124t0400z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "math:4976",
+   "source": "math",
+   "problem": "When $555_{10}$ is expressed in this base, it has 4 digits, in the form ABAB, where A and B are two different digits.  What base is it?",
+   "answer": "6",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:11962",
+   "source": "dapo",
+   "problem": "Let \\( n \\) be a positive integer. Denote by \\( S_n \\) the set of points \\((x, y)\\) with integer coordinates such that \\[ \\left\\lvert x\\right\\rvert + \\left\\lvert y + \\frac{1}{2} \\right\\rvert < n. \\] A path is a sequence of distinct points \\((x_1, y_1), (x_2, y_2), \\ldots, (x_\\ell, y_\\ell)\\) in \\( S_n \\) such that, for \\( i = 2, \\ldots, \\ell \\), the distance between \\((x_i, y_i)\\) and \\((x_{i-1}, y_{i-1})\\) is 1. Find the minimum number of paths required to partition all the points in \\( S_{10} \\).",
+   "answer": "10",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:11144",
+   "source": "dapo",
+   "problem": "\u7ed9\u5b9a\u6b63\u6574\u6570 $n(n \\geqslant 2)$. \u5df2\u77e5 $2 n$\u4e2a\u6b63\u5b9e\u6570 $a_{1}, a_{2}, \\cdots, a_{2 n}$ \u6ee1\u8db3: $\\sum_{k=1}^{n} a_{2 k-1} \\sum_{k=1}^{n} a_{2 k}=\\prod_{k=1}^{n} a_{2 k-1}+\\prod_{k=1}^{n} a_{2 k}$. \u6c42 $S=\\sum_{k=1}^{2 n} \\frac{a_{k}^{n-1}}{a_{k+1}}$ \u7684\u6700\u5c0f\u503c\uff0c\u5176\u4e2d $a_{2 n+1}=a_{1}$ \u3002\u8bf7\u7ed9\u51fa\u5f53 n = 2 \u65f6\u7684 S \u7684\u6700\u5c0f\u503c\u3002",
+   "answer": "8",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:9884",
+   "source": "dapo",
+   "problem": "If the sum $1 + 2 + 3 + \\cdots + K$ is a perfect square $N^2$ and if $N$ is less than $100$, find all possible values for $K$. The original answer is in the form of $k_1, k_2, k_3$. Please give the sum of $k_1, k_2, k_3$.",
+   "answer": "58",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4497",
+   "source": "gen",
+   "problem": "Given 18 points in the plane with no 3 points collinear, each pair of points is joined by a line segment colored either red or blue. If there exists a point A that has an odd number of red segments connected to it and all other points have a different number of red segments connected to it, find the number of triangles with all 3 sides being red.",
+   "answer": "204",
+   "origin": "0104-sn120-generator-20261122t1200z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "polaris:94",
+   "source": "polaris",
+   "problem": "A deck of 32 cards, consisting of 10 cards in each of red, yellow, and blue colors numbered from 1 to 10, plus one Joker and one extra Joker both numbered 0, is given. From this deck, a number of cards are drawn. The value of each card numbered $k$ is calculated as $2^{k}$. If the sum of the values of these cards equals 2004, these cards are considered a \"good\" set of cards. Find the number of \"good\" sets of cards.",
+   "answer": "1006009",
+   "origin": "0017-polaris-project-polaris-dataset-53k-296f8e34.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:1319",
+   "source": "gen",
+   "problem": "Consider the triangulated category of Artin-Tate motives over a number ring $S$. After constructing a motivic $t$-structure on this category, one obtains the abelian category of mixed Artin-Tate motives as its heart. What is the cohomological dimension of this abelian category of mixed Artin-Tate motives?",
+   "answer": "2",
+   "origin": "0045-sn120-generator-20261120t1200z-cc-by-3-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "math:1077",
+   "source": "math",
+   "problem": "Four pens and three pencils cost $\\$2.24$. Two pens and five pencils cost $\\$1.54$. No prices include tax. In cents, what is the cost of a pencil?",
+   "answer": "12",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dmath:126",
+   "source": "dmath",
+   "problem": "Consider the stochastic processes $X$ and $X^{\\varepsilon}$, for $\\varepsilon > 0$, satisfying the following stochastic differential equations (SDEs) on $[0, T]$:\n\\[ dX = \\mu(t, X_t) \\, dt + \\sigma(t, X_t) \\, dW_t, \\]\n\\[ dX^{\\varepsilon} = \\mu(t, X^{\\varepsilon}_t) \\, dt + \\sigma_{\\varepsilon}(t, X^{\\varepsilon}_t) \\, dW_t, \\]\nwith initial conditions $X_0 = X^{\\varepsilon}_0 = x_0$, where $x_0 \\in \\mathbb{R}$. The functions $\\mu$, $\\sigma$, and $\\sigma_{\\varepsilon}$ are uniformly bounded and Lipschitz continuous with a uniform Lipschitz constant. Assume that for every $\\varepsilon > 0$, $\\sigma(t, X_t) = \\sigma_{\\varepsilon}(t, X^{\\varepsilon}_t)$ for all $t$ in a set of Lebesgue measure $T - \\varepsilon$, which may depend on the random outcome $\\omega$.\n\nDetermine whether $X^{\\varepsilon}$ converges to $X$ uniformly in $t$ in probability, i.e., whether\n\\[ \\lim_{\\varepsilon \\to 0^+} \\mathbb{P}\\left(\\sup_{t \\in [0, T]} |X_t - X^{\\varepsilon}_t| > \\delta\\right) = 0 \\]\nfor all $\\delta > 0$. Provide a justification for your answer.",
+   "answer": "Yes",
+   "origin": "0016-zwhe99-deepmath-103k-5cf055d1.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:2743",
+   "source": "gen",
+   "problem": "In an arithmetic addition problem, digits were replaced with letters such that equal digits are represented by the same letter and different digits by different letters. The result is given as LOVES + LIVE = THERE. Determine the maximum possible value of the word THERE.",
+   "answer": "95343",
+   "origin": "0078-sn120-generator-20261121t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:7127",
+   "source": "gen",
+   "problem": "At what angle must a cylinder with radius $4$ cm and height $15$ cm be tilted so that it will just fit inside a $12$ cm high box?",
+   "answer": "\\theta\\approx 73.2^{\\circ}",
+   "origin": "0127-sn120-generator-20261124t0000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4273",
+   "source": "gen",
+   "problem": "Given the equation $\\sqrt[3]{x+4} - \\sqrt[3]{x} = 1$, which has roots $a$ and $b$, find the value of $a^{2016} + b^{2016}$.",
+   "answer": "(2+\\sqrt5)^{2016}+(2-\\sqrt5)^{2016}",
+   "origin": "0098-sn120-generator-20261122t0800z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dmath:0",
+   "source": "dmath",
+   "problem": "Does there exist a Riemann integrable function \\( f: [0,1]^n \\to \\mathbb{R} \\) such that for every non-empty open subset \\( U \\subset (0,1)^n \\), the set \\( \\{x \\in U \\mid f \\text{ is discontinuous at } x \\} \\) is uncountable?",
+   "answer": "Yes",
+   "origin": "0016-zwhe99-deepmath-103k-5cf055d1.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3695",
+   "source": "gen",
+   "problem": "What is the maximum number of pieces that can be placed on the cells of a chessboard so that each row, column, and diagonal (not just the main ones) contains an even number of pieces?",
+   "answer": "48",
+   "origin": "0092-sn120-generator-20261122t0400z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4116",
+   "source": "gen",
+   "problem": "A2 (1-3, Hungary) Given the quadratic equation in $\\cos x$: $a \\cos ^{2} x+b \\cos x+c$ $=0$. Here, $a, b, c$ are known real numbers. Construct a quadratic equation whose roots are $\\cos 2 x$. In the case where $a$ $=4, b=2, c=-1$, compare the given equation with the newly constructed equation.",
+   "answer": "4\\cos^{2}2x+2\\cos2x-1=0",
+   "origin": "0097-sn120-generator-20261122t0800z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:5124",
+   "source": "gen",
+   "problem": "The graphs of the equations \n$y=k, \\qquad y=\\sqrt{3}x+2k, \\qquad y=-\\sqrt{3}x+2k,$ \nare drawn in the coordinate plane for $k=-10,-9,-8,\\ldots,9,10.\\,$ These 63 lines cut part of the plane into equilateral triangles of side length $\\tfrac{2}{\\sqrt{3}}.\\,$ How many such triangles are formed?",
+   "answer": "660",
+   "origin": "0110-sn120-generator-20261122t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:1341",
+   "source": "gen",
+   "problem": "32 volleyball teams participate in a tournament with the following rules. In each round, all remaining teams are randomly paired; if there is an odd number of teams, one team skips the round. In each pair, one team wins and the other loses; there are no ties in volleyball. After three losses, a team is eliminated from the tournament. The tournament ends when all teams except one have been eliminated, and this remaining team is declared the winner.\n\nWhat is the minimum number of rounds the tournament can last?",
+   "answer": "9",
+   "origin": "0044-sn120-generator-20261120t1200z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6020",
+   "source": "gen",
+   "problem": "Given the restriction estimate\n\\[\n\\| \\widehat{f\\,d\\sigma}\\|_{L^2(V)} \\le C\\|V\\|_{\\mathcal{L}^{2,p}}^{1/2} \\| f \\|_{L^2(\\mathbb{S}^{n-1})},\n\\]\nwhere \\( V \\) is a positive function in the Fefferman-Phong class \\(\\mathcal{L}^{2,p}\\), \\(\\mathbb{S}^{n-1}\\) is the unit sphere, and \\( d\\sigma \\) is the Lebesgue measure on \\(\\mathbb{S}^{n-1}\\), scale this estimate to a sphere of radius \\( r \\). Specifically, determine the value of \\(\\alpha\\) such that\n\\[\n\\| \\widehat{f\\,d\\sigma_{r}}\\|_{L^2(V)} \\le C r^{\\alpha} \\|V\\|_{\\mathcal{L}^{2,p}}^{1/2}\\|f\\|_{L^2(\\mathbb{S}_{r}^{n-1} ) }.\n\\]",
+   "answer": "\\alpha=\\frac12",
+   "origin": "0119-sn120-generator-20261123t1600z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:10623",
+   "source": "dapo",
+   "problem": "The diagram below shows the regular hexagon $BCEGHJ$ surrounded by the rectangle $ADFI$. Let $\\theta$ be the measure of the acute angle between the side $\\overline{EG}$ of the hexagon and the diagonal of the rectangle $\\overline{AF}$. There are relatively prime positive integers $m$ and $n$ such that $\\sin^2\\theta = \\frac{m}{n}$. Find $m + n$.",
+   "answer": "55",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:12068",
+   "source": "dapo",
+   "problem": "$15 \\cdot 26$ Let the natural number $n(n>3)$ have the following property: when the set $S_{n}=\\{3,4, \\cdots, n\\}$ is arbitrarily divided into two groups, there is always a group containing three numbers $a, b, c$ (allowing $a=b$), such that $a b=c$. Find the smallest value of such $n$.\n(China National Training Team Test Question, 1988)",
+   "answer": "243",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:373",
+   "source": "gen",
+   "problem": "Find a recurrence relation for \\(a_{n,k}\\), the number of ways to order \\(n\\) doughnuts from \\(k\\) different types of doughnuts if two, four, or six doughnuts must be chosen of each type.",
+   "answer": "\\( a_{n,k} = a_{n-2,k-1} + a_{n-4,k-1} + a_{n-6,k-1} \\)",
+   "origin": "0036-sn120-generator-20261120t0800z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:7011",
+   "source": "gen",
+   "problem": "Given a positive integer \\( n \\geq 2 \\), consider a set of \\( n \\) islands arranged in a circle. Between every two neighboring islands, two bridges are built. Starting at the island \\( X_1 \\), in how many ways can one cross the \\( 2n \\) bridges so that no bridge is used more than once?",
+   "answer": "(n+1)\\,2^{\\,n+1}",
+   "origin": "0127-sn120-generator-20261124t0000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3368",
+   "source": "gen",
+   "problem": "How many ways can you order the numbers $0, 1, 2, \\dots, 12$ using each number exactly once such that the sum of two adjacent numbers is not greater than $13$?",
+   "answer": "46656",
+   "origin": "0088-sn120-generator-20261122t0000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:405",
+   "source": "nmv2",
+   "problem": "A nine-digit number ABCDEFGHI is called a \"GOOD NUMBER\" if the three-digit substring ABC is equal to DEF, EFG, FGH, or GHI. If each of A, B, C, D, E, F, G, H, I can be any digit from 0 to 9, how many such \"GOOD NUMBER\"s exist?",
+   "answer": "3994210",
+   "origin": "0001-nvidia-nemotron-math-v2-8e793210e175b6406c752a870f.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:263",
+   "source": "nmv2",
+   "problem": "Evaluate the integral\n$$\\iiint_{[0,1]^3}\\frac{1}{(1+x^2+y^2+z^2)^2}dxdydz.$$",
+   "answer": "\\(\\frac{\\pi^2}{32}\\)",
+   "origin": "0001-nvidia-nemotron-math-v2-8e793210e175b6406c752a870f.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:10042",
+   "source": "dapo",
+   "problem": "Determine the number of positive integers $n$ satisfying the following conditions:\n\n1. $n < 10^6$\n2. $n$ is divisible by 7\n3. $n$ does not contain any of the digits 2, 3, 4, 5, 6, 7, 8.",
+   "answer": "104",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:5380",
+   "source": "gen",
+   "problem": "Solve the equation $f(x) = f'(x)$ for the function $f(x) = 6 - \\frac{1}{x}$.\n\nNote: The problem statement is derived from the context provided in the forum post. The user is attempting to solve the equation $f(x) = f'(x)$ for the given function $f(x) = 6 - \\frac{1}{x}$.",
+   "answer": "\\( x = \\frac{1}{2}, -\\frac{1}{3} \\)",
+   "origin": "0114-sn120-generator-20261122t2000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "polaris:181",
+   "source": "polaris",
+   "problem": "11. Six candidates are sitting in the same row of seats with a passage on each side to take an exam. The order in which the candidates finish their papers is uncertain, and each person leaves their seat and exits the classroom immediately after finishing. Then the probability that at least one person will disturb other students still taking the exam when they hand in their paper is $\\qquad$ .",
+   "answer": "\\dfrac{43}{45}",
+   "origin": "0017-polaris-project-polaris-dataset-53k-296f8e34.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:7040",
+   "source": "gen",
+   "problem": "How many squares of side at least 6 have their four vertices in the set $G$, where $G$ is defined by the points $(x,y)$ with integer coordinates such that $3 \\le |x| \\le 7$ and $3 \\le |y| \\le 7$?",
+   "answer": "225",
+   "origin": "0127-sn120-generator-20261124t0000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6488",
+   "source": "gen",
+   "problem": "In how many ways can 5 identical objects be placed on a 4\u00d75 chessboard such that there are fewer than 3 objects in every row and column?",
+   "answer": "8880",
+   "origin": "0122-sn120-generator-20261123t2000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:9532",
+   "source": "dapo",
+   "problem": "On a $5 \\times 5$ grid, cover the area with several S-Tetrominos (also known as Z-Tetrominos) such that in every square, there are two or fewer tiles covering it (tiles can overlap). Determine the maximum possible number of squares that can be covered by at least one tile.",
+   "answer": "24",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:422",
+   "source": "nmv2",
+   "problem": "Evaluate the infinite series $$\\sum\\limits_{n=1}^{\\infty }\\frac{\\operatorname{Si}\\left ( 2\\pi \\left ( 2n+1 \\right ) \\right )}{\\left ( 2n+1 \\right )^3}.$$",
+   "answer": "\\(\\frac{(2\\ln 2-1)\\pi^3}{8} - \\operatorname{Si}(2\\pi)\\)",
+   "origin": "0001-nvidia-nemotron-math-v2-8e793210e175b6406c752a870f.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:153",
+   "source": "nmv2",
+   "problem": "Consider a semicircle with diameter $AB$. A beam of light exits from $A$ at a $58^{\\circ}$ angle to the horizontal $AB$, reflects off the arc $AB$, and continues reflecting off the \"walls\" of the semicircle until it returns to point $A$. How many times does the beam of light reflect off the walls of the semicircle (not including when it hits $A$ at the end)?",
+   "answer": "59",
+   "origin": "0001-nvidia-nemotron-math-v2-8e793210e175b6406c752a870f.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:693",
+   "source": "nmv2",
+   "problem": "Find the greatest number of inversions in a sequence of positive integers where the sum of the elements is 2019.",
+   "answer": "509545",
+   "origin": "0018-nvidia-nemotron-math-v2-8e793210.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:4548",
+   "source": "dapo",
+   "problem": "\u5c06\u4e00\u4e2a n\\times n \u65b9\u683c\u8868\u7684\u683c\u67d3\u4e3a\u9ed1\u767d\u4e24\u79cd\u989c\u8272\u4e4b\u4e00. \u4e00\u6b21\u64cd\u4f5c\u662f\u6307\u9009\u62e9\u67d0\u4e2a\u6b63\u6574\u6570 t\uff0c\u5e76\u5c06\u4e00\u4e2a 1\\times t \u6216 t\\times 1 \u77e9\u5f62\u5185\u65b9\u683c\u7684\u989c\u8272\u53cd\u8f6c\uff08\u9ed1\u53d8\u767d\u3001\u767d\u53d8\u9ed1\uff09. \u8bbe f(n) \u4e3a\u5bf9\u6240\u6709\u53ef\u80fd\u7684\u521d\u59cb\u67d3\u8272\u65b9\u5f0f\uff0c\u5c06\u5176\u53d8\u4e3a\u5168\u767d\u7684\u6700\u5c0f\u64cd\u4f5c\u6b21\u6570\u7684\u6700\u5927\u503c. \u6c42 \\displaystyle\\lim_{n\\rightarrow\\infty}\\df{f(n)}{n^2} \u7684\u503c\uff0c\u6216\u8bc1\u660e\u5176\u4e0d\u5b58\u5728.\uff08xibo\uff09\u539f\u59cb\u7684\u7b54\u6848\u662f\\frac{m}{n}\u7684\u5f62\u5f0f\uff0c\u5176\u4e2dm\u3001n\u662f\u4e92\u8d28\u7684\u3002\u8bf7\u7ed9\u51fa\u6700\u7ec8m + n\u7684\u503c",
+   "answer": "5",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:4252",
+   "source": "dapo",
+   "problem": "\u5df2\u77e5\u6b63\u6574\u6570\u6570\u5217 $a, b, c, d$ \u4e25\u683c\u9012\u589e, $d \\leq 101$, \u4e14 $101 \\mid a+b+c+d$, \u5219\u8fd9\u6837\u7684\u6570\u7ec4 $(a, b, c, d)$ \u7684\u4e2a\u6570\u4e3a $\\qquad$.",
+   "answer": "40425",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:2628",
+   "source": "dapo",
+   "problem": "There is a very popular race course where runners frequently go for a daily run. Assume that all runners randomly select a start time, a starting position on the course, and a direction to run. Also assume that all runners make exactly one complete circuit of the race course, all runners run at the same speed, and all runners complete the circuit in one hour. Suppose that one afternoon you go for a run on this race course, and you count $300$ runners which you pass going in the opposite direction, although some of those runners you count twice since you pass them twice. What is the expected value of the number of different runners that you pass not counting duplicates?",
+   "answer": "225",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:504",
+   "source": "dapo",
+   "problem": "How many rearrangements of the letters of \"HMMTHMMT\" do not contain the substring \"HMMT\"? For instance, one such arrangement is $HMMHMTMT$.",
+   "answer": "361",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:13168",
+   "source": "dapo",
+   "problem": "10. Lottery. (From 7th grade, 3 points) It so happened that the Absent-Minded Scholar had only 20 rubles left, and he needed to buy a bus ticket to go home. The ticket costs 45 rubles. Near the bus stop, instant lottery tickets are sold for exactly 10 rubles each. With a probability of \\( p = 0.1 \\), a ticket contains a win of 30 rubles, and there are no other prizes. The Scholar decided to take a risk, as he had nothing to lose. Find the probability that the Absent-Minded Scholar will be able to win enough money to buy a bus ticket.",
+   "answer": "\\frac{14}{419}",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "math:2851",
+   "source": "math",
+   "problem": "Determine an expression for the area of $\\triangle QCA$ in terms of $p$. Your answer should be simplified as much as possible. [asy]\nsize(5cm);defaultpen(fontsize(9));\npair o = (0, 0); pair q = (0, 12); pair b = (12, 0);\npair a = (2, 12); pair t = (2, 0); pair c = (0, 9);\n\ndraw((-2, 0)--(15, 0), Arrow);\ndraw((0, -2)--(0, 15), Arrow);\ndraw(q--a--b);\n//draw(a--t);\ndraw(a--c--b);\n\nlabel(\"$Q(0, 12)$\", q, W);\nlabel(\"$A(2, 12)$\", a, NE);\nlabel(\"$B(12, 0)$\", b, S);\nlabel(\"$O(0, 0)$\", o, SW);\nlabel(\"$x$\", (15, 0), E);\nlabel(\"$y$\", (0, 15), N);\n//label(\"$T(2, 0)$\", t, S + 0.6 * E);\nlabel(\"$C(0, p)$\", c, W);\n[/asy]",
+   "answer": "12-p",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:2752",
+   "source": "gen",
+   "problem": "A bicycle path is a pair of trajectories in $\\mathbb{R}^n$, the 'front' and 'back' tracks, traced out by the endpoints of a moving line segment of fixed length (the 'bicycle frame') and tangent to the back track. Bicycle geodesics are bicycle paths whose front track's length is critical among all bicycle paths connecting two given placements of the line segment. For an arbitrary $n \\ge 3$, what is the minimal integer $d$ such that every such bicycle geodesic is guaranteed to be entirely contained in a $d$-dimensional affine subspace of $\\mathbb{R}^n$?",
+   "answer": "3",
+   "origin": "0078-sn120-generator-20261121t1600z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4329",
+   "source": "gen",
+   "problem": "Is the ring $A[x, a/x]$ always integrally closed if $A$ is a unique factorization domain and $a$ is an element of $A$?",
+   "answer": "Yes",
+   "origin": "0101-sn120-generator-20261122t0800z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:13579",
+   "source": "dapo",
+   "problem": "Given an odd $n\\in\\mathbb N$. In an $n\\times n$ chessboard, you may place many $2\\times2$ squares. How many grids, at most, are covered by exactly one square?",
+   "answer": "n(n-1)",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6507",
+   "source": "gen",
+   "problem": "Determine the number of non-conjugate $6 \\times 6$ complex matrices with the characteristic polynomial $(x-5)^6=0$. Consider matrices that are not diagonalizable to the diagonal matrix $D$ with all diagonal entries equal to 5, but still have the same characteristic polynomial.",
+   "answer": "10",
+   "origin": "0124-sn120-generator-20261123t2000z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:3257",
+   "source": "dapo",
+   "problem": "A grasshopper jumps either $364$ or $715$ units on the real number line. If it starts from the point $0$, find the smallest distance that the grasshopper can be away from the point $2010$.",
+   "answer": "5",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6175",
+   "source": "gen",
+   "problem": "Suppose $M$ and $N$ are simple modules over a commutative ring $R$, and $P_N$ is the projective cover of $N$. If there is a nonzero morphism $P_N \\to M$, does this imply $N \\cong M$?",
+   "answer": "Yes",
+   "origin": "0120-sn120-generator-20261123t1600z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4630",
+   "source": "gen",
+   "problem": "Consider the initial value problem given by the partial differential equation:\n\n\\[ (x-y) u_{x} + (y-x-u) u_{y} = u \\]\n\nwith the initial condition \\( u(x,0) = 1 \\). Determine which of the following expressions the solution satisfies:\n\n1. \\( u^2(x-y+u) + (y-x-u) = 0 \\)\n2. \\( u^2(x+y+u) + (y-x-u) = 0 \\)\n3. \\( u^2(x-y+u) - (x+y+u) = 0 \\)\n4. \\( u^2(y-x+u) + (x+y-u) = 0 \\)",
+   "answer": "2",
+   "origin": "0108-sn120-generator-20261122t1200z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6800",
+   "source": "gen",
+   "problem": "Evaluate the integral $\\int\\frac{1}{x\\sqrt{1-x^2}}dx$ without using trigonometric substitution.",
+   "answer": "\\(\\ln\\left|\\frac{1-\\sqrt{1-x^2}}{x}\\right| + C\\)",
+   "origin": "0123-sn120-generator-20261123t2000z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:1496",
+   "source": "gen",
+   "problem": "Suppose you have measurable sets $P, Q \\subset \\mathbb{R}^2$ such that there exist sets $P_1, \\ldots, P_n, Q_1, \\ldots, Q_n$ satisfying:\n\n- $\\bigsqcup\\limits_{i=1}^n P_i = P$ and $\\bigsqcup\\limits_{i=1}^n Q_i = Q$.\n- For each $i \\in \\{1, \\ldots, n\\}$, $P_i$ can be transformed to $Q_i$ via a finite sequence of translations, rotations, and reflections.\n\nDoes it follow that $\\mu(P) = \\mu(Q)$?",
+   "answer": "\\mu(P) = \\mu(Q)",
+   "origin": "0057-sn120-generator-20261120t1600z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4928",
+   "source": "gen",
+   "problem": "In a circle, a quadrilateral \\(ABCD\\) is inscribed such that its diagonals are perpendicular to each other and intersect at point \\(E\\). A line passing through point \\(E\\) and perpendicular to \\(BC\\) intersects side \\(AD\\) at point \\(M\\). Prove that \\(EM\\) is the median of triangle \\(AED\\) and find its length, given that \\(AB = 7\\), \\(CE = 3\\), and \\(\\angle ADB = \\alpha\\).",
+   "answer": "\\frac{\\sqrt{49-9\\tan^2\\alpha}}{2\\sin\\alpha}",
+   "origin": "0109-sn120-generator-20261122t1600z-apache-2-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dmath:78",
+   "source": "dmath",
+   "problem": "Determine whether any field automorphism of the $p$-adic numbers $\\mathbb{Q}_p$ is continuous.",
+   "answer": "Yes",
+   "origin": "0016-zwhe99-deepmath-103k-5cf055d1.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:6968",
+   "source": "dapo",
+   "problem": "13 fractions are formed using each of the numbers $1, 2, \\ldots, 26$ exactly once. For example: $\\frac{12}{5}, \\frac{18}{26}, \\ldots$. What is the maximum number of these fractions that can be integers?",
+   "answer": "12",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "nmv2:123",
+   "source": "nmv2",
+   "problem": "Let $\\alpha$ and $\\beta$ be nonnegative integers. Suppose the number of strictly increasing sequences of integers $a_0, a_1, \\dots, a_{2014}$ satisfying $0 \\leq a_m \\leq 3m$ is $2^\\alpha (2\\beta + 1)$. Find $\\alpha$.",
+   "answer": "11",
+   "origin": "0001-nvidia-nemotron-math-v2-8e793210e175b6406c752a870f.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:7010",
+   "source": "gen",
+   "problem": "Suppose you have 3 colors of chairs (red, white, and blue) and 3 of each color of chair. If you place all the chairs randomly around a round table, what is the probability that no two chairs of the same color will be next to each other?",
+   "answer": "\\dfrac{11}{140}",
+   "origin": "0127-sn120-generator-20261124t0000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4648",
+   "source": "gen",
+   "problem": "Find the derivative of the expression $A = \\text{Trace}[(I - W) \\circ (I - W)]$ with respect to the matrix $U$, where $\\circ$ denotes the element-wise (Hadamard) product, $I$ is the identity matrix of the same size as $U$, and $W$ is a fixed matrix.",
+   "answer": "0",
+   "origin": "0108-sn120-generator-20261122t1200z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:868",
+   "source": "gen",
+   "problem": "A first client comes into a barber shop, takes a haircut, and the barber tells him to check how much money is inside the cash box, double it, and take $20 change back. The same process repeats for a second and a third client. At the end of the day, the barber checks the box and finds it empty. How much money was in the box at the beginning of the day?",
+   "answer": "\\$17.5",
+   "origin": "0036-sn120-generator-20261120t0800z-cc-by-sa-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:6935",
+   "source": "gen",
+   "problem": "Suppose $X \\rightarrow \\operatorname{Spec}(A)$ is a morphism between a scheme $X$ and an affine scheme $\\operatorname{Spec}(A)$ that satisfies the following conditions:\n1. The morphism is a bijection topologically.\n2. Each scheme-theoretic fiber is a single reduced point.\n3. Both $X$ and $A$ are reduced.\n\nIs $X$ an affine scheme?",
+   "answer": "Yes",
+   "origin": "0124-sn120-generator-20261123t2000z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:3853",
+   "source": "gen",
+   "problem": "On an infinite chessboard, how many possible positions can a knight be in after 10 moves?",
+   "answer": "741",
+   "origin": "0093-sn120-generator-20261122t0400z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:5422",
+   "source": "gen",
+   "problem": "Andrew, Bob, Catherine, Derek, and Elan each plan on going to a restaurant between 5 and 7 p.m. for dinner. They each arrive at a random time. If a person arrives and no one else is there, the person waits 15 minutes, and if no one arrives during the 15 minutes, the person leaves. If, however, someone arrives during the 15 minutes, the two stay for the remainder of the 2 hours. Find the probability that exactly 3 people get to eat together.",
+   "answer": "\\displaystyle \\frac{4651}{32768}",
+   "origin": "0114-sn120-generator-20261122t2000z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:12639",
+   "source": "dapo",
+   "problem": "Example 5 Given the quadratic equation in $x$\n$$\n\\left(k^{2}-8 k+15\\right) x^{2}-2(13-3 k) x+8=0\n$$\n\nboth roots are integers. Find the value of the real number $k$.\nAnalysis: Since $k$ is a real number, we cannot solve it using the discriminant. We can first find the two roots of the equation $x_{1}=$ $\\frac{2}{5-k}, x_{2}=\\frac{4}{3-k}$. Since $x_{1} \u3001 x_{2}$ are integers, we can eliminate $k$ from the above two equations to obtain an indeterminate equation about $x_{1} \u3001 x_{2}$. Solving for $x_{1} \u3001 x_{2}$, we can then find $k$.",
+   "answer": "k=4,7, \\\\frac{13}{3}",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4922",
+   "source": "gen",
+   "problem": "Determine the order of the Galois group of the residue field extension $k_i/\\mathbf{F}_q$ in the context of the theorem relating the inertia index $f$ to the order of $q$ modulo $p$. Provide your answer as a single integer.",
+   "answer": "f",
+   "origin": "0112-sn120-generator-20261122t1600z-mit.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "math:6979",
+   "source": "math",
+   "problem": "If the six solutions of $x^6=-64$ are written in the form $a+bi$, where $a$ and $b$ are real, find the product of those solutions with $a>0.$",
+   "answer": "4",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "dapo:327",
+   "source": "dapo",
+   "problem": "A closed box with a square base is to be wrapped with a square sheet of wrapping paper. The box is centered on the wrapping paper with the vertices of the base lying on the midlines of the square sheet of paper, as shown in the figure on the left. The four corners of the wrapping paper are to be folded up over the sides and brought together to meet at the center of the top of the box, point \\(A\\) in the figure on the right. The box has base length \\(w\\) and height \\(h\\). Find the area of the sheet of wrapping paper in terms of \\(w\\) and \\(h\\). The answer should be in the form \\(a(w+h)^b\\). Please find the value of \\(a + b\\).",
+   "answer": "4",
+   "origin": "catalog",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:7533",
+   "source": "gen",
+   "problem": "A band of radius $1$ is placed in a corner of a room such that it touches the horizontal floor and two vertical walls perpendicular to each other. Find the locus of the center of the band for all of its possible positions.",
+   "answer": "\\;\\{(x,y,z)\\mid x^{2}+y^{2}+z^{2}=2,\\;0<x,y,z<1\\}\\;",
+   "origin": "0131-sn120-generator-20261124t0400z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  },
+  {
+   "id": "gen:4680",
+   "source": "gen",
+   "problem": "In a football tournament with 5 teams where each team plays exactly one match against each other, points are awarded as follows: 5 points for a victory, 0 points for a loss, 1 point to each team in a draw with no goals scored, and 2 points to each team in a draw with any goals scored. If the final ranking shows points that are 5 consecutive numbers, determine the least number of goals that could be scored in the tournament.",
+   "answer": "6",
+   "origin": "0104-sn120-generator-20261122t1200z-cc-by-4-0.jsonl",
+   "withdrawn": null
+  }
+ ]
+}

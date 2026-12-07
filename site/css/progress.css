@@ -1,0 +1,117 @@
+/* styles for the Progress page (progress.js). Tokens, type, spacing and the ui-* components come from styles.css. */
+
+/* the two pairs of charts stand apart from the lead and from each other; the crowns table follows at the usual 64 px */
+.pg-pair { margin-top: var(--s8); }
+.pg-pair + .pg-pair { margin-top: var(--s9); }
+
+/* chart text: 12 px labels in the muted inks, never a series colour */
+.pg-svg { display: block; overflow: visible; }
+.pg-svg text { font-family: var(--font-sans); font-size: var(--fs-label); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+.pg-svg .t2 { fill: var(--ink-2); }
+.pg-svg .tv { fill: var(--ink); font-weight: 600; }
+.pg-svg .halo { stroke: var(--page); stroke-width: 3px; stroke-linejoin: round; paint-order: stroke; }
+
+/* under a chart: its note, then the quiet disclosures (table view, the earlier bar) */
+.pg .ui-fig > .ui-note { margin-top: var(--s2); }
+.pg-tv { margin-top: var(--s1); }
+.pg .ui-fig > .ui-note + .pg-tv { margin-top: var(--s2); }
+.pg-tv > summary, .pg-earlier > summary { display: inline-block; cursor: pointer; list-style: none; font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); text-decoration: underline dotted var(--axis); text-underline-offset: 3px; }
+.pg-tv > summary::-webkit-details-marker, .pg-earlier > summary::-webkit-details-marker { display: none; }
+.pg-tv > summary:hover, .pg-tv[open] > summary, .pg-earlier > summary:hover, .pg-earlier[open] > summary { color: var(--ink-2); }
+.pg-tv > .ui-table { margin-top: var(--s2); }
+.pg-tv .ui-tbl { font-size: var(--fs-context); line-height: var(--lh-context); }
+.pg-tv .ui-tbl td { padding-block: 6px; }
+
+/* the earlier crown bars: the same chart, opened on demand */
+.pg-earlier { margin-top: var(--s3); }
+.pg-earlier > summary { font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.pg-earlier > .ui-fig { margin-top: var(--s3); }
+
+/* a figure on its own row (the benchmarks, the judging job's figures): 72 px from what is above, like the pairs */
+.pg-sec { margin-top: var(--s9); }
+
+/* outside benchmarks, one by one: a quiet heading over each group, then equal panels, three across at 1,240 px, one on a
+   phone; a panel's name and its latest score are its reading */
+.pg-bm-link { margin-top: var(--s1); }
+.pg-bm-sub { margin-top: var(--s5); }
+.pg-bm .ui-fig-plot > .pg-bm-sub:first-child, .pg-bm-span + .pg-bm-sub { margin-top: 0; }
+.pg-bm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: var(--s4); margin-top: var(--s2); }
+.pg-bm-panel { min-width: 0; }
+.pg-bm-span { margin-bottom: var(--s3); }
+.pg-bm-head { font-size: var(--fs-context); line-height: var(--lh-context); }
+.pg-bm-l1, .pg-bm-l2 { display: flex; flex-wrap: wrap; align-items: baseline; }
+.pg-bm-l2 { gap: 0 var(--s2); }
+.pg-bm-l2 { min-height: var(--lh-context); } /* every head two lines, so the plots of a row line up */
+.pg-bm-chg { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.pg-bm-rest { margin-top: var(--s2); }
+.pg-bm-name { font-weight: 600; color: var(--ink); }
+.pg-bm-val { font-variant-numeric: tabular-nums; }
+.pg-bm-dot { font-weight: 400; color: var(--ink-3); white-space: pre; }
+.pg-bm-q { color: var(--ink-3); }
+.pg-bm-plot { margin-top: 6px; }
+.pg-bm > .pg-tv { margin-top: var(--s3); }
+
+/* why the model fails: the two switches over the chart, the group headings in it, the lines and the opened list under it */
+.pg-svg .pg-grp { fill: var(--ink-3); font-weight: 500; letter-spacing: 0.07em; }
+.pg-fail-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s3); margin-top: var(--s2); }
+.pg-check { display: inline-flex; align-items: center; gap: var(--s1); cursor: pointer; font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.pg-check input { margin: 0; accent-color: var(--accent); }
+.pg-fail-ctl + .ui-fig-plot { margin-top: var(--s2); }
+.pg-fail-fig > .ui-note { margin-top: var(--s1); }
+.pg-fail-fig > .ui-fig-plot + .ui-note { margin-top: var(--s2); }
+.pg-linkbtn { all: unset; cursor: pointer; color: var(--accent); white-space: nowrap; }
+.pg-linkbtn:hover { text-decoration: underline; }
+.pg-linkbtn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+.pg-fail-list { margin-top: var(--s4); }
+.pg-fail-list-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s2); margin-bottom: var(--s1); font-size: var(--fs-body); line-height: var(--lh-body); color: var(--ink-2); }
+.pg-fail-list-h b { font-weight: 600; color: var(--ink); }
+.pg-fail-list-h .pg-linkbtn { margin-left: auto; font-size: var(--fs-context); }
+.pg-fail-list .ui-tbl td.wrap { max-width: 56ch; color: var(--ink-2); font-size: var(--fs-context); line-height: var(--lh-context); }
+.pg-tv-cap { margin-top: var(--s3); font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); }
+/* the classifier against the judges' sample: the check under the bars, and in "How it is measured" the table of the
+   classifier's cause (rows) against the judge's (columns), the diagonal in normal ink and the rest dimmed */
+.pg-fail-fig > .pg-fail-check { color: var(--ink-2); }
+.pg-fail-fig .ui-how-t { max-width: none; } /* the table takes the figure's width; its sentences keep the measure */
+.pg-fail-fig .ui-how-t > p { max-width: var(--measure); }
+.pg-cf { margin-top: var(--s2); }
+.pg-cf + p { margin-top: var(--s2); }
+.pg-cf .ui-tbl { font-size: var(--fs-context); line-height: var(--lh-context); }
+.pg-cf .ui-tbl th, .pg-cf .ui-tbl td { padding-left: 10px; }
+.pg-cf .ui-tbl th:first-child, .pg-cf .ui-tbl td:first-child { padding-left: 0; }
+.pg-cf .ui-tbl thead th { white-space: normal; min-width: 4.5em; }
+.pg-cf .ui-tbl td { padding-block: 4px; }
+.pg-cf .pg-cf-on { color: var(--ink); }
+.pg-cf .pg-cf-off { color: var(--ink-3); }
+.pg-svg rect[role="button"]:focus-visible { outline: 2px solid var(--focus); }
+
+/* what luck alone means: short sentences at body size, one measure wide */
+.pg-luck { display: flex; flex-direction: column; gap: var(--s2); max-width: var(--measure); }
+.pg-luck p { font-size: var(--fs-body); line-height: var(--lh-body); color: var(--ink-2); }
+
+/* blind spots: a small table under the causes; raw keys and answers in the monospace, cut, the full text on hover */
+.pg-blind .mono { font-size: var(--fs-context); }
+
+/* what crowned files train on, over time: the round page's fold-out (roundfile.js foldOut, css/roundview.css); inside,
+   the legend and "How it is measured", then a quiet heading, panels and a table view per group */
+.pg-fm-body { padding: var(--s1) 0 0; }
+.pg-fm-body > .ui-legend { margin-top: 0; }
+.pg-fm-body > .pg-bm-sub { margin-top: var(--s5); }
+.pg-fm-body > .pg-tv { margin-top: var(--s2); }
+/* a title that wraps makes its head taller: the plots of a row stay on one line, at the foot of each panel */
+.pg-fm-panel { display: flex; flex-direction: column; min-width: 0; }
+.pg-fm-plot { margin-top: auto; padding-top: 6px; }
+/* inside the fold-out, under the legend: every measure that passes, one line each, then the caution */
+.pg-fm-found { list-style: none; margin: var(--s2) 0 0; padding: 0; display: flex; flex-direction: column; gap: 4px; max-width: var(--measure); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.pg-fm-found li { padding-left: 12px; border-left: 2px solid var(--hair); }
+.pg-fm-body > .pg-fm-caution { margin-top: var(--s1); }
+.pg-fm-body > .ui-how { margin-top: var(--s2); }
+/* the Topics heading with the switch "Main topics | All topics" at its right, and the caption of "Other topics" */
+.pg-fm-body > .pg-fm-gh { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s1) var(--s3); margin-top: var(--s5); }
+.pg-fm-gh > .pg-bm-sub { margin-top: 0; }
+.pg-fm-body > .pg-fm-other { margin-top: var(--s2); }
+/* everything under the first pair behind fold-outs (foldset.js; the control: css/roundview.css rv-fo) */
+.pg > .pg-folds { margin-top: var(--s8); }
+.pg-folds > .rv-fo { scroll-margin-top: var(--s2); }
+.pg-folds .fs-body > :first-child, .pg-folds .fs-body > .sec-body > :first-child { margin-top: 0; }
+/* a fold-out that holds two blocks (Training difficulty): the second stands clear of the first */
+.pg-folds .fs-body > .sec-body + .sec-body:not(:empty) { margin-top: var(--s7); }

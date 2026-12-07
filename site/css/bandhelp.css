@@ -1,0 +1,14 @@
+/* bandhelp.css - "Does training on a difficulty band help that band?" (bandhelp.js), in the Training difficulty fold-out on
+   Progress: the switches, the axis captions around the five small panels (one svg; its text is the page's 12 px chart text,
+   .pg-svg in progress.css), the note under them and the table view. */
+
+.bh .ui-fig-plot { margin-top: var(--s2); min-width: 0; }
+.bh-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s3); }
+.bh-quiet { margin-top: var(--s1); max-width: var(--measure); font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); }
+.bh-axis { margin-top: var(--s2); font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); }
+.bh-axis.bh-x { margin-top: 4px; }
+.bh-plot { margin-top: var(--s1); min-width: 0; }
+.bh-plot .pg-svg { overflow: visible; }
+.bh-note { margin-top: var(--s1); max-width: var(--measure); font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); }
+.bh .pg-tv { margin-top: var(--s2); }
+.bh-wait { height: 0; }

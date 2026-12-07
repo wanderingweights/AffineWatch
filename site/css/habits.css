@@ -1,0 +1,39 @@
+/* styles for "Habits" on Progress (habits.js): the defending model's habits round by round, the pooled effect of a merged
+   crown on untrained questions, and one round's entries. Tokens, type, spacing, ui-* components and the 12 px chart text
+   (.pg-svg) come from styles.css and css/progress.css; this file only lays out the small multiples and the rows. */
+
+.hb { min-width: 0; }
+.hb-wait { height: 0; }
+.hb-about { margin-bottom: var(--s3); }
+.hb-about .ui-how-t { max-width: var(--measure); }
+.hb-list { margin: var(--s1) 0; padding-left: 1.2em; }
+.hb-list li { margin: 2px 0; }
+
+/* each figure: its key right above its charts; a quiet line where the view needs one */
+.hb-fig { margin-top: var(--s6); }
+.hb-fig:first-of-type { margin-top: var(--s3); }
+.hb-key { margin: 0 0 var(--s2); }
+.hb-switch { margin: 0 0 var(--s2); }
+.hb-quiet { margin: 0 0 var(--s2); max-width: var(--measure); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); }
+
+/* small multiples: as many columns as fit at 300 px or more, one on a phone */
+.hb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--s4) var(--s5); }
+.hb-panel { min-width: 0; }
+.hb-read { margin: 0 0 var(--s1); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.hb-read b { color: var(--ink); font-weight: 600; }
+.hb-plot { min-width: 0; }
+.hb-svg { display: block; max-width: 100%; }
+
+/* the pooled effect: a row per habit, its name at the left of its strip; one scale per kind, its numbers under it */
+.hb-forest { display: flex; flex-direction: column; gap: var(--s3); max-width: 760px; }
+.hb-fam { display: flex; flex-direction: column; }
+.hb-frow { display: grid; grid-template-columns: minmax(96px, 30%) minmax(0, 1fr); align-items: center; column-gap: var(--s2); }
+.hb-fname { font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); overflow-wrap: anywhere; }
+.hb-unit { color: var(--ink-3); font-size: var(--fs-label); line-height: var(--lh-label); }
+.hb-strip { min-width: 0; }
+.hb-arow { margin-top: 2px; }
+
+@media (max-width: 759px) {
+  .hb-grid { grid-template-columns: minmax(0, 1fr); }
+  .hb-frow { grid-template-columns: minmax(84px, 34%) minmax(0, 1fr); }
+}

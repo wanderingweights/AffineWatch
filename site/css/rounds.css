@@ -1,0 +1,27 @@
+/* styles for the Rounds page (rounds.js). Tokens, type, spacing and the ui-* components come from styles.css.
+   rd-  the Rounds page table */
+
+/* ---------- the Rounds page ---------- */
+
+/* the Outcome column: what the round decided in the row's strong weight, then what became of its crown (and the gain of its
+   retest), then a state mark. Each is a unit that wraps whole, so a table too narrow for one line breaks between them. */
+.ui-tbl td.rd-outcome { white-space: normal; min-width: 15em; }
+.rd-out { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: var(--s1); }
+.rd-out > * { white-space: nowrap; }
+.rd-out > :has(+ .ui-state) { margin-right: var(--s1); } /* the space before a mark is trailing, so a mark that wraps starts flush left */
+.rd-out-crown { font-weight: 500; color: var(--ink); }
+.rd-out-fate { color: var(--ink-2); }
+
+/* a long column head wraps instead of widening the column */
+.ui-tbl th.rd-long { white-space: normal; min-width: 9em; }
+.ui-tbl th.rd-long .ui-sort { text-align: left; }
+
+/* a number and a word side by side: the numbers of the column line up and so do the words */
+.rd-pair { display: inline-flex; align-items: baseline; gap: var(--s1); }
+.rd-pair-n { display: inline-block; min-width: 2.5em; text-align: right; }
+.rd-pair-n.left { min-width: 1.5em; text-align: left; }
+.rd-sub { display: block; font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); }
+.ui-tbl .rd-left { text-align: left; }
+.ui-tbl th.rd-left .ui-sort { flex-direction: row; text-align: left; }
+
+.rd-na { color: var(--ink-3); }

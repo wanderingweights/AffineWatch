@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Affine Watch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="css/question.css">
+<link rel="stylesheet" href="css/fulltext.css">
+<link rel="stylesheet" href="css/monitor.css">
+<link rel="stylesheet" href="css/board.css">
+<link rel="stylesheet" href="css/exploits.css">
+<link rel="stylesheet" href="css/testpool.css">
+<link rel="stylesheet" href="css/progress.css">
+<link rel="stylesheet" href="css/range.css">
+<link rel="stylesheet" href="css/gainrounds.css">
+<link rel="stylesheet" href="css/trainedtime.css">
+<link rel="stylesheet" href="css/habits.css">
+<link rel="stylesheet" href="css/firstpass.css">
+<link rel="stylesheet" href="css/trainbands.css">
+<link rel="stylesheet" href="css/bandhelp.css">
+<link rel="stylesheet" href="css/trainhard.css">
+<link rel="stylesheet" href="css/rounds.css">
+<link rel="stylesheet" href="css/roundview.css">
+<link rel="stylesheet" href="css/lanes.css">
+<script src="vendor/d3.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" id="brand" href="?page=monitor">Affine Watch</a>
+    <nav class="pages" id="pages" aria-label="Pages"></nav>
+    <div class="fresh" id="fresh" aria-live="off"></div>
+    <span class="theme-slot" id="theme-slot"></span>
+  </div>
+</header>
+<div id="error-banner" class="banner" role="alert" hidden></div>
+<main id="main" class="wrap"><p class="loading">Loading data</p></main>
+<footer class="foot" id="foot"></footer>
+</body>
+</html>

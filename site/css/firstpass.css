@@ -1,0 +1,6 @@
+/* styles for "First-time passes" on the Progress page (firstpass.js). Its rows on the round axis are the gain section's
+   (css/gainrounds.css, css/board.css): the block's root carries both classes, gr and fp, so the header, the line above the
+   rows, the readings, the families of rows and the table view look as they do there. Nothing else differs; this file keeps
+   the block's own root rule, one stylesheet per block. Tokens, type, spacing and the ui-* components come from styles.css. */
+
+.fp { min-width: 0; }

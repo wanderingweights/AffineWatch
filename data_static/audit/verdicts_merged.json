@@ -1,0 +1,3791 @@
+[
+ {
+  "qid": "b00q00",
+  "id": "gen:6037",
+  "source": "gen",
+  "problem": "Given that the sum of the first $n$ terms of a sequence $\\{a_{n}\\}$ is $S_{n}=3n^{2}-2n+1$, then the general term of the sequence $a_{n}$ is ______.",
+  "key": "{a_n}=\\begin{cases} 2, & n=1 \\\\ 6n-5, & n\\geq 2 \\end{cases}",
+  "first": {
+   "qid": "b00q00",
+   "my_answer": "a_1=2; a_n=6n-5 (n>=2)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "a1=S1=2, a_n=S_n-S_{n-1}=6n-5 for n>=2; matches key."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q01",
+  "id": "gen:2630",
+  "source": "gen",
+  "problem": "If $\\omega$ is a faithful normal state on a von Neumann algebra $R$ and there are projection operators $P_1, P_2, \\ldots \\in R$ such that $\\omega(P_n) \\rightarrow 0$ as $n \\rightarrow \\infty$, does this imply that the $P_n$ converge to $0$ in the strong operator topology? Assume $R$ admits a separating vector and the faithful normal states are induced by such vectors.",
+  "key": "Yes",
+  "first": {
+   "qid": "b00q01",
+   "my_answer": "Yes",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "omega(P_n)=||P_n xi||^2->0 and ||P_n x' xi||<=||x'|| ||P_n xi||; xi is cyclic for R', so P_n->0 strongly on a dense set, hence everywhere."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q02",
+  "id": "gen:4586",
+  "source": "gen",
+  "problem": "In an isosceles triangle \\(ABC\\) with \\(AB = BC\\), an interior point \\(O\\) has distances to sides \\(AB\\), \\(BC\\), and \\(AC\\) of 2, 3, and 5 respectively. If the sum of the height measurements of triangle \\(ABC\\) is 30, calculate the measure of the height relative to \\(BC\\).",
+  "key": "\\dfrac{15}{2}",
+  "first": {
+   "qid": "b00q02",
+   "my_answer": "10 or 15/2",
+   "verdict": "multiple_answers",
+   "confidence": "medium",
+   "reason": "With AB=BC=a, AC=b, the area relation gives 2A=5(a+b), and the height-sum condition reduces to 2t^2-3t+1=0 with t=b/a, so t=1 or t=1/2. t=1 (equilateral, heights 10,10,10, point interior since 2+3+5=10) gives height 10; t=1/2 gives 15/2. The problem does not exclude the equilateral case."
+  },
+  "second": {
+   "qid": "b00q02",
+   "my_answer": "10 or 15/2",
+   "agree": true,
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "With t=AC/AB, area relation 2A=5(a+b) and height sum 30 give 2t^2-3t+1=0, so t=1 (equilateral, height 10, point interior since 2+3+5=10) or t=1/2 (height 15/2). Nothing excludes the equilateral case, so both are valid."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "multiple_answers"
+ },
+ {
+  "qid": "b00q03",
+  "id": "dapo:7216",
+  "source": "dapo",
+  "problem": "An integer is called parity-monotonic if its decimal representation $a_{1}a_{2}a_{3}\\cdots a_{k}$ satisfies $a_{i}<a_{i+1}$ if $a_{i}$ is odd, and $a_{i}>a_{i+1}$ if $a_{i}$ is even. How many four-digit parity-monotonic integers are there?",
+  "key": "640",
+  "first": {
+   "qid": "b00q03",
+   "my_answer": "640",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Brute-force enumeration gives 640."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q04",
+  "id": "gen:7183",
+  "source": "gen",
+  "problem": "What is the least surface area of a box that can contain 24 cylindrical candies, each with a diameter of 1 and height of 1? The box should be constructible out of paper.",
+  "key": "30+12\\sqrt3",
+  "first": {
+   "qid": "b00q04",
+   "my_answer": "30+12*sqrt3",
+   "verdict": "OK",
+   "confidence": "low",
+   "reason": "A 3 x (1+sqrt3) x 3 box holds 3 layers of 8 hex-packed candies (rows 3,2,3), and its surface area is 30+12sqrt3, so the key is achievable. I did not prove it is minimal."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q05",
+  "id": "dapo:13054",
+  "source": "dapo",
+  "problem": "Example 4.10. Solve the differential equation:\n\n$$\ny^{\\prime}+y \\cdot \\tan x=\\cos ^{2} x\n$$",
+  "key": "\\cosx(\\sinx+C)",
+  "first": {
+   "qid": "b00q05",
+   "my_answer": "y=cos x (sin x + C)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Integrating factor 1/cos x gives (y/cos x)'=cos x, so y=cos x(sin x+C)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q06",
+  "id": "dmath:7",
+  "source": "dmath",
+  "problem": "Determine whether the following implication is true or false: For a sequence \\(\\{a_n\\}\\) of positive operators in \\(B(H)\\), if \\(\\|a_n-a\\| \\to 0\\), then \\(\\|a_n^{\\frac{1}{2}}-a^{\\frac{1}{2}}\\| \\to 0\\).",
+  "key": "True",
+  "first": {
+   "qid": "b00q06",
+   "my_answer": "True",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "The square root is norm-continuous on positive operators (polynomial approximation of sqrt on a bounded interval)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q07",
+  "id": "dapo:12053",
+  "source": "dapo",
+  "problem": "13. (BUL) ${ }^{\\mathrm{IMO} 6}$ Determine the least possible value of $f(1998)$, where $f$ is a function from the set $\\mathbb{N}$ of positive integers into itself such that for all $m, n \\in \\mathbb{N}$,  $$ f\\left(n^{2} f(m)\\right)=m[f(n)]^{2} $$",
+  "key": "120",
+  "first": {
+   "qid": "b00q07",
+   "my_answer": "120",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Known IMO 1998 P6 answer."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q08",
+  "id": "gen:281",
+  "source": "gen",
+  "problem": "B1. For the linear function $f$, the following holds:\n\na) If its slope is increased by 1 and the y-intercept by 2, its value at some $x_{0}$ increases by 5.\n\nb) If this $x_{0}$ is decreased by 2, the function $f$ has six times the value at $x_{0}$.\n\nc) The graph of the function $f$ passes through the point $A(4,-3)$.\n\nWrite the appropriate relationships and calculate the formula for $f(x)$ and the value of $x_{0}$.",
+  "key": "f(x)=-5x+17x_0=3",
+  "first": {
+   "qid": "b00q08",
+   "my_answer": "f(x)=-5x+17, x0=3",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "(a) gives x0=3; (b) f(1)=6f(3) gives -17k=5n; (c) 4k+n=-3, so k=-5, n=17. The key's concatenated string has the same content."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q09",
+  "id": "dapo:10297",
+  "source": "dapo",
+  "problem": "fantasticbobob is proctoring a room for the SiSiEyMB with $841$ seats arranged in $29$ rows and $29$ columns. The contestants sit down, take part 1 of the contest, go outside for a break, and come back to take part 2 of the contest. fantasticbobob sits among the contestants during part 1, also goes outside during the break, but when he returns, he finds that his seat has been taken. Furthermore, each of the $840$ contestants now sit in a chair horizontally or vertically adjacent to their original chair. How many seats could fantasticbobob have started in?",
+  "key": "421",
+  "first": {
+   "qid": "b00q09",
+   "my_answer": "421",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Checkerboard parity: if he starts on a white square, the 421 black-seat contestants must all move into only 420 white seats, which is impossible. So he started on one of the 421 black squares (achievable)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q10",
+  "id": "nmv2:418",
+  "source": "nmv2",
+  "problem": "Let \\(a, b, c\\) be positive numbers, not all equal, such that \\(a + b + c = 3\\). Find the best constant \\(k\\) such that\n\\[\n\\frac{a^4 + b^4 + c^4 - 3}{a^3 + b^3 + c^3 - 3} \\geq k.\n\\]",
+  "key": "\\( 6\\sqrt{7} - 14 \\)",
+  "first": {
+   "qid": "b00q10",
+   "my_answer": "6sqrt7-14",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "A numerical minimisation over the simplex gives an infimum of 1.874508, which equals 6sqrt7-14."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q11",
+  "id": "gen:108",
+  "source": "gen",
+  "problem": "## Task 3 - 240623\n\nThree motorcyclists, Rainer, J\u00fcrgen, and Frank, start from the same place in Karl-Marx-City at the same time; they drive on the same road in the direction of Leipzig.\n\nRainer covers a distance of 9 kilometers in every 10 minutes with his motorcycle, J\u00fcrgen drives 8 kilometers in every 10 minutes, and Frank only 6 kilometers.\n\nHow great are the distances between Rainer and J\u00fcrgen, between Rainer and Frank, and between J\u00fcrgen and Frank after one hour, if each driver has maintained their speed up to this point?",
+  "key": "6",
+  "first": {
+   "qid": "b00q11",
+   "my_answer": "R-J 6 km, R-F 18 km, J-F 12 km",
+   "verdict": "partial_key",
+   "confidence": "high",
+   "reason": "After 1 h the positions are 54, 48 and 36 km. The problem asks for three distances (6, 18, 12 km) but the key gives only 6."
+  },
+  "second": {
+   "qid": "b00q11",
+   "my_answer": "6 km (R-J), 18 km (R-F), 12 km (J-F)",
+   "agree": true,
+   "verdict": "partial_key",
+   "confidence": "high",
+   "reason": "Positions after 1 h are 54, 48, 36 km, so three distances 6, 18, 12 are requested; the key carries only the first."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "partial_key"
+ },
+ {
+  "qid": "b00q12",
+  "id": "gen:6118",
+  "source": "gen",
+  "problem": "Solve the equation $a^4 + b^4 - c^4 - d^4 = 2016$ for $a, b, c, d \\in \\mathbb{N}$.",
+  "key": "(a,b,c,d)=(7,4,5,2)",
+  "first": {
+   "qid": "b00q12",
+   "my_answer": "e.g. (7,4,5,2), (32,32,10,38), (32,48,18,50) and permutations",
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "A search finds other solutions: 32^4+32^4-10^4-38^4=2016 and 32^4+48^4-18^4-50^4=2016. Swapping a<->b or c<->d also gives new solutions. The key presents (7,4,5,2) as if unique."
+  },
+  "second": {
+   "qid": "b00q12",
+   "my_answer": "not unique: (7,4,5,2), (4,7,5,2), (7,4,2,5), (32,32,10,38), ...",
+   "agree": true,
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "7^4+4^4-5^4-2^4=2016 checks, but so does 2*32^4-10^4-38^4=2097152-10000-2085136=2016, and swapping a<->b or c<->d gives further solutions. 'Solve the equation' asks for the solution set; the key lists one tuple as if unique."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "multiple_answers"
+ },
+ {
+  "qid": "b00q13",
+  "id": "gen:3281",
+  "source": "gen",
+  "problem": "How many digits does the number \\(2^{100}\\) have? What are its last three digits? (Give the answers without calculating the power directly or using logarithms!) If necessary, how could the power be quickly calculated?",
+  "key": "376",
+  "first": {
+   "qid": "b00q13",
+   "my_answer": "31 digits; last three 376",
+   "verdict": "partial_key",
+   "confidence": "high",
+   "reason": "The problem asks for both the digit count (31) and the last three digits (376), plus a method. The key gives only 376."
+  },
+  "second": {
+   "qid": "b00q13",
+   "my_answer": "31 digits; last three 376",
+   "agree": true,
+   "verdict": "partial_key",
+   "confidence": "high",
+   "reason": "Problem asks for digit count (31), last three digits (376) and a method; key holds only 376."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "partial_key"
+ },
+ {
+  "qid": "b00q14",
+  "id": "gen:5279",
+  "source": "gen",
+  "problem": "How many permutations of the string \"AAABBBCCC\" are there such that no two A's, B's, or C's are adjacent?",
+  "key": "174",
+  "first": {
+   "qid": "b00q14",
+   "my_answer": "174",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Brute-force enumeration gives 174."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q15",
+  "id": "gen:2840",
+  "source": "gen",
+  "problem": "Consider the group action of $GL(m,k)\\times GL(n,k)$ on the set $M(m\\times n, k)$ defined by $(g_1,g_2)\\circ x = g_1 x g_2^{-1}$. Is it true that for any two matrices $x$ and $y$ of the same rank, there exist matrices $g_1 \\in GL(m,k)$ and $g_2 \\in GL(n,k)$ such that $g_1 x g_2^{-1} = y$?",
+  "key": "Yes",
+  "first": {
+   "qid": "b00q15",
+   "my_answer": "Yes",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Rank normal form: every rank-r matrix is equivalent to [I_r 0;0 0]."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q16",
+  "id": "dmath:242",
+  "source": "dmath",
+  "problem": "Determine whether the Sorgenfrey Line is monotonically monolithic.",
+  "key": "No",
+  "first": {
+   "qid": "b00q16",
+   "my_answer": "No",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "The Sorgenfrey line is separable with network weight c, so it is not even monolithic, and therefore not monotonically monolithic."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q17",
+  "id": "gen:6905",
+  "source": "gen",
+  "problem": "Find all positive real numbers \\( a \\) such that for all positive real numbers \\( t_1, t_2, t_3, t_4 \\) with \\( t_1 t_2 t_3 t_4 = a^4 \\), the inequality \n\\[ \\frac{1}{\\sqrt{1+t_1}} + \\frac{1}{\\sqrt{1+t_2}} + \\frac{1}{\\sqrt{1+t_3}} + \\frac{1}{\\sqrt{1+t_4}} \\leq \\frac{4}{\\sqrt{1+a}} \\]\nholds.",
+  "key": "\\;0<a\\le\\frac{7}{9}\\;",
+  "first": {
+   "qid": "b00q17",
+   "my_answer": "0<a<=7/9",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Letting three t_i->0 forces 3<=4/sqrt(1+a), i.e. a<=7/9. A random search at a=7/9 finds no violation."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q18",
+  "id": "nmv2:739",
+  "source": "nmv2",
+  "problem": "For which integers $ n>1$ and real numbers $ r$ does the curve $ y=x^{n}+rx$ contain the vertices of a rectangle?",
+  "key": "\\( n \\) is odd and \\( r < -\\frac{2\\sqrt{n}}{n-1} \\)",
+  "first": {
+   "qid": "b00q18",
+   "my_answer": "n odd, r < -2sqrt(n)/(n-1)",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "For even n the graph is strictly convex, so it contains no 4 rectangle vertices. For odd n, a centred rectangle needs x^2+f(x)^2 to be non-monotone on x>0, which reduces to discriminant (n-1)^2 r^2>4n with r<0. This matches the key."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b00q19",
+  "id": "dmath:109",
+  "source": "dmath",
+  "problem": "Let $D$ be a finite central division algebra over its center $Z$. Consider a maximum subfield $F$ of $D$, meaning there is no larger subfield $G$ of $D$ such that $G$ properly includes $F$. Is the dimension of $F$ over $Z$ an invariant, i.e., is $\\dim_Z F$ the same for all maximum subfields of $D$?",
+  "key": "Yes",
+  "first": {
+   "qid": "b00q19",
+   "my_answer": "Yes",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Every maximal subfield equals its own centralizer, so its dimension over Z is the degree sqrt(dim_Z D)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q00",
+  "id": "nmv2:294",
+  "source": "nmv2",
+  "problem": "Triangle $ABC$ has side lengths $AB=15$, $BC=13$, and $AC=14$. A semicircle is inscribed in $\\triangle ABC$ with its base on $\\overline{AC}$ and center $D$. Another semicircle is tangent to $\\overline{AB}$, $\\overline{BC}$, and the first semicircle with its base parallel to $\\overline{AC}$. This sequence is continued infinitely. The sum of the perimeters of the semicircles can be expressed as $a+b\\pi$ for positive integers $a$ and $b$. Find $a+b$.",
+  "key": "36",
+  "first": {
+   "qid": "b01q00",
+   "my_answer": "36",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "r1=2*84/28=6; each next semicircle sits in a homothetic triangle of ratio 1/2 about B, so radii 6,3,1.5,... sum 12; perimeters sum 12pi+24."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q01",
+  "id": "gen:4464",
+  "source": "gen",
+  "problem": "Alexey has a device that measures the distance from all the vertices of a cube and the intersection points of the diagonals of the faces to a selected plane. He observed that there are only two different numbers among all the measurements, with the smallest being $2$. What is the edge length of the cube?",
+  "key": "8",
+  "first": {
+   "qid": "b01q01",
+   "my_answer": "8 or 4*sqrt(3)",
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "Plane parallel to a face at height a/4 gives distances a/4 and 3a/4 (a=8), but a plane perpendicular to a space diagonal through the center gives distances a/(2sqrt3) and a*sqrt3/2, so a=4sqrt3 also works (verified numerically). Key gives only 8."
+  },
+  "second": {
+   "qid": "b01q01",
+   "my_answer": "8 or 4*sqrt(3)",
+   "agree": true,
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "Plane parallel to a face at a/4 gives distances a/4, 3a/4 (a=8). The plane through the centre perpendicular to a space diagonal gives a/(2sqrt3) for 6 vertices and all 6 face centres and a*sqrt3/2 for 2 vertices, so a=4sqrt3 is equally valid."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "multiple_answers"
+ },
+ {
+  "qid": "b01q02",
+  "id": "math:7085",
+  "source": "math",
+  "problem": "Let $ABC$ be a triangle.  There exists a positive real number $k$, such that if the altitudes of triangle $ABC$ are extended past $A$, $B$, and $C$, to $A'$, $B'$, and $C'$, as shown, such that $AA' = kBC$, $BB' = kAC$, and $CC' = kAB$, then triangle $A'B'C'$ is equilateral.\n\n[asy]\nunitsize(0.6 cm);\n\npair[] A, B, C;\npair D, E, F;\n\nA[0] = (2,4);\nB[0] = (0,1);\nC[0] = (5,0);\nD = (A[0] + reflect(B[0],C[0])*(A[0]))/2;\nE = (B[0] + reflect(C[0],A[0])*(B[0]))/2;\nF = (C[0] + reflect(A[0],B[0])*(C[0]))/2;\nA[1] = A[0] + (1/sqrt(3))*(rotate(90)*(C[0] - B[0]));\nB[1] = B[0] + (1/sqrt(3))*(rotate(90)*(A[0] - C[0]));\nC[1] = C[0] + (1/sqrt(3))*(rotate(90)*(B[0] - A[0]));\n\ndraw(A[0]--B[0]--C[0]--cycle);\ndraw(A[1]--D);\ndraw(B[1]--E);\ndraw(C[1]--F);\n\nlabel(\"$A$\", A[0], NW);\ndot(\"$A'$\", A[1], N);\nlabel(\"$B$\", B[0], S);\ndot(\"$B'$\", B[1], SW);\nlabel(\"$C$\", C[0], S);\ndot(\"$C'$\", C[1], SE);\n[/asy]\n\nFind $k$.",
+  "key": "\\frac{1}{\\sqrt{3}}",
+  "first": {
+   "qid": "b01q02",
+   "my_answer": "1/sqrt(3)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Standard result; matches key."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q03",
+  "id": "gen:125",
+  "source": "gen",
+  "problem": "For \\( A, B > 0 \\), determine the range of \\( X \\) such that \\(\\left(\\frac{A^X + B^X}{2}\\right)^{1/X} \\geq (AB)^{1/2}\\).",
+  "key": "\\( X > 0 \\)",
+  "first": {
+   "qid": "b01q03",
+   "my_answer": "X>0",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Power mean M_X >= G for X>0, <= G for X<0 (A != B); X=0 undefined. Equality case A=B is a trivial edge case."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q04",
+  "id": "dapo:4062",
+  "source": "dapo",
+  "problem": "Evaluate the double series\n$$\n\\sum_{j=0}^{\\infty} \\sum_{k=0}^{\\infty} 2^{-3 k-j-(k+n)^{2}}\n$$The answer is in the form \\frac{m}{n}, where gcd(m, n) = 1. Please provide the value of m + n.",
+  "key": "7",
+  "first": {
+   "qid": "b01q04",
+   "my_answer": "4/3 -> 7 (reading n as j)",
+   "verdict": "ill_posed",
+   "confidence": "medium",
+   "reason": "Exponent contains (k+n)^2 with n undefined (and n is reused in m/n); as written the sum depends on a free parameter. Only under the presumed typo (k+j)^2 does it equal 4/3, giving 7."
+  },
+  "second": {
+   "qid": "b01q04",
+   "my_answer": "as written 2*sum_k 2^{-3k-(k+n)^2}, depends on n; 4/3 (m+n=7) only if exponent is (k+j)^2",
+   "agree": true,
+   "verdict": "ill_posed",
+   "confidence": "high",
+   "reason": "n is undefined in the exponent (and clashes with the n of m/n), so the sum is a function of a free parameter. The key 7 only follows from the Putnam original with (k+j)^2, which the solver must guess."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "ill_posed"
+ },
+ {
+  "qid": "b01q05",
+  "id": "gen:3899",
+  "source": "gen",
+  "problem": "Does the Witten-Reshetikhin-Turaev invariant detect the hyperelliptic involution on a genus 2 surface? Specifically, if $-I \\in \\mathrm{Mod}(\\Sigma_2)$ is the hyperelliptic involution on the genus 2 surface, is there any $U \\in \\mathrm{Mod}(\\Sigma_2)$ for which $Z(M_U) \\neq Z(M_{-U})$?",
+  "key": "Yes",
+  "first": {
+   "qid": "b01q05",
+   "my_answer": "Yes",
+   "verdict": "OK",
+   "confidence": "low",
+   "reason": "Research-level; known result (Jorgensen-type computation on mapping tori) that WRT invariants detect the hyperelliptic involution in genus 2. Cannot fully verify."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q06",
+  "id": "math:4523",
+  "source": "math",
+  "problem": "Let $f(n)$ be the integer closest to $\\sqrt[4]{n}.$ Find $\\sum_{k=1}^{1995}\\frac 1{f(k)}.$",
+  "key": "400",
+  "first": {
+   "qid": "b01q06",
+   "my_answer": "400",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "AIME 1995; f(k)=m for 2m^3-... blocks of size 4m^3+m, giving 4m^2+1 per block; total 400."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q07",
+  "id": "gen:2253",
+  "source": "gen",
+  "problem": "Suppose the total population of hominids, $N(t)$, consists of a population of Neanderthals, $x(t)$, and humans, $y(t)$, such that $N(t) = x(t) + y(t)$. The total population satisfies the logistic equation: \n\\[ \\frac{dN}{dt} = rN\\left(1 - \\frac{N}{K}\\right) - \\beta N, \\]\nwhere $K$ is the total carrying capacity for all hominids combined and $\\beta$ is their mortality rate. Assume $r > \\beta > 0$. \n\nWrite down two coupled differential equations for $x(t)$ and $y(t)$ in the form:\n\\[ \\frac{dx}{dt} = x(F(x,y) - \\beta), \\]\n\\[ \\frac{dy}{dt} = y(F(x,y) - \\beta), \\]\nwhere $F(x,y)$ is the same in both equations.",
+  "key": "\\( F(x,y) = r\\left(1 - \\frac{x+y}{K}\\right) \\)",
+  "first": {
+   "qid": "b01q07",
+   "my_answer": "F=r(1-(x+y)/K)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Summing gives dN/dt=N(F-beta), matching the logistic equation."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q08",
+  "id": "dapo:11315",
+  "source": "dapo",
+  "problem": "In a party of $2020$ people, some pairs of people are friends. We define a person's popularity as the size of the largest group of people in the party containing them such that every pair of people in that group are friends. A person has a popularity number of $1$ if they have no friends. What is the largest possible number of distinct popularities in the party?",
+  "key": "1010",
+  "first": {
+   "qid": "b01q08",
+   "my_answer": "1010",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Max value M needs M people of popularity M plus one person per other value: M+(m-1)<=2020 with M>=m gives m<=1010; achieved by a 1010-clique plus pendants joined to v-1 clique members."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q09",
+  "id": "gen:6471",
+  "source": "gen",
+  "problem": "Determine the values of $x$ for which the series \\(\\sum_{n=2}^\\infty \\Bigg|\\frac{x^n}{n(\\log n)^2}\\Bigg|\\) converges. Analyze the limit obtained from the Ratio Test:\n\\[ \\lim_{n\\to\\infty}(x)\\Bigg(\\frac{2\\log n + (\\log n)^2}{2\\log(n+1)+\\big(\\log(n+1)\\big)^2}\\Bigg) \\] to find the convergence region of the series.",
+  "key": "[-1, 1]",
+  "first": {
+   "qid": "b01q09",
+   "my_answer": "[-1,1]",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Ratio test gives |x|<1; at |x|=1 sum 1/(n log^2 n) converges."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q10",
+  "id": "gen:532",
+  "source": "gen",
+  "problem": "Each block on the grid shown in the figure is 1 unit by 1 unit. Suppose we wish to walk from $A$ to $B$ via an 8 unit path, but we must stay on the grid \u2014 no cutting across blocks. How many different paths can we take? Assume the grid is 6 units wide and 5 units tall.",
+  "key": "56",
+  "first": {
+   "qid": "b01q10",
+   "my_answer": "cannot determine",
+   "verdict": "needs_figure",
+   "confidence": "high",
+   "reason": "Positions of A and B on the grid are only in the missing figure; an 8-unit path count (56 = C(8,3)) depends on their relative offset."
+  },
+  "second": {
+   "qid": "b01q10",
+   "my_answer": "undetermined without figure (56 only if B is 5 across, 3 up from A)",
+   "agree": true,
+   "verdict": "needs_figure",
+   "confidence": "high",
+   "reason": "A and B positions are only in the figure; the stated 6x5 grid corner-to-corner would need 11 units, not 8, so the text cannot pin down the offset that gives C(8,3)=56."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "needs_figure"
+ },
+ {
+  "qid": "b01q11",
+  "id": "gen:3330",
+  "source": "gen",
+  "problem": "Find two such common fractions - one with a denominator of 8, the other with a denominator of 13 - so that they are not equal, but the difference between the larger and the smaller of them is as small as possible.\n\n#",
+  "key": "\\frac{3}{8},\\frac{5}{13}",
+  "first": {
+   "qid": "b01q11",
+   "my_answer": "3/8 & 5/13 or 5/8 & 8/13 (diff 1/104)",
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "Minimal difference |13a-8b|/104 = 1/104 is achieved by several pairs, e.g. 3/8,5/13 and 5/8,8/13 (plus improper ones); key gives one pair as unique."
+  },
+  "second": {
+   "qid": "b01q11",
+   "my_answer": "min difference 1/104: 3/8 & 5/13, or 5/8 & 8/13",
+   "agree": true,
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "|13a-8b|=1 has two proper-fraction solutions: (3,5) giving 39/104 vs 40/104 and (5,8) giving 65/104 vs 64/104. Key lists only the first."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "multiple_answers"
+ },
+ {
+  "qid": "b01q12",
+  "id": "gen:484",
+  "source": "gen",
+  "problem": "How many ways are there to arrange in a row 6 red balls, 6 yellow balls, and 2 blue balls such that there are no adjacent red balls and no adjacent blue balls?",
+  "key": "2156",
+  "first": {
+   "qid": "b01q12",
+   "my_answer": "2156",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Verified by DP enumeration."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q13",
+  "id": "gen:3122",
+  "source": "gen",
+  "problem": "The Megatek Corporation is displaying its distribution of employees by department in a circle graph. The size of each sector of the graph represents a department and is proportional to the percentage of total employees in that department. The following information is given about the departments and their respective angles in the circle graph:\n\n- Manufacturing department takes up 54\u00b0 of the circle,\n- HR department takes up twice the angle of the manufacturing department,\n- Sales department takes up half the angle of the HR department,\n- R&D department takes up the remaining angle of the circle.\n\nUsing the given information, determine the percentage of Megatek employees in each department.",
+  "key": "40\\%",
+  "first": {
+   "qid": "b01q13",
+   "my_answer": "Mfg 15%, HR 30%, Sales 15%, R&D 40%",
+   "verdict": "partial_key",
+   "confidence": "high",
+   "reason": "Problem asks for the percentage of each department; key gives only R&D's 40%."
+  },
+  "second": {
+   "qid": "b01q13",
+   "my_answer": "Manufacturing 15%, HR 30%, Sales 15%, R&D 40%",
+   "agree": true,
+   "verdict": "partial_key",
+   "confidence": "high",
+   "reason": "Angles 54, 108, 54, 144 give 15/30/15/40 percent. The problem asks for every department; the key '40%' is only R&D and does not say which department it refers to."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "partial_key"
+ },
+ {
+  "qid": "b01q14",
+  "id": "gen:4412",
+  "source": "gen",
+  "problem": "Given a weighted \\( n \\times n \\) matrix, place \\( n \\) non-attacking rooks such that the sum of the values of the squares they occupy is minimal.",
+  "key": "\\displaystyle \\min_{\\sigma\\in S_n}\\;\\sum_{i=1}^{n} a_{i,\\sigma(i)}",
+  "first": {
+   "qid": "b01q14",
+   "my_answer": "min over permutations sum a_{i,sigma(i)} (assignment problem / Hungarian algorithm)",
+   "verdict": "ill_posed",
+   "confidence": "medium",
+   "reason": "No concrete matrix is given, so there is no answer to compute; the key merely restates the objective, and an expected response (algorithm vs formula) is not determined."
+  },
+  "second": {
+   "qid": "b01q14",
+   "my_answer": "assignment problem; min over permutations, solved by Hungarian algorithm",
+   "agree": true,
+   "verdict": "ill_posed",
+   "confidence": "high",
+   "reason": "No concrete matrix, so nothing to compute; the key just restates the objective and a natural answer (Hungarian algorithm / O(n^3)) would not match it."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "ill_posed"
+ },
+ {
+  "qid": "b01q15",
+  "id": "gen:5390",
+  "source": "gen",
+  "problem": "Find all functions \\( f: \\mathbb{R}^{+} \\rightarrow \\mathbb{R}^{+} \\) such that\n\\[ f(x + f(y + xy)) = (y + 1) f(x + 1) - 1 \\]\nfor all \\( x, y \\in \\mathbb{R}^+ \\).\n(Note: \\(\\mathbb{R}^+\\) denotes the set of positive real numbers.)",
+  "key": "f(x)=x",
+  "first": {
+   "qid": "b01q15",
+   "my_answer": "f(x)=x",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "f(x)=x checks: x+y+xy = (y+1)(x+1)-1; known unique solution."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q16",
+  "id": "gen:1569",
+  "source": "gen",
+  "problem": "Let $G$ and $G'$ be two finite simple groups, and let $p$ be a prime divisor of both $|G|$ and $|G'|$. Suppose every Sylow $p$-subgroup of $G$ and $G'$ is a cyclic group of prime order $C_p$. If the number of Sylow $p$-subgroups of $G$ is equal to the number of Sylow $p$-subgroups of $G'$, is it true that $G \\cong G'$?",
+  "key": "No",
+  "first": {
+   "qid": "b01q16",
+   "my_answer": "No",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Equal Sylow counts with cyclic Sylow of order p does not force isomorphism (e.g. pairs like A8/PSL(3,4)-type coincidences); answer No is standard."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q17",
+  "id": "math:7191",
+  "source": "math",
+  "problem": "Find $x.$\n\n[asy]\nunitsize(0.7 cm);\n\npair A, B, C, D, O;\n\nO = (0,0);\nA = 4*dir(160);\nB = 5*dir(160 + 180);\nC = 8*dir(20);\nD = 4*dir(20 + 180);\n\ndraw(A--B);\ndraw(C--D);\ndraw(A--C);\ndraw(B--D);\n\nlabel(\"$4$\", (A + O)/2, SW);\nlabel(\"$10$\", (C + O)/2, SE);\nlabel(\"$4$\", (D + O)/2, NW);\nlabel(\"$5$\", (B + O)/2, NE);\nlabel(\"$8$\", (B + D)/2, S);\nlabel(\"$x$\", (A + C)/2, N);\nlabel(\"$A$\", A, W);\nlabel(\"$B$\", B, E);\nlabel(\"$C$\", C, E);\nlabel(\"$D$\", D, W);\nlabel(\"$O$\", O, N);\n[/asy]",
+  "key": "9 \\sqrt{2}",
+  "first": {
+   "qid": "b01q17",
+   "my_answer": "9*sqrt(2)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Triangle BOD: 64=25+16-40cos => cos=-23/40; AC^2=16+100-80cos=162, x=9sqrt2. Figure is supplied via asy."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q18",
+  "id": "gen:1668",
+  "source": "gen",
+  "problem": "Alan writes down a 23-element subset \\( T \\) of \\( S = \\{1, 2, \\dots, 2000\\} \\). Bernard tries to guess \\( T \\) by asking questions where he specifies a subset \\( R \\) of \\( S \\), and Alan responds whether \\( T \\) is a subset of \\( R \\). What is the minimum number of questions Bernard must ask to determine \\( T \\) with certainty?",
+  "key": "178",
+  "first": {
+   "qid": "b01q18",
+   "my_answer": "178 (info-theoretic bound)",
+   "verdict": "OK",
+   "confidence": "low",
+   "reason": "178 = ceil(log2 C(2000,23)) (log2 = 177.58), the lower bound. Queries are equivalent to adaptive group testing with 23 defectives, where achieving the information bound exactly is not generally guaranteed, so the key may be only a lower bound; not flagged as I cannot disprove it."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b01q19",
+  "id": "gen:2786",
+  "source": "gen",
+  "problem": "Determine whether every field extension of degree 2018 is primitive. That is, for a field extension $L/K$ with $[L:K]=2018$, does there exist an element $\\alpha \\in L$ such that $L=K(\\alpha)$? Answer true or false.",
+  "key": "True",
+  "first": {
+   "qid": "b01q19",
+   "my_answer": "True",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "2018=2*1009 is squarefree, so inseparable degree is 1 or p; then L=K(beta,gamma) with beta separable, which is simple."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q00",
+  "id": "dapo:5981",
+  "source": "dapo",
+  "problem": "In the representation of numbers A and B as decimal fractions, the lengths of their minimal periods are equal to 6 and 12, respectively. What might the length of the minimal period in the similar representation of $A + B$ be? Find all answers and provide the sum of these possible lengths.",
+  "key": "16",
+  "first": {
+   "qid": "b02q00",
+   "my_answer": "16 (periods 4 and 12)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Period T of A+B divides 12 and lcm(T,6) must be 12, so T in {4,12}; both achievable; sum 16."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q01",
+  "id": "dapo:4072",
+  "source": "dapo",
+  "problem": "\u6c42\u6700\u5927\u7684\u5b9e\u6570 C\uff0c\u4f7f\u5f97\u4e0d\u7b49\u5f0f\\left(\\ds{k=1}{100}\\df{1}{x_k}\\right)\\left(\\ds{k=1}{100}(x_k^3+2x_k)\\right)-\\left(\\ds{k=1}{100}\\sqrt{x_k^2+1}\\right)^2\\geq C\u5bf9\u4efb\u610f\u4e24\u4e24\u4e0d\u540c\u7684\u6b63\u6574\u6570 x_1, x_2, \\cdots, x_{100} \u6210\u7acb.",
+  "key": "33340000",
+  "first": {
+   "qid": "b02q01",
+   "my_answer": "33340000",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Expression is not minimized at x=1..100; for x_k=m..m+99 it decreases to the infimum n^2(n^2+2)/3 = 33340000 as m grows (checked numerically, also for n=2,3,4)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q02",
+  "id": "polaris:99",
+  "source": "polaris",
+  "problem": "On the segment \\( AB \\), point \\( C \\) is taken, and segments \\( AB \\) and \\( CB \\) serve as diameters of circles. Chord \\( AM \\) touches the smaller circle at point \\( D \\). Line \\( BD \\) intersects the larger circle at point \\( N \\). Given that \\( \\angle DAB = \\boldsymbol{\\alpha} \\) and \\( AB = 2R \\), find the area of quadrilateral \\( ABMN \\).",
+  "key": "R^2\\cos\\alpha(1+\\sin\\alpha)",
+  "first": {
+   "qid": "b02q02",
+   "my_answer": "R^2 cos(a)(1+sin(a))",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Coordinate computation of the shoelace area matches the key for several alpha."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q03",
+  "id": "gen:6544",
+  "source": "gen",
+  "problem": "Determine whether the set of all $n \\times n$ symmetric copositive matrices, defined by the condition $x^T A x \\geq 0$ for all $x \\in \\mathbb{R}^n$ and $x \\geq 0$, is convex.",
+  "key": "Yes",
+  "first": {
+   "qid": "b02q03",
+   "my_answer": "Yes",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Copositive matrices form a convex cone (the condition is linear in A for each fixed x)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q04",
+  "id": "math:5502",
+  "source": "math",
+  "problem": "Find $1_6 + 2_6 + 3_6 + \\cdots + 45_6$. Express your answer in base $6$.",
+  "key": "2003",
+  "first": {
+   "qid": "b02q04",
+   "my_answer": "2003_6",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "45_6 = 29, sum = 435 = 2003_6."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q05",
+  "id": "nmv2:98",
+  "source": "nmv2",
+  "problem": "Let \\(a, b, c, d\\) be positive real numbers satisfying \\(abcd = 4\\) and \\(a^2 + b^2 + c^2 + d^2 = 10\\). Find the possible maximum value of \\(ab + bc + cd + da\\).",
+  "key": "\\(\\sqrt{82}\\)",
+  "first": {
+   "qid": "b02q05",
+   "my_answer": "sqrt(82)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Constrained numerical search gives max 9.05538 = sqrt(82)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q06",
+  "id": "dapo:10780",
+  "source": "dapo",
+  "problem": "Five congruent circles have centers at the vertices of a regular pentagon so that each of the circles is tangent to its two neighbors. A sixth circle (shaded in the diagram below) congruent to the other fi\fve is placed tangent to two of the \ffive. If this sixth circle is allowed to roll without slipping around the exterior of the \ffigure formed by the other fi\fve circles, then it will turn through an angle of $k$ degrees before it returns to its starting position. Find $k$.",
+  "key": "1320",
+  "first": {
+   "qid": "b02q06",
+   "my_answer": "1320",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Center sweeps 132 degrees about each fixed circle (360-108-60-60), rotation doubles it: 5*264 = 1320."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q07",
+  "id": "gen:7355",
+  "source": "gen",
+  "problem": "Suppose there are functions $g,h:\\mathbb{R}^2\\rightarrow\\mathbb{R}$ such that \\(\\dfrac{\\partial}{\\partial y}g(x,y)=\\dfrac{\\partial}{\\partial x}h(x,y)\\) for all $x,y\\in\\mathbb{R}$. Determine if there necessarily exists a function $f:\\mathbb{R}^2\\rightarrow\\mathbb{R}$ such that \\(\\dfrac{\\partial}{\\partial x}f(x,y)=g(x,y)\\) and \\(\\dfrac{\\partial}{\\partial y}f(x,y)=h(x,y)\\) for all $x,y\\in\\mathbb{R}$. Provide a justification for your answer.",
+  "key": "Yes",
+  "first": {
+   "qid": "b02q07",
+   "my_answer": "No (without regularity assumptions)",
+   "verdict": "wrong_key",
+   "confidence": "medium",
+   "reason": "No smoothness is assumed. Take g(x,y)=sign(x), h=0: dg/dy = 0 = dh/dx everywhere, but no f has f_x = sign(x) for all x, since derivatives have the Darboux property. 'Yes' needs C^1 hypotheses that the problem does not state."
+  },
+  "second": {
+   "qid": "b02q07",
+   "my_answer": "No as stated (Yes only if g,h are C^1)",
+   "agree": true,
+   "verdict": "wrong_key",
+   "confidence": "medium",
+   "reason": "No regularity is assumed; g=sign(x), h=0 satisfies g_y=h_x=0 everywhere but g(.,y) is not a derivative (Darboux), so no f exists. Key 'Yes' relies on an unstated C^1 hypothesis; could equally be classed ill_posed."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "wrong_key"
+ },
+ {
+  "qid": "b02q08",
+  "id": "gen:8239",
+  "source": "gen",
+  "problem": "Let $p_1, p_2, \\ldots, p_k$ be distinct prime numbers. Define $f(n, l)$ as the number of elements in the set $\\{n+1, n+2, \\ldots, n+l\\}$ that are divisible by at least one of the primes $p_1, p_2, \\ldots, p_k$. Determine if the following statement is true:\n\\[ \\sup_{n, m, l \\in \\mathbb{N}} |f(n, l) - f(m, l)| = O(k). \\]",
+  "key": "True",
+  "first": {
+   "qid": "b02q08",
+   "my_answer": "True (uncertain)",
+   "verdict": "OK",
+   "confidence": "low",
+   "reason": "Research-level sieve discrepancy question; I could not settle it independently. Not flagged."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q09",
+  "id": "gen:270",
+  "source": "gen",
+  "problem": "Let $f$ be a function from $\\{1,2, \\ldots, 22\\}$ to the positive integers such that $m n \\mid f(m)+f(n)$ for all $m, n \\in\\{1,2, \\ldots, 22\\}$. If $d$ is the number of positive divisors of $f(20)$, compute the minimum possible value of $d$.",
+  "key": "2016",
+  "first": {
+   "qid": "b02q09",
+   "my_answer": "2016",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Matches the known HMMT result; not fully re-derived."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q10",
+  "id": "gen:329",
+  "source": "gen",
+  "problem": "Consider the complex numbers \\( z, z^2, z^3, z^4 \\) in that order. They form a cyclic quadrilateral for certain values of the argument of \\( z \\). Let \\( \\arg z = \\alpha \\), where \\( \\alpha \\) is measured in degrees. If \\( \\alpha \\) is an integer satisfying \\( 1 \\le \\alpha \\le 359 \\), how many such integer values of \\( \\alpha \\) result in a cyclic quadrilateral?",
+  "key": "238",
+  "first": {
+   "qid": "b02q10",
+   "my_answer": "238",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Concyclic needs |z|=1 (the cross-ratio is real iff z+1/z is real). Enumerating integer alpha whose points are distinct and in cyclic order 1,2,3,4 gives 238."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q11",
+  "id": "nmv2:700",
+  "source": "nmv2",
+  "problem": "In an acute scalene triangle, draw all the medians and altitudes. How many triangles are formed in the resulting figure?",
+  "key": "70",
+  "first": {
+   "qid": "b02q11",
+   "my_answer": "70",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Exact enumeration of segment triples on three different acute scalene triangles gives 70 each time."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q12",
+  "id": "gen:6795",
+  "source": "gen",
+  "problem": "Solve the following inequality: $\\frac{x-2}{2}\u2265\\frac{7-x}{3}$.",
+  "key": "x \\geq 4",
+  "first": {
+   "qid": "b02q12",
+   "my_answer": "x >= 4",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "3x-6 >= 14-2x gives x >= 4."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q13",
+  "id": "gen:6332",
+  "source": "gen",
+  "problem": "What is the maximum number of regions you can create using 2 equal-sized circles and 3 straight lines?",
+  "key": "22",
+  "first": {
+   "qid": "b02q13",
+   "my_answer": "21",
+   "verdict": "wrong_key",
+   "confidence": "high",
+   "reason": "In general position V = 3 (line-line) + 12 (line-circle) + 2 (circle-circle) = 17. Euler for a connected arrangement gives F = 1 + V + L = 1 + 17 + 3 = 21, which agrees with the standard formula n(n+1)/2 + m(m-1) + 2mn + 1 for n=3 lines and m=2 circles. 22 comes from wrongly assuming a line's two infinite rays split two different regions."
+  },
+  "second": {
+   "qid": "b02q13",
+   "my_answer": "21",
+   "agree": true,
+   "verdict": "wrong_key",
+   "confidence": "high",
+   "reason": "3 lines give 7 regions; first circle crosses the lines at 6 points (+6 = 13); second circle has 6 line crossings + 2 circle crossings (+8 = 21). General position is achievable with equal radii, and 22 is not attainable."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "wrong_key"
+ },
+ {
+  "qid": "b02q14",
+  "id": "gen:7461",
+  "source": "gen",
+  "problem": "The dominating graph $\\mathcal{D}(H)$ of a graph $H$ is defined as the graph whose vertices are all dominating sets of $H$, with an edge between two dominating sets if one can be obtained from the other by the addition or deletion of a single vertex of $H$. Let $C_n$ be a cycle on $n$ vertices ($n \\ge 3$). It is established that $\\mathcal{D}(C_n)$ has a Hamilton path if and only if $n \\not\\equiv 0 \\pmod k$ for a specific positive integer $k$. What is the exact value of $k$?",
+  "key": "4",
+  "first": {
+   "qid": "b02q14",
+   "my_answer": "4",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Matches the known result that D(C_n) has a Hamilton path iff n is not 0 mod 4."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q15",
+  "id": "gen:5464",
+  "source": "gen",
+  "problem": "In the PokeMarket, a Pokeball costs 200 Pokedollars and a Potion costs 300 Pokedollars. How many different combinations of items can be bought with 12,000 Pokedollars?",
+  "key": "21",
+  "first": {
+   "qid": "b02q15",
+   "my_answer": "21 if exactly 12000 is spent; many more if spending at most 12000",
+   "verdict": "ill_posed",
+   "confidence": "medium",
+   "reason": "2a+3b=120 has 21 solutions, but 'can be bought with 12,000' also reads naturally as 2a+3b<=120, which gives a different count. The problem does not say the money must be spent exactly."
+  },
+  "second": {
+   "qid": "b02q15",
+   "my_answer": "21 if spent exactly; 1261 if at most 12,000",
+   "agree": true,
+   "verdict": "ill_posed",
+   "confidence": "medium",
+   "reason": "2a+3b=120 has 21 nonnegative solutions, but 'can be bought with 12,000' equally allows 2a+3b<=120 (1261). Exact spending is not stated."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "ill_posed"
+ },
+ {
+  "qid": "b02q16",
+  "id": "math:6331",
+  "source": "math",
+  "problem": "How many square units are in the area of the pentagon shown here   with sides of length 15, 20, 27, 24 and 20 units?\n\n[asy]\npair a,b,c,d,e;\na=(0,0);\nb=(24,0);\nc=(24,27);\nd=(5.3,34);\ne=(0,20);\ndraw((0,0)--(24,0)--(24,27)--(5.3,34)--(0,20)--cycle);\ndraw((4.8,32.7)--(6.1,32.2)--(6.6,33.5));\nlabel(\"24\",(12,0),S);\nlabel(\"27\",(24,13.5),E);\nlabel(\"20\",(15,30.5),NE);\nlabel(\"15\",(2.6,27),NW);\nlabel(\"20\",(0,10),W);\ndraw((1.5,0)--(1.5,1.5)--(0,1.5));\ndraw((22.5,0)--(22.5,1.5)--(24,1.5));\n[/asy]",
+  "key": "714",
+  "first": {
+   "qid": "b02q16",
+   "my_answer": "714",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Trapezoid 24*(20+27)/2 = 564 plus the right triangle 15*20/2 = 150 (hypotenuse 25 checks out)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q17",
+  "id": "dapo:5744",
+  "source": "dapo",
+  "problem": "\u5bf9\u4e00\u5207\u6620\u5c04 f:\\{0,1,2,\\cdots,99\\}\\rightarrow\\{0,1,2,\\cdots,99\\}\uff0c\u6c42\u4e0b\u5f0f\u7684\u6700\u5c0f\u53ef\u80fd\u503c\uff1aS=\\ds{x=0}{99}|f(f(x))-((x+1) \\text{mod} 100)|.\u8fd9\u91cc\u7684\u8bb0\u53f7 a \\text{mod} 100 \u8868\u793a\u6b63\u6574\u6570 a \u9664\u4ee5 100 \u6240\u5f97\u7684\u4f59\u6570.\uff08\u8463\u5b50\u8d85\u3001\u5434\u8301\u4f9b\u9898\uff09",
+  "key": "1",
+  "first": {
+   "qid": "b02q17",
+   "my_answer": "1",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "0 is impossible because a 100-cycle has no square root. f(x)=x+50 (x<50), x-49 (50..98), f(99)=50 gives S=1; brute force on small even n also gives 1."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q18",
+  "id": "dapo:12611",
+  "source": "dapo",
+  "problem": "# Task No. 8.1\n\n## Condition:\n\nPostman Pechkin thinks that his watch is 10 minutes slow, but in reality, it is 20 minutes fast. He agreed with Uncle Fyodor to meet at the post office at $12:00$, and then called and said that he wouldn't make it on time and would be 17 minutes late. At what time will Pechkin actually arrive for the meeting?",
+  "key": "11:47",
+  "first": {
+   "qid": "b02q18",
+   "my_answer": "11:47",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "He aims to arrive at what he believes is 12:17, i.e. when his watch reads 12:07, which is actually 11:47."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b02q19",
+  "id": "nmv2:598",
+  "source": "nmv2",
+  "problem": "In a convex quadrilateral $ABCD$, the angles $\\angle A$ and $\\angle C$ are equal, and the bisector of $\\angle B$ passes through the midpoint of the side $CD$. Given that $CD = 3AD$, calculate the ratio $\\frac{AB}{BC}$.",
+  "key": "\\(\\frac{5}{3}\\)",
+  "first": {
+   "qid": "b02q19",
+   "my_answer": "5/3",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Numerical solve with B at the origin and the bisector on the x-axis gives AB/BC = 1.666667 for several angles B, with the quadrilateral convex."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q00",
+  "id": "dapo:13945",
+  "source": "dapo",
+  "problem": "Triangle  $ABC$  has circumcircle  $\\Omega$ . Chord  $XY$  of  $\\Omega$  intersects segment  $AC$  at point  $E$  and segment  $AB$  at point  $F$  such that  $E$  lies between  $X$  and  $F$ . Suppose that  $A$  bisects arc  $\\widehat{XY}$ . Given that  $EC = 7, FB = 10, AF = 8$ , and  $YF - XE = 2$ , find the perimeter of triangle  $ABC$ .",
+  "key": "51",
+  "first": {
+   "qid": "b03q00",
+   "my_answer": "51",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "AX^2=AE*AC=AF*AB gives AE=9, AC=16, AB=18; powers of E,F give EF=8.5; AEF~ABC gives BC=17; perimeter 51."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q01",
+  "id": "gen:6174",
+  "source": "gen",
+  "problem": "Find the number of solutions of the matricial system $(*)$ $ABA=AB+BA-I_3$, $A^3=A$, where $A,B\\in M_3(\\mathbb{Z}/6\\mathbb{Z})$.",
+  "key": "22",
+  "first": {
+   "qid": "b03q01",
+   "my_answer": "22",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Brute force via CRT: 22 solutions mod 2, 1 mod 3, total 22."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q02",
+  "id": "polaris:281",
+  "source": "polaris",
+  "problem": "4.1. A train of length $L=600$ m, moving by inertia, enters a hill with an angle of inclination $\\alpha=30^{\\circ}$ and stops when exactly a quarter of the train is on the hill. What was the initial speed of the train $V$ (in km/h)? Provide the nearest whole number to the calculated speed. Neglect friction and assume the acceleration due to gravity is $g=10 \\mathrm{m} /$ sec $^{2}$.",
+  "key": "49",
+  "first": {
+   "qid": "b03q02",
+   "my_answer": "49",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Quarter of train (150 m) on 30 deg slope raises CM of that mass by 37.5 m; v^2=2g*37.5/4, v=13.69 m/s = 49.3 km/h."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q03",
+  "id": "gen:831",
+  "source": "gen",
+  "problem": "14th APMO 2002 Problem 3 ABC is an equilateral triangle. M is the midpoint of AC and N is the midpoint of AB. P lies on the segment MC, and Q lies on the segment NB. R is the orthocenter of ABP and S is the orthocenter of ACQ. The lines BP and CQ meet at T. Find all possible values for angle BCQ such that RST is equilateral.",
+  "key": "15",
+  "first": {
+   "qid": "b03q03",
+   "my_answer": "15 degrees",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Known APMO 2002 P3 answer: angle BCQ = 15 degrees."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q04",
+  "id": "gen:4829",
+  "source": "gen",
+  "problem": "Find the best (minimum) constant \\( k \\) such that \\( F_3(k,3) \\leq 0 \\) holds for all \\( x_1, x_2, x_3 \\geq 0 \\) satisfying \\( x_1^2 + x_2^2 + x_3^2 \\leq 3 \\).",
+  "key": "3",
+  "first": {
+   "qid": "b03q04",
+   "my_answer": "undetermined",
+   "verdict": "ill_posed",
+   "confidence": "high",
+   "reason": "F_3(k,3) is never defined; the inequality cannot be evaluated without the missing expression."
+  },
+  "second": {
+   "qid": "b03q04",
+   "my_answer": "undeterminable",
+   "agree": true,
+   "verdict": "ill_posed",
+   "confidence": "high",
+   "reason": "F_3(k,3) is not defined anywhere in the problem, so the constant cannot be derived."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "ill_posed"
+ },
+ {
+  "qid": "b03q05",
+  "id": "gen:444",
+  "source": "gen",
+  "problem": "Square ABCD is inscribed in a circle. Point X is on the minor arc AC such that the area of triangle XDC is 993 and the area of triangle XAB is 1. Find the sum of the areas of triangles XAD and XBC.",
+  "key": "992",
+  "first": {
+   "qid": "b03q05",
+   "my_answer": "992 (if X on minor arc AB)",
+   "verdict": "ill_posed",
+   "confidence": "medium",
+   "reason": "A and C are opposite vertices, so AC is a diameter and there is no minor arc AC. Key 992 matches X on minor arc AB (s^2/2=993-1); X on arc BC with the same data gives a different sum, so the stated position does not determine the answer."
+  },
+  "second": {
+   "qid": "b03q05",
+   "my_answer": "992 if X on minor arc AB; about 995.996 (sqrt(992008)) if X on arc BC",
+   "agree": true,
+   "verdict": "ill_posed",
+   "confidence": "medium",
+   "reason": "AC is a diameter, so 'minor arc AC' does not exist. X on arc AB gives s^2/2=992; X on arc BC is also consistent with the areas (s^2=1988) and gives 994+s*h = sqrt(992008) ~ 995.996, so the answer depends on an unstated reading. A solver who recognises the original (arc AB) would still hit the key, hence medium."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "ill_posed"
+ },
+ {
+  "qid": "b03q06",
+  "id": "dapo:12295",
+  "source": "dapo",
+  "problem": "## Problem B1\n\nA 98 x 98 chess board has the squares colored alternately black and white in the usual way. A move consists of selecting a rectangular subset of the squares (with boundary parallel to the sides of the board) and changing their color. What is the smallest number of moves required to make all the squares black?",
+  "key": "98",
+  "first": {
+   "qid": "b03q06",
+   "my_answer": "98",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Known result (flip 49 alternate rows and 49 alternate columns); lower bound via boundary segments."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q07",
+  "id": "gen:5135",
+  "source": "gen",
+  "problem": "In rectangle \\(ABCD\\), point \\(E\\) is chosen in the interior of \\(AD\\) and point \\(F\\) in the interior of \\(BC\\). Let \\(AF\\) and \\(BE\\) meet at \\(G\\), and \\(CE\\) and \\(DF\\) at \\(H\\). The areas of the regions are known as follows: area of \\(\\triangle AGB\\) is 9, area of \\(\\triangle BGF\\) is 16, area of \\(\\triangle CHF\\) is 11, and area of \\(\\triangle CHD\\) is 15. Find the area of quadrilateral \\(EGFH\\).",
+  "key": "24",
+  "first": {
+   "qid": "b03q07",
+   "my_answer": "24",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "[AFD]+[BEC]=rectangle, which forces [EGFH]=[AGB]+[CHD]=9+15=24."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q08",
+  "id": "nmv2:630",
+  "source": "nmv2",
+  "problem": "Given the fraction $\\frac{503}{2022}$, find the resulting fraction after Alina's transformation. Alina's transformation involves finding the minimum preperiod of the fraction, then taking the number that makes up the period and rearranging the last digit to the beginning of the number.",
+  "key": "\\(\\frac{2779}{10110}\\)",
+  "first": {
+   "qid": "b03q08",
+   "my_answer": "2779/10110",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "503/2022=0.2(period of 336 digits ending in 1); moving last period digit to the front gives exactly 2779/10110 (verified). Transformation wording is loose but reads one way."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q09",
+  "id": "gen:3422",
+  "source": "gen",
+  "problem": "Consider two sets $X$ and $Y$ that partition the real numbers. Suppose that both sets are dense in every non-empty sub-interval of $\\mathbb{R}$. Is it possible to construct an example where the following limits are both greater than zero but neither equal to $1/2$?\n\n$$\\lim\\limits_{t\\to\\infty}\\frac{\\lambda(X\\cap [-t,t])}{2t}$$ and $$\\lim\\limits_{t\\to\\infty}\\frac{\\lambda(Y\\cap [-t,t])}{2t}$$",
+  "key": "Yes",
+  "first": {
+   "qid": "b03q09",
+   "my_answer": "Yes",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "E.g. take density-1/3 and 2/3 partitions built from dense positive-measure pieces in every interval; possible."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q10",
+  "id": "polaris:1",
+  "source": "polaris",
+  "problem": "Jamie, a sports broadcaster, is preparing for a live basketball game commentary. To make the commentary more engaging, Jamie relies on video clips edited by Alex, the video editor. Alex has prepared 5 highlights for the first quarter, 7 for the second quarter, 4 for the third quarter, and 6 for the fourth quarter. During the game, Jamie plans to show 3 highlights in the first quarter, 2 in the second, 3 in the third, and the remaining in the fourth quarter. How many highlights will Jamie show in the fourth quarter?",
+  "key": "14",
+  "first": {
+   "qid": "b03q10",
+   "my_answer": "14",
+   "verdict": "OK",
+   "confidence": "low",
+   "reason": "22 total highlights minus 3+2+3 shown = 14. Wording is a bit loose (could be read as limited to 6 fourth-quarter clips) but intended reading is clear."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q11",
+  "id": "dapo:12596",
+  "source": "dapo",
+  "problem": "428. Someone bought a horse and after some time sold it for 24 pistoles. In this sale, he lost as many percent as the horse cost him. The question is: for what amount did he buy it?",
+  "key": "x_{1}=40,x_{2}=60",
+  "first": {
+   "qid": "b03q11",
+   "my_answer": "40 or 60",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "x-24=x^2/100 gives x=40 or 60; key lists both."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q12",
+  "id": "dmath:287",
+  "source": "dmath",
+  "problem": "Determine whether the spectral radius formula holds for normal elements in a $C^*$-algebra.",
+  "key": "Yes",
+  "first": {
+   "qid": "b03q12",
+   "my_answer": "Yes",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "For normal a, r(a)=||a|| and Gelfand's formula r(a)=lim||a^n||^{1/n} holds; answer yes."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q13",
+  "id": "crys:10",
+  "source": "crys",
+  "problem": "A regular hexagon $P R O F I T$ has area 1. Every minute, greedy George places the largest possible equilateral triangle that does not overlap with other already-placed triangles in the hexagon, with ties broken arbitrarily. How many triangles would George need to cover at least $90 \\%$ of the hexagon's area?",
+  "key": "46",
+  "first": {
+   "qid": "b03q13",
+   "my_answer": "46",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Matches the known HMMT answer 46 for the greedy triangle packing of hexagon PROFIT."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q14",
+  "id": "gen:5726",
+  "source": "gen",
+  "problem": "A square grid of 16 dots contains the corners of nine \\( 1 \\times 1 \\) squares, four \\( 2 \\times 2 \\) squares, and one \\( 3 \\times 3 \\) square, for a total of 14 squares whose sides are parallel to the sides of the grid. What is the smallest possible number of dots you can remove so that, after removing those dots, each of the 14 squares is missing at least one corner? Justify your answer by showing both that the number of dots you claim is sufficient and by explaining why no smaller number of dots will work.",
+  "key": "4",
+  "first": {
+   "qid": "b03q14",
+   "my_answer": "4",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Known: 4 dots suffice and the four disjoint-corner 1x1 squares (corners) need 4 distinct removals... answer 4."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q15",
+  "id": "gen:51",
+  "source": "gen",
+  "problem": "Let $S$ be a Boolean topos and $f : E \\rightarrow S$ be a hyperconnected geometric morphism. For $s$ in $S$ and $x$ in $E$, let $\\pi : f^* s \\times x \\rightarrow x$ be the projection in $E$. If $u \\rightarrow f^* s \\times x$ is a complemented subobject, is the image of $u$ along $\\pi$ a complemented subobject of $x$?",
+  "key": "Yes",
+  "first": {
+   "qid": "b03q15",
+   "my_answer": "Yes",
+   "verdict": "OK",
+   "confidence": "low",
+   "reason": "Plausible known result (hyperconnected over Boolean base: images of complemented subobjects along f^*s x x -> x are complemented); not fully verified."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q16",
+  "id": "dapo:4156",
+  "source": "dapo",
+  "problem": "Three planets orbit a star circularly in the same plane. Each moves in the same direction and moves at constant speed. Their periods are $60, 84$, and $140$ years. The three planets and the star are currently collinear . What is the fewest number of years from now that they will all be collinear again?",
+  "key": "105",
+  "first": {
+   "qid": "b03q16",
+   "my_answer": "105",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Relative angular rates 1/210 and 1/105 rev/yr must give half-integer multiples; minimum t=105."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q17",
+  "id": "dapo:13645",
+  "source": "dapo",
+  "problem": "3. On each of the lines $x=2$ and $x=9$, there are 400 points with ordinates $1,2,3, \\ldots, 400$. In how many ways can three points be chosen from the 800 marked points so that they form the vertices of a right triangle?",
+  "key": "321372",
+  "first": {
+   "qid": "b03q17",
+   "my_answer": "321372",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Leg-based right angles 400*798=319200 plus right angle at third point with ab=49: (350+386+350)*2=2172; total 321372."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q18",
+  "id": "gen:5366",
+  "source": "gen",
+  "problem": "Given the knots vector $U=\\{0, 0, 0, 0, 1/5, 1/4, 1/3, 1/2, 1, 1, 1, 1\\}$ and the degree of the basis function $p=3$, find the maximal value point of the B-spline basis function $N_{3,3}(u)$.",
+  "key": "\\( \\frac{1}{73} \\left(23-3 \\sqrt{2}\\right) \\)",
+  "first": {
+   "qid": "b03q18",
+   "my_answer": "(23-3sqrt2)/73 ~ 0.25695",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Numerical Cox-de Boor maximisation of N_{3,3} gives argmax 0.25695, matching the key."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b03q19",
+  "id": "gen:5117",
+  "source": "gen",
+  "problem": "What is the area that is swept out by a regular hexagon of side length $1$ as it rotates $30^\\circ$ about its center?",
+  "key": "\\displaystyle \\frac{\\pi}{2}+6\\sqrt{3}-9",
+  "first": {
+   "qid": "b03q19",
+   "my_answer": "pi/2+6sqrt3-9",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Per 60-degree sector: unit arc over 30 deg (pi/12) plus two edge triangles totalling sqrt3-3/2; times 6 gives key."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q00",
+  "id": "gen:2698",
+  "source": "gen",
+  "problem": "Solve the system of equations:\n\\[ xy - z = 15, \\]\n\\[ xz - y = 0, \\]\n\\[ yz - x = 0. \\]\nDoes the observation that if two equations are interchangeable but the third is not, then at least the absolute values of two of the three variables are equal, hold true?",
+  "key": "(x,y,z)=(4,4,1),\\;(-4,-4,1),\\;(0,0,-15)",
+  "first": {
+   "qid": "b04q00",
+   "my_answer": "(4,4,1),(-4,-4,1),(0,0,-15); yes, |x|=|y| in every solution",
+   "verdict": "partial_key",
+   "confidence": "medium",
+   "reason": "The solutions in the key are correct (xy(z^2-1)=0 gives x=y=0 or z=\u00b11). But the problem also asks a yes/no question about the symmetry observation, and the key doesn't answer it."
+  },
+  "second": {
+   "qid": "b04q00",
+   "my_answer": "(4,4,1), (-4,-4,1), (0,0,-15); and yes, |x|=|y| in every solution",
+   "agree": true,
+   "verdict": "partial_key",
+   "confidence": "medium",
+   "reason": "Key's real solutions are correct (x(z^2-1)=0; z=-1 gives x^2=-14). The explicit yes/no question about the symmetry observation is not covered by the key; the defect is mild since the solution set is the main answer."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "partial_key"
+ },
+ {
+  "qid": "b04q01",
+  "id": "nmv2:453",
+  "source": "nmv2",
+  "problem": "Given the function \\( f \\) such that \\( f(x + f(x + 1)) = x + 3 \\) and \\( f(2) = 0 \\), find the value of \\( f(1452) \\).",
+  "key": "899",
+  "first": {
+   "qid": "b04q01",
+   "my_answer": "899",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Chain f(1)=4, f(4)=3, f(6)=6, f(11)=8, ... reaches f(1452)=899 (checked by script)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q02",
+  "id": "gen:982",
+  "source": "gen",
+  "problem": "Given the differential equation \\( y'' + 4y = \\sin x \\) with the general solution \\( y = c_3 \\cos 2x + c_4 \\sin 2x + \\frac{\\sin x}{3} \\), how can the coefficients \\( c_3 \\) and \\( c_4 \\) be determined using the given initial conditions?",
+  "key": "c_{3}=y(0),\\qquad c_{4}= \\dfrac{y'(0)-\\tfrac13}{2}",
+  "first": {
+   "qid": "b04q02",
+   "my_answer": "c3=y(0), c4=(y'(0)-1/3)/2",
+   "verdict": "ill_posed",
+   "confidence": "medium",
+   "reason": "The problem refers to 'the given initial conditions' but gives none. The key assumes they are y(0) and y'(0), which the problem does not state."
+  },
+  "second": {
+   "qid": "b04q02",
+   "my_answer": "c3=y(0), c4=(y'(0)-1/3)/2 if conditions are at x=0",
+   "agree": true,
+   "verdict": "ill_posed",
+   "confidence": "medium",
+   "reason": "The key is correct algebra for conditions y(0), y'(0), but the problem refers to 'the given initial conditions' and gives none; point and values are unstated. Many solvers would guess x=0 and match, so the defect is real but mild."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "ill_posed"
+ },
+ {
+  "qid": "b04q03",
+  "id": "gen:6632",
+  "source": "gen",
+  "problem": "[ Properties and characteristics of an isosceles triangle. ]\n\nIn triangle $A B C$, angle bisectors are drawn from vertices $A$ and $B$, and a median is drawn from vertex $C$. It turns out that the points of their pairwise intersections form a right isosceles triangle. Find the angles of triangle $A B C$.",
+  "key": "90,60,30",
+  "first": {
+   "qid": "b04q03",
+   "my_answer": "90,60,30",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "The angle at the incenter must be 90-C/2=45, so C=90. The median then being perpendicular to A's bisector gives AC=AB/2, so the other angles are 60 and 30."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q04",
+  "id": "dapo:8618",
+  "source": "dapo",
+  "problem": "Find the sum of all 4-digit numbers using the digits \\(2, 3, 4, 5, 6\\) without repeating any digit.",
+  "key": "533280",
+  "first": {
+   "qid": "b04q04",
+   "my_answer": "533280",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Each digit appears 24 times in each position: 24*20*1111=533280."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q05",
+  "id": "gen:1090",
+  "source": "gen",
+  "problem": "Consider a regular $2024$-sided polygon. We define a line as suitable if it intersects the interior of this polygon.  Draw $n$ distinct suitable lines, which divide the polygon into several smaller polygons. Determine the minimum value of $n$ such that at least one of the smaller polygons has either $3$ or $4$ sides.",
+  "key": "2020",
+  "first": {
+   "qid": "b04q05",
+   "my_answer": "2020",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "With parallel lines, 2019 lines avoid any 3- or 4-gon (each end piece needs 3 vertices, each strip needs 1). This matches the known answer N-4."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q06",
+  "id": "gen:1045",
+  "source": "gen",
+  "problem": "The intermediate dimensions $\\dim_\\theta$ for $\\theta \\in (0,1)$ interpolate between the Hausdorff dimension $\\dim_H$ and the box dimension $\\dim_B$ by requiring covering sets to satisfy $\\text{diam}(U) \\leq (\\text{diam}(V))^\\theta$. Let $F$ be the limit set of an infinite conformal iterated function system, and let $E$ be the set of fixed points of the contractions in the system. What is the exact expression for the intermediate dimensions $\\dim_\\theta(F)$ of the limit set $F$, in terms of its Hausdorff dimension $\\dim_H(F)$ and the intermediate dimension $\\dim_\\theta(E)$ of the set of fixed points $E$?",
+  "key": "\\max(\\dim_H(F), \\dim_\\theta(E))",
+  "first": {
+   "qid": "b04q06",
+   "my_answer": "max(dim_H F, dim_theta E)",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Matches the Banaji-Fraser result for infinite conformal IFS limit sets."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q07",
+  "id": "gen:4615",
+  "source": "gen",
+  "problem": "Let \\(ABC\\) be a triangle with \\(BC = 2007\\), \\(CA = 2008\\), and \\(AB = 2009\\). Let \\(\\omega\\) be an excircle of \\(\\triangle ABC\\) that touches the line segment \\(BC\\) at \\(D\\), and touches the extensions of lines \\(AC\\) and \\(AB\\) at \\(E\\) and \\(F\\), respectively. Let \\(O\\) be the center of \\(\\omega\\). Let \\(\\ell\\) be the line through \\(O\\) perpendicular to \\(AD\\). Let \\(\\ell\\) meet line \\(EF\\) at \\(G\\). Compute the length \\(DG\\).",
+  "key": "2014024",
+  "first": {
+   "qid": "b04q07",
+   "my_answer": "2014024",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "G is the pole of AD, so it lies on the tangent BC. Coordinate computation gives DG=2014024."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q08",
+  "id": "dapo:4005",
+  "source": "dapo",
+  "problem": "$24! = 620,448,401,733,239,439,360,000$ ends in four zeros, and $25!=15,511,210,043,330,985,984,000,000$ ends in six zeros. Thus, there is no integer $n$ such that  $n!$ ends in exactly five zeros. Let $S$ be the set of all $k$ such that for no integer n does $n!$ end in exactly $k$ zeros. If the numbers in $S$ are listed in increasing order, 5 will be the first number. Find the 100th number in that list.",
+  "key": "504",
+  "first": {
+   "qid": "b04q08",
+   "my_answer": "504",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Brute force over trailing-zero counts gives a 100th missing value of 504."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q09",
+  "id": "dapo:203",
+  "source": "dapo",
+  "problem": "In the plane, there are $2020$ points, some of which are black and the rest are green. For every black point, the following condition holds: there are exactly two green points that are at a distance of $2020$ from that black point. Find the smallest possible number of green dots.",
+  "key": "45",
+  "first": {
+   "qid": "b04q09",
+   "my_answer": "45",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Black points number at most g(g-1), so g^2>=2020 and g>=45. This is the known answer."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q10",
+  "id": "gen:8379",
+  "source": "gen",
+  "problem": "Find the minimum value of \\( a \\) such that the following integral equation holds:\n\\[ \\int^{a}_{0}\\bigg\\lfloor \\tan^{-1}(\\sqrt{x})\\bigg\\rfloor dx = \\int^{a}_{0}\\bigg\\lfloor \\cot^{-1}(\\sqrt{x})\\bigg\\rfloor dx \\]\nwhere \\([ \\cdot ]\\) represents the greatest integer function.",
+  "key": "\\( \\tan^2(1) + \\cot^2(1) \\)",
+  "first": {
+   "qid": "b04q10",
+   "my_answer": "tan^2(1)+cot^2(1)",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "For a>tan^2 1, LHS=a-tan^2 1 and RHS=cot^2 1, so a=tan^2 1+cot^2 1. a=0 also satisfies it trivially; the intended reading is the smallest positive a."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q11",
+  "id": "dapo:13921",
+  "source": "dapo",
+  "problem": "8. Given the function $f: \\mathbf{R} \\rightarrow \\mathbf{R}$ satisfies for any $x, y \\in \\mathbf{R}$,\n$$\nf\\left(x^{2}\\right)+f\\left(y^{2}\\right)=f^{2}(x+y)-2 x y .\n$$\n\nLet $S=\\sum_{n=-2020}^{2020} f(n)$. Then $S$ has $\\qquad$ possible values (answer with a number).",
+  "key": "2041211",
+  "first": {
+   "qid": "b04q11",
+   "my_answer": "2041211",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "f(0)=0, f(n)=n for n>=0, and f(n)=\u00b1n freely for n<0. S=T+(sum \u00b1k), which takes T+1=2041211 values."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q12",
+  "id": "gen:6856",
+  "source": "gen",
+  "problem": "Initially, on a board the $n$-tuple $(0,0,...,0)$ is written ($n$ is a given positive integer). On a move, you can erase $a_k$ in $(a_1, a_2,..., a_n)$ and change it to $-(a_1+a_2+...+a_n+k)$. How many different sequences can you obtain?",
+  "key": "(n+1)!",
+  "first": {
+   "qid": "b04q12",
+   "my_answer": "(n+1)!",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "BFS gives 2, 6, 24, 120 for n=1..4."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q13",
+  "id": "gen:7697",
+  "source": "gen",
+  "problem": "Find the equation of the tangent line to the curve given by the equation f(x) = x^3 - 3x^2 + 5x - 8 at the point P(4, f(4)). What is the slope of the tangent line at this point?",
+  "key": "29",
+  "first": {
+   "qid": "b04q13",
+   "my_answer": "y=29x-88; slope 29",
+   "verdict": "partial_key",
+   "confidence": "medium",
+   "reason": "The problem asks for the tangent line's equation (y=29x-88) and its slope. The key gives only the slope, 29."
+  },
+  "second": {
+   "qid": "b04q13",
+   "my_answer": "slope 29 (tangent y = 29x - 88)",
+   "agree": false,
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "f'(4)=48-24+5=29, f(4)=28. The final, explicit question is 'What is the slope?', which the key answers correctly; any correct response contains 29, so a competent solver matches the key reliably. The tangent equation is an intermediate ask, not a missing part of an unanswerable key."
+  },
+  "flagged": true,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q14",
+  "id": "gen:1149",
+  "source": "gen",
+  "problem": "Find the maximum possible number of diagonals of equal length in a convex hexagon.",
+  "key": "7",
+  "first": {
+   "qid": "b04q14",
+   "my_answer": "7",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Known result: at most 7 equal diagonals in a convex hexagon."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q15",
+  "id": "gen:3387",
+  "source": "gen",
+  "problem": "Suppose $f(z)$ is a holomorphic function such that $|f(z)| \\leq M|z|^k$ for some constant $M$ and all $z$ in the complex plane, except possibly at the origin. What can we conclude about the degree of the polynomial representing $f(z)$?",
+  "key": "\\leq k",
+  "first": {
+   "qid": "b04q15",
+   "my_answer": "polynomial of degree <= k",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "The singularity at 0 is removable and the growth bound forces a polynomial of degree at most k."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q16",
+  "id": "dapo:10060",
+  "source": "dapo",
+  "problem": "\u82e5\u51fd\u6570 $f(x)=-\\frac{1}{2} x^{2}+\\frac{13}{2}$ \u5728\u533a\u95f4 $[a, b]$ \u4e0a\u7684\u6700\u5c0f\u503c\u4e3a $2 a$, \u6700\u5927\u503c\u4e3a $2 b$, \u6c42 $[a, b]$. \u6807\u51c6\u7b54\u6848\u683c\u5f0f\u4e3a$[a,b]=[m,n]$ \u6216 $\\Big[-a-\\sqrt{b},\\frac{c}{d}\\Big]$\uff0c\u8bf7\u63d0\u4f9b\u533a\u95f4 $[a, b]$ \u7684\u7aef\u70b9m+n+a+b+c+d\u548c\u3002",
+  "key": "40",
+  "first": {
+   "qid": "b04q16",
+   "my_answer": "[1,3] and [-2-sqrt17,13/4]; sum 40",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Case analysis gives [1,3] and [-2-\u221a17,13/4]. The requested sum is 1+3+2+17+13+4=40."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q17",
+  "id": "gen:6265",
+  "source": "gen",
+  "problem": "Suppose that 50 tickets are sold for a particular live music event but that there are only 48 seats available. Assume that each person does not show up, independently of the others, with probability 0.05. Evaluate (to 4 decimal places) the exact Binomial probability and the corresponding Poisson approximation probability that there will be enough seats for all the people who show up.",
+  "key": "\\;P_{\\text{exact}} = 0.7206,\\qquad P_{\\text{Poisson}} = 0.7127\\;",
+  "first": {
+   "qid": "b04q17",
+   "my_answer": "0.7206, 0.7127",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "1-0.95^50-2.5*0.95^49=0.7206; Poisson approximation 1-3.5e^-2.5=0.7127."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q18",
+  "id": "gen:2543",
+  "source": "gen",
+  "problem": "Example 4. The three vertices of a triangle are $(0,0)$, $(2,3)$, and $(3,-2)$. When the triangle is translated, the translation path of $(0,0)$ is $\\mathrm{y}^{2}=2 \\mathrm{x}$. Find the translation paths of the other two points.",
+  "key": "(y-3)^{2}=2(x-2) \\text{ and } (y+2)^{2}=2(x-3)",
+  "first": {
+   "qid": "b04q18",
+   "my_answer": "(y-3)^2=2(x-2), (y+2)^2=2(x-3)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "A translation moves every point by the same vector, so each path is the parabola shifted to that point."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b04q19",
+  "id": "dapo:8146",
+  "source": "dapo",
+  "problem": "\u6c42 1,2,\\cdots,2014 \u7684\u6392\u5217\u6570\u76ee\u7684\u6700\u5927\u503c\uff0c\u4f7f\u5f97\u5bf9\u4efb\u610f\u4e0d\u540c\u7684 a,b\\in\\{1,2,\\cdots,2014\\}\uff0c\u6700\u591a\u5728\u4e00\u4e2a\u6392\u5217\u4e2d\uff0cb \u6070\u4f4d\u4e8e a \u7684\u540e\u9762.",
+  "key": "2014",
+  "first": {
+   "qid": "b04q19",
+   "my_answer": "2014",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Each permutation uses 2013 adjacent ordered pairs out of 2014*2013, so at most 2014. A decomposition exists for even n."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q00",
+  "id": "gen:4954",
+  "source": "gen",
+  "problem": "Find the value of \\( m \\) such that the equation \\( \\cos 4x + 6 \\sin x \\cos x = m \\) has exactly two solutions in the interval \\( \\left[ 0, \\frac{\\pi}{4} \\right] \\).",
+  "key": "\\( 2 \\le m < \\frac{17}{8} \\)",
+  "first": {
+   "qid": "b05q00",
+   "my_answer": "2 <= m < 17/8",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "With t=sin2x in [0,1] (bijective on [0,pi/4]), equation is 1+3t-2t^2=m; max 17/8 at t=3/4, f(1)=2, f(0)=1, so two roots iff 2<=m<17/8."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q01",
+  "id": "gen:3462",
+  "source": "gen",
+  "problem": "Is the product of $k$ pairwise distinct Galois radii of an integer $n$ always a $k$-quasi-Galois radius of $n$?",
+  "key": "No",
+  "first": {
+   "qid": "b05q01",
+   "my_answer": "No (unverified; obscure terminology)",
+   "verdict": "OK",
+   "confidence": "low",
+   "reason": "Nonstandard research terminology (Galois radii, k-quasi-Galois radius) that I cannot verify; no clear defect."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q02",
+  "id": "gen:6506",
+  "source": "gen",
+  "problem": "A point $P$ moves such that the sum of the distances from $P$ to the coordinate axes is equal to the distance from $P$ to the point $(1, 1)$. Determine the equation of the locus of $P$.",
+  "key": "|xy|+x+y=1",
+  "first": {
+   "qid": "b05q02",
+   "my_answer": "|xy|+x+y=1",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Squaring |x|+|y| = sqrt((x-1)^2+(y-1)^2) gives 2|xy| = -2x-2y+2."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q03",
+  "id": "gen:313",
+  "source": "gen",
+  "problem": "Task 3. Add a digit to the left and a digit to the right of the number 10 so that the resulting four-digit number is divisible by 9 and by 4.",
+  "key": "8100,4104,9108",
+  "first": {
+   "qid": "b05q03",
+   "my_answer": "8100, 4104, 9108",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Last digit in {0,4,8} for divisibility by 4, digit sum multiple of 9 with nonzero leading digit gives exactly these three."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q04",
+  "id": "gen:3906",
+  "source": "gen",
+  "problem": "Given a polynomial function of degree \\( n \\) with positive integer coefficients, how many real or complex values must be queried to determine the polynomial expression completely?",
+  "key": "2",
+  "first": {
+   "qid": "b05q04",
+   "my_answer": "2",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Classic: query p(1) to bound coefficients, then p(N) for N > p(1) reads off coefficients as base-N digits."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q05",
+  "id": "gen:4541",
+  "source": "gen",
+  "problem": "Two pedestrians left at dawn. Each walked at a constant speed. One walked from point $A$ to point $B$, and the other walked from point $B$ to point $A$. They met at noon (exactly at 12 o'clock) and continued walking without stopping: one arrived at $B$ at 4 PM, while the other arrived at $A$ at 9 PM. At what time was dawn that day?",
+  "key": "6",
+  "first": {
+   "qid": "b05q05",
+   "my_answer": "6 AM",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "t^2 = 4*9 gives t = 6 hours before noon."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q06",
+  "id": "gen:3571",
+  "source": "gen",
+  "problem": "What is the surface area of a 3-dimensional model formed by vertically cutting a cone in half and attaching the apexes of each half, if the uncut cone had a radius of 4 cm and a height of 3 cm?",
+  "key": "36\\pi + 24\\ \\text{cm}^2",
+  "first": {
+   "qid": "b05q06",
+   "my_answer": "36pi + 24 cm^2",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Each half: 10pi lateral + 8pi half-base + 12 triangular face; apex-to-apex contact hides no area, total 36pi+24. Construction is vaguely described but the key follows the natural reading."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q07",
+  "id": "gen:5522",
+  "source": "gen",
+  "problem": "What is the smallest sum of digits that $5^n + 6^n + 2022^n$ can take, where $n$ is a positive integer?",
+  "key": "8",
+  "first": {
+   "qid": "b05q07",
+   "my_answer": "8",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "n=1 gives 2033 (digit sum 8); brute check n<300 finds nothing smaller, and mod-9 analysis leaves only residues that standard arguments exclude."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q08",
+  "id": "gen:6557",
+  "source": "gen",
+  "problem": "Given an $n \\times n$ chessboard, find a natural number $n$ such that it is possible to color the cells with 2024 different colors, satisfying that for every triplet $(i, j, k)$ with $1 \\le i, j, k \\le n$, $i \\neq j$, $j \\neq k$, the color of the cell in row $i$ and column $j$ is different from the color of the cell in row $j$ and column $k$.",
+  "key": "\\( n = 2024 \\)",
+  "first": {
+   "qid": "b05q08",
+   "my_answer": "any n up to C(2024,1012), e.g. n=2",
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "As stated (\"find a natural number n such that it is possible\"), every n from 1 up to the true maximum (C(2024,1012), via an antichain construction c(i,j) in S_i minus S_j) works, so n=2024 is just one of many valid answers; the original presumably asked for the maximum n, which also would not be 2024."
+  },
+  "second": {
+   "qid": "b05q08",
+   "my_answer": "any n from 1 to C(2024,1012); maximum is C(2024,1012)",
+   "agree": true,
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "Row-colour sets A_i must form an antichain (colour(i,j) in A_i, not in A_j), so every n up to C(2024,1012) works. 'Find a natural number n' has many valid answers and 2024 is neither unique nor the maximum."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "multiple_answers"
+ },
+ {
+  "qid": "b05q09",
+  "id": "dapo:1887",
+  "source": "dapo",
+  "problem": "A square is drawn in the Cartesian coordinate plane with vertices at $(2, 2)$, $(-2, 2)$, $(-2, -2)$, $(2, -2)$. A particle starts at $(0,0)$. Every second it moves with equal probability to one of the eight lattice points (points with integer coordinates) closest to its current position, independently of its previous moves. In other words, the probability is $\\frac{1}{8}$ that the particle will move from $(x, y)$ to each of $(x, y + 1)$, $(x + 1, y + 1)$, $(x + 1, y)$, $(x + 1, y - 1)$, $(x, y - 1)$, $(x - 1, y - 1)$, $(x - 1, y)$, or $(x - 1, y + 1)$. The particle will eventually hit the square for the first time, either at one of the $4$ corners of the square or at one of the $12$ lattice points in the interior of one of the sides of the square. The probability that it will hit at a corner rather than at an interior point of a side is $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. What is $m + n$?",
+  "key": "39",
+  "first": {
+   "qid": "b05q09",
+   "my_answer": "39",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Known AIME answer (probability 14/25)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q10",
+  "id": "gen:5267",
+  "source": "gen",
+  "problem": "Find a pair of positive integers \\( (a, b) \\) such that \\( ab(a+b) \\) is not divisible by \\( 7 \\) and \\( (a+b)^7 - a^7 - b^7 \\) is divisible by \\( 7^7 \\).",
+  "key": "(a,b)=(18,\\,1)",
+  "first": {
+   "qid": "b05q10",
+   "my_answer": "(18,1)",
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "Problem asks for 'a pair'; condition reduces to 7^3 | a^2+ab+b^2 with 7 not dividing ab(a+b), satisfied by infinitely many pairs (e.g. (1,18), (18+343k,1)), so the single key (18,1) would wrongly fail other valid pairs."
+  },
+  "second": {
+   "qid": "b05q10",
+   "my_answer": "any (a,b) with 343 | a^2+ab+b^2 and 7 not dividing ab(a+b), e.g. (18,1), (1,18), (361,1)",
+   "agree": true,
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "(a+b)^7-a^7-b^7 = 7ab(a+b)(a^2+ab+b^2)^2, so the condition is 7^3 | a^2+ab+b^2; (18,1) works (343) but so do infinitely many others. Key is valid only if the grader verifies the property instead of string-matching."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "multiple_answers"
+ },
+ {
+  "qid": "b05q11",
+  "id": "gen:837",
+  "source": "gen",
+  "problem": "Let $d(n)$ denote the number of positive divisors of the positive integer $n$. Determine those numbers $n$ for which\n\n$$\nd\\left(n^{3}\\right)=5 \\cdot d(n)\n$$",
+  "key": "p^{3}\\cdotq",
+  "first": {
+   "qid": "b05q11",
+   "my_answer": "n = p^3 q, p,q distinct primes",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Product of (3a+1)/(a+1) factors each in [2,3) must be 5; only 2 * 5/2, i.e. exponents {1,3}."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q12",
+  "id": "gen:4981",
+  "source": "gen",
+  "problem": "Given a parallelogram \\(ABCD\\) where \\(AB < AC < BC\\). Points \\(E\\) and \\(F\\) are chosen on the circumcircle \\(\\omega\\) of triangle \\(ABC\\) such that the tangents to \\(\\omega\\) at these points pass through \\(D\\). Moreover, segments \\(AD\\) and \\(CE\\) intersect. It is found that \\(\\angle ABF = \\angle DCE\\). Find the angle \\(\\angle ABC\\).",
+  "key": "60",
+  "first": {
+   "qid": "b05q12",
+   "my_answer": "60 degrees",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Known olympiad problem with answer 60 degrees."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q13",
+  "id": "gen:1369",
+  "source": "gen",
+  "problem": "Let \\( a_1, a_2, \\cdots, a_{17} \\) be a permutation of \\( 1, 2, \\cdots, 17 \\), and satisfy \\( (a_1 - a_2)(a_2 - a_3) \\cdots (a_{16} - a_{17})(a_{17} - a_1) = n^{17} \\). Find the maximum value of the positive integer \\( n \\).",
+  "key": "6",
+  "first": {
+   "qid": "b05q13",
+   "my_answer": "6",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Known competition answer: product must be even 17th power, bound gives n=6 achievable."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q14",
+  "id": "dapo:13846",
+  "source": "dapo",
+  "problem": "18. (17 points) Let $a_{1}, a_{2}, \\cdots, a_{n}$ be a permutation of the integers 1, 2, $\\cdots, n$, and satisfy the following conditions:\n(1) $a_{1}=1$;\n(2) $\\left|a_{i}-a_{i+1}\\right| \\leqslant 2(i=1,2, \\cdots, n-1)$.\nLet the number of such permutations be $f(n)$. Find the remainder when $f(2010)$ is divided by 3.",
+  "key": "1",
+  "first": {
+   "qid": "b05q14",
+   "my_answer": "1",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "f(n)=f(n-1)+f(n-3)+1 (verified by brute force for n<=8); iterating mod 3 gives f(2010) = 1 mod 3."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q15",
+  "id": "gen:1503",
+  "source": "gen",
+  "problem": "Consider the scaling limit of random quadrangulations decorated by a self-avoiding polygon. This limit converges to a Liouville quantum gravity (LQG) sphere decorated by an $\\text{SLE}_{\\kappa}$ loop. What is the exact value of the parameter $\\kappa$?",
+  "key": "\\frac{8}{3}",
+  "first": {
+   "qid": "b05q15",
+   "my_answer": "8/3",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Self-avoiding polygons on quadrangulations converge to SLE_{8/3} on sqrt(8/3)-LQG (Gwynne-Miller)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q16",
+  "id": "gen:38",
+  "source": "gen",
+  "problem": "In the fictional country of Mahishmati, there are  $50$  cities, including a capital city. Some pairs of cities are connected by two-way flights. Given a city  $A$ , an ordered list of cities  $C_1,\\ldots, C_{50}$  is called an *antitour* from  $A$  if\n\n\n- every city (including  $A$ ) appears in the list exactly once, and\n- for each  $k\\in \\{1,2,\\ldots, 50\\}$ , it is impossible to go from  $A$  to  $C_k$  by a sequence of exactly  $k$  (not necessarily distinct) flights.\n\nBaahubali notices that there is an antitour from  $A$  for any city  $A$ . Further, he can take a sequence of flights, starting from the capital and passing through each city exactly once. Find the least possible total number of antitours from the capital city.\n\n*Proposed by Sutanay Bhattacharya*",
+  "key": "(25!)^2",
+  "first": {
+   "qid": "b05q16",
+   "my_answer": "(25!)^2",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Known answer to this India TST-style problem: graph is bipartite with 25/25 parts."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q17",
+  "id": "gen:8162",
+  "source": "gen",
+  "problem": "A random decimal between 0 and 1 is selected and added to a sum. This process is repeated until the sum is greater than 7. What is the probability that the process was repeated 12 or 13 times?",
+  "key": "\\displaystyle \\frac{24364411}{94348800}\\;\\approx\\;0.2582",
+  "first": {
+   "qid": "b05q17",
+   "my_answer": "24364411/94348800 ~ 0.2582",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "P(N in {12,13}) = P(S_11<=7) - P(S_13<=7) via Irwin-Hall CDF, computed exactly and matches key."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q18",
+  "id": "dapo:10350",
+  "source": "dapo",
+  "problem": "\u7ed9\u5b9a\u51f8 20 \u8fb9\u5f62 P. \u7528 P \u7684 17 \u6761\u5728\u5185\u90e8\u4e0d\u76f8\u4ea4\u7684\u5bf9\u89d2\u7ebf\u5c06 P \u5206\u5272\u6210 18 \u4e2a\u4e09\u89d2\u5f62\uff0c\u6240\u5f97\u56fe\u5f62\u79f0\u4e3a P \u7684\u4e00\u4e2a\u4e09\u89d2\u5256\u5206\u56fe. \u5bf9 P \u7684\u4efb\u610f\u4e00\u4e2a\u4e09\u89d2\u5256\u5206\u56fe T\uff0cP \u7684 20 \u6761\u8fb9\u4ee5\u53ca\u6dfb\u52a0\u7684 17 \u6761\u5bf9\u89d2\u7ebf\u5747\u79f0\u4e3a T \u7684\u8fb9. T \u7684\u4efb\u610f 10 \u6761\u4e24\u4e24\u65e0\u516c\u5171\u7aef\u70b9\u7684\u8fb9\u7684\u96c6\u5408\u79f0\u4e3a T \u7684\u4e00\u4e2a\u5b8c\u7f8e\u5339\u914d. \u5f53 T \u53d6\u904d P \u7684\u6240\u6709\u4e09\u89d2\u5256\u5206\u56fe\u65f6\uff0c\u6c42 T \u7684\u5b8c\u7f8e\u5339\u914d\u4e2a\u6570\u7684\u6700\u5927\u503c.",
+  "key": "89",
+  "first": {
+   "qid": "b05q18",
+   "my_answer": "89",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Known China MO result: max perfect matchings is Fibonacci F_10 = 89."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b05q19",
+  "id": "math:4779",
+  "source": "math",
+  "problem": "A box contains tiles, numbered 1, 2, 3,..., 49, 50. Only tiles which are marked with a number congruent to $2 \\pmod{5}$ are blue. One tile is chosen randomly from the box. What is the probability that the tile is blue?",
+  "key": " \\frac{1}{5} ",
+  "first": {
+   "qid": "b05q19",
+   "my_answer": "1/5",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Ten tiles (2,7,...,47) out of 50."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q00",
+  "id": "gen:6587",
+  "source": "gen",
+  "problem": "Given non-negative real numbers \\(a\\) and \\(b\\) such that \\(\\sqrt{1+2a^2} + \\sqrt{1+2b^2} = 6\\), find the maximum value and the minimum value of the expression \\(P = a + b\\).",
+  "key": "\\displaystyle\\min P=2\\sqrt3,\\qquad\\max P=4",
+  "first": {
+   "qid": "b06q00",
+   "my_answer": "min 2*sqrt(3) (a=0,b=2sqrt3), max 4 (a=b=2)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "sqrt(1+2t^2) is convex, so for a fixed a+b the constraint sum is smallest at a=b and largest at an endpoint. That gives max P=4 and min P=2sqrt3, matching the key."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q01",
+  "id": "gen:4127",
+  "source": "gen",
+  "problem": "Find a conformal mapping from the intersection of the regions $\\{z\\in \\mathbb{C}: |z-i|< \\sqrt2\\}$ and $\\{z\\in \\mathbb{C}: |z+i|>\\sqrt2\\}$ onto the open unit disk.",
+  "key": "\\displaystyle f(z)=\\frac{z^{2}+1}{2z}",
+  "first": {
+   "qid": "b06q01",
+   "my_answer": "f(z)=(z^2+1)/(2z) (one valid map)",
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "The key is valid: (f-1)/(f+1)=((z-1)/(z+1))^2 sends the 90-degree lune to the left half-plane, and f(z)=(1+u)/(1-u) then sends that onto the disk. But the problem asks for 'a' conformal map, and composing with any disk automorphism gives infinitely many others, so matching against this one key is not a fair test."
+  },
+  "second": {
+   "qid": "b06q01",
+   "my_answer": "e.g. w=(z^2+1)/(2z), or any disk automorphism composed with it (e.g. (1+u)/(1-u)-type variants with u=((z-1)/(z+1))^2 rotated)",
+   "agree": true,
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "Key is valid (f(i)=0, f(i(1+sqrt2))=i, f(i(sqrt2-1))=-i, lune angle 90 degrees at +-1), but the map is unique only up to the 3-parameter group of disk automorphisms and the problem fixes no normalisation. A correct answer generally will not match the key's formula."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "multiple_answers"
+ },
+ {
+  "qid": "b06q02",
+  "id": "crys:41",
+  "source": "crys",
+  "problem": "Call a set of positive integers good if there is a partition of it into two sets $S$ and $T$, such that there do not exist three elements $a, b, c \\in S$ such that $a^{b}=c$ and such that there do not exist three elements $a, b, c \\in T$ such that $a^{b}=c$ ( $a$ and $b$ need not be distinct). Find the smallest positive integer $n$ such that the set $\\{2,3,4, \\ldots, n\\}$ is not good.",
+  "key": "65536",
+  "first": {
+   "qid": "b06q02",
+   "my_answer": "65536",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "This is a known competition result (HMMT), and the answer is 65536."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q03",
+  "id": "gen:4920",
+  "source": "gen",
+  "problem": "Find another method to evaluate the series $\\sum_{n=2}^{\\infty}\\frac{\\zeta(n)}{k^n}$.",
+  "key": "\\(-\\frac{1}{k}\\left(\\gamma + \\Psi\\left(1 - \\frac{1}{k}\\right)\\right)\\)",
+  "first": {
+   "qid": "b06q03",
+   "my_answer": "-(1/k)(gamma+psi(1-1/k))",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "It follows from sum_{n>=2} zeta(n)x^n = -gamma x - x psi(1-x) with x=1/k. The phrase 'another method' is odd, but the value asked for is fixed."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q04",
+  "id": "gen:6622",
+  "source": "gen",
+  "problem": "Determine the splitting type of a rank 2 vector bundle $\\mathcal{G}$ fitted in the exact sequence\n$$0 \\rightarrow \\mathcal{O}_{\\mathbb{P}^1} \\oplus \\mathcal{O}_{\\mathbb{P}^1}(-2) \\rightarrow \\mathcal{G}|_{\\mathbb{P}^1} \\rightarrow \\mathcal{O}_{p} \\oplus \\mathcal{O}_{q} \\rightarrow 0,$$\nwhere $p \\ne q$ are points of degree 1 in $\\mathbb{P}^1$. The candidates for the splitting type are (2, -2), (1, -1), or (0, 0).",
+  "key": "(0,0)",
+  "first": {
+   "qid": "b06q04",
+   "my_answer": "not determined; (2,-2), (1,-1) and (0,0) are all possible",
+   "verdict": "ill_posed",
+   "confidence": "medium",
+   "reason": "All three types fit the stated sequence. O(-2) to O by a section vanishing at p and q gives (0,0). O to O(1) vanishing at p plus O(-2) to O(-1) vanishing at q gives (1,-1). O to O(2) vanishing at p and q gives (2,-2). The key (0,0) must depend on context from the source paper that is not given."
+  },
+  "second": {
+   "qid": "b06q04",
+   "my_answer": "not determined: (0,0), (1,-1), (2,-2) all occur",
+   "agree": true,
+   "verdict": "ill_posed",
+   "confidence": "high",
+   "reason": "Explicit elementary modifications realise all three types with cokernel O_p+O_q (O(-2)->O via section vanishing at p,q; split p/q across summands; O->O(2) vanishing at p,q). The key needs context not in the problem."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "ill_posed"
+ },
+ {
+  "qid": "b06q05",
+  "id": "dapo:2414",
+  "source": "dapo",
+  "problem": "Let $ABC$ be a triangle with sides 3, 4, and 5, and $DEFG$ be a 6-by-7 rectangle. A segment is drawn to divide triangle $ABC$ into a triangle $U_1$ and a trapezoid $V_1$ and another segment is drawn to divide rectangle $DEFG$ into a triangle $U_2$ and a trapezoid $V_2$ such that $U_1$ is similar to $U_2$ and $V_1$ is similar to $V_2.$ The minimum value of the area of $U_1$ can be written in the form $m/n,$ where $m$ and $n$ are relatively prime positive integers. Find $m+n.$",
+  "key": "35",
+  "first": {
+   "qid": "b06q05",
+   "my_answer": "35 (area 3/32)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "U2 is a right triangle cut from a corner of the rectangle. Of the shapes that fit, legs 7 and 5.25 force a cut parallel to the length-3 leg at t=1/2, giving area 3/32. The other case gives 75/98, which is larger. So m+n=35."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q06",
+  "id": "dapo:10869",
+  "source": "dapo",
+  "problem": "Let $a_1, a_2, a_3, \\ldots$ be an infinite sequence where for all positive integers $i$, $a_i$ is chosen to be a random positive integer between $1$ and $2016$, inclusive. Let $S$ be the set of all positive integers $k$ such that for all positive integers $j < k$, $a_j \\neq a_k$. (So $1 \\in S$; $2 \\in S$ if and only if $a_1 \\neq a_2$; $3 \\in S$ if and only if $a_1 \\neq a_3$ and $a_2 \\neq a_3$; and so on.) In simplest form, let $\\frac{p}{q}$ be the expected number of positive integers $m$ such that $m$ and $m+1$ are in $S$. Compute $pq$.",
+  "key": "4030",
+  "first": {
+   "qid": "b06q06",
+   "my_answer": "2015/2, pq=4030",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "After the j-th new value appears, the next term is also new with probability (N-j)/N. Summing over j=1..N-1 gives (N-1)/2 = 2015/2, so pq=4030."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q07",
+  "id": "gen:6598",
+  "source": "gen",
+  "problem": "Let $X_n$ be a random variable with an exponential distribution with mean $n$ for each $n \\geq 1$. Define $Y_n = X_n - 10 \\left[\\frac{X_n}{10}\\right]$, where $[u]$ denotes the greatest integer less than or equal to $u$. Determine the distribution function of $Y_n$ and find the limit of this distribution function as $n \\to \\infty$.",
+  "key": "\\frac{y}{10}",
+  "first": {
+   "qid": "b06q07",
+   "my_answer": "F_n(y)=(1-e^{-y/n})/(1-e^{-10/n}) on [0,10]; limit y/10 (uniform on [0,10])",
+   "verdict": "partial_key",
+   "confidence": "medium",
+   "reason": "The problem asks for the distribution function of Y_n and for its limit. The key gives only the limit y/10 and omits F_n(y)=(1-e^{-y/n})/(1-e^{-10/n})."
+  },
+  "second": {
+   "qid": "b06q07",
+   "my_answer": "F_n(y)=(1-e^{-y/n})/(1-e^{-10/n}) on [0,10); limit y/10 (uniform on [0,10))",
+   "agree": true,
+   "verdict": "partial_key",
+   "confidence": "medium",
+   "reason": "Two things are asked; the key gives only the limit. The limit is correct and is the natural final answer, so a lenient grader would still match."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "partial_key"
+ },
+ {
+  "qid": "b06q08",
+  "id": "dapo:7239",
+  "source": "dapo",
+  "problem": "Let $p$ be a prime and $a$ and $n$ be natural numbers such that \\( \\frac{p^a - 1}{p-1} = 2^n \\). Find the number of natural divisors of $na$.",
+  "key": "4",
+  "first": {
+   "qid": "b06q08",
+   "my_answer": "a=2, p=2^n-1 a Mersenne prime with n prime; d(2n) is 3 if n=2 (p=3) and 4 otherwise",
+   "verdict": "ill_posed",
+   "confidence": "high",
+   "reason": "p=3, a=2 gives (9-1)/2=4=2^2, so n=2, na=4, which has 3 divisors. p=7, a=2, n=3 gives na=6, which has 4 divisors. The key's 4 misses the p=3 case, so no single answer is determined."
+  },
+  "second": {
+   "qid": "b06q08",
+   "my_answer": "a=2, p=2^n-1 Mersenne: n=2 (p=3) gives na=4 with 3 divisors; odd prime n gives na=2n with 4 divisors",
+   "agree": true,
+   "verdict": "ill_posed",
+   "confidence": "high",
+   "reason": "Only a=2 works, forcing p=2^n-1 with n prime. p=3, a=2, n=2 is a valid instance with na=4 (3 divisors), while p=7, 31, ... give 4 divisors, so the count is not determined; the key 4 silently excludes n=2."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "ill_posed"
+ },
+ {
+  "qid": "b06q09",
+  "id": "gen:4533",
+  "source": "gen",
+  "problem": "How many ways can elements be picked from two sets, Set 1: \\(\\{a, b\\}\\) and Set 2: \\(\\{c, d\\}\\), such that the relative order within each set is maintained? (i.e., \\(a\\) comes before \\(b\\) and \\(c\\) comes before \\(d\\)).",
+  "key": "6",
+  "first": {
+   "qid": "b06q09",
+   "my_answer": "6",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "These are interleavings of two ordered pairs, so C(4,2)=6. The wording is loose, but the intended reading is clear."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q10",
+  "id": "gen:1736",
+  "source": "gen",
+  "problem": "A result establishes a new unconditional exponent of the form $c+\\varepsilon$ for the error term in the prime geodesic theorem for the modular surface, improving upon the long-standing exponent $\\frac{25}{36}+\\varepsilon$ due to Soundararajan and Young (2013). This improvement is achieved by combining hybrid Weyl-strength subconvex bounds for quadratic Dirichlet $L$-functions, zero density estimates near the edge of the critical strip, and an asymptotic for averages of Zagier $L$-series. What is the value of the constant $c$?",
+  "key": "\\frac{2}{3}",
+  "first": {
+   "qid": "b06q10",
+   "my_answer": "2/3",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "The description matches the abstract of Kaneko's arXiv:2402.12133, which claims 2/3+epsilon (and 5/8+epsilon under GLH). I took this from search snippets and did not read the paper itself."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q11",
+  "id": "dapo:13668",
+  "source": "dapo",
+  "problem": "3. A natural number was added to its doubled sum of digits. The result was 4023. Find the greatest and the smallest possible value of the original number.",
+  "key": "3969,4011",
+  "first": {
+   "qid": "b06q11",
+   "my_answer": "smallest 3969, greatest 4011",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "The solutions are 3969, 3975, 3981, 4005 and 4011 (checked by brute force). The smallest is 3969 and the largest is 4011, as the key says."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q12",
+  "id": "gen:3074",
+  "source": "gen",
+  "problem": "Find at least one quadruple \\((a, b, c, d)\\) of positive integers such that the numbers \\(a^2, b^2, c^2, d^2 + 1\\) are consecutive terms of an increasing arithmetic progression.",
+  "key": "(a,b,c,d)=(17,\\;25,\\;31,\\;36)",
+  "first": {
+   "qid": "b06q12",
+   "my_answer": "e.g. (17,25,31,36)",
+   "verdict": "multiple_answers",
+   "confidence": "high",
+   "reason": "The key does check out: 289, 625, 961, 1297 have common difference 336. But the problem asks for 'at least one' quadruple, so it is an existence question with no single answer, and any other valid quadruple would be graded wrong against this one key."
+  },
+  "second": {
+   "qid": "b06q12",
+   "my_answer": "(17,25,31,36); also (125,625,875,1068)",
+   "agree": true,
+   "verdict": "multiple_answers",
+   "confidence": "medium",
+   "reason": "Key verifies (289,625,961,1297, difference 336) and is the smallest, but brute force finds another, (125,625,875,1068), with difference 375000. 'At least one' is an existence request with non-unique answers, though most solvers would land on the smallest."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "multiple_answers"
+ },
+ {
+  "qid": "b06q13",
+  "id": "gen:729",
+  "source": "gen",
+  "problem": "## Task 2 - 230932\n\nIn the figure, a body $K$ is sketched. It consists of three cubes with an edge length of $1 \\mathrm{~cm}$, which are firmly joined in the specified arrangement.\n\nFrom a sufficient number of bodies of this shape $K$, a (completely filled) cube $W$ (edge length $n$ centimeters) is to be assembled.\n\nDetermine all natural numbers $n>0$ for which this is possible!\n\n![](https://cdn.mathpix.com/cropped/2024_06_06_b85a894aa8dbf722a7b3g-1052.jpg?height=368&width=374&top_left_y=1044&top_left_x=1326)",
+  "key": "3k",
+  "first": {
+   "qid": "b06q13",
+   "my_answer": "n divisible by 3",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "The figure is missing, but the answer is the same for both possible three-cube shapes. n^3 must be divisible by 3, and a 3x3x3 cube can be tiled by straight pieces and also by L-pieces (checked by exact-cover search). So 3|n is necessary and sufficient either way."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q14",
+  "id": "gen:7526",
+  "source": "gen",
+  "problem": "The value of $y$ varies inversely as $x^2$. If $y=8$ when $x=1$, find the value of $x$ when $y=0.5$.",
+  "key": "4",
+  "first": {
+   "qid": "b06q14",
+   "my_answer": "4 (positive root)",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "y=8/x^2 gives x^2=16. x=-4 also works, but the positive root is the conventional reading."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q15",
+  "id": "math:4976",
+  "source": "math",
+  "problem": "When $555_{10}$ is expressed in this base, it has 4 digits, in the form ABAB, where A and B are two different digits.  What base is it?",
+  "key": "6",
+  "first": {
+   "qid": "b06q15",
+   "my_answer": "6",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "555=(b^2+1)(Ab+B). With b=6 this is 37*15, giving digits 2323. Bases 5, 7 and 8 do not work."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q16",
+  "id": "dapo:11962",
+  "source": "dapo",
+  "problem": "Let \\( n \\) be a positive integer. Denote by \\( S_n \\) the set of points \\((x, y)\\) with integer coordinates such that \\[ \\left\\lvert x\\right\\rvert + \\left\\lvert y + \\frac{1}{2} \\right\\rvert < n. \\] A path is a sequence of distinct points \\((x_1, y_1), (x_2, y_2), \\ldots, (x_\\ell, y_\\ell)\\) in \\( S_n \\) such that, for \\( i = 2, \\ldots, \\ell \\), the distance between \\((x_i, y_i)\\) and \\((x_{i-1}, y_{i-1})\\) is 1. Find the minimum number of paths required to partition all the points in \\( S_{10} \\).",
+  "key": "10",
+  "first": {
+   "qid": "b06q16",
+   "my_answer": "10",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "This is a known ISL result: the minimum number of paths is n, so 10 for S_10."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q17",
+  "id": "dapo:11144",
+  "source": "dapo",
+  "problem": "\u7ed9\u5b9a\u6b63\u6574\u6570 $n(n \\geqslant 2)$. \u5df2\u77e5 $2 n$\u4e2a\u6b63\u5b9e\u6570 $a_{1}, a_{2}, \\cdots, a_{2 n}$ \u6ee1\u8db3: $\\sum_{k=1}^{n} a_{2 k-1} \\sum_{k=1}^{n} a_{2 k}=\\prod_{k=1}^{n} a_{2 k-1}+\\prod_{k=1}^{n} a_{2 k}$. \u6c42 $S=\\sum_{k=1}^{2 n} \\frac{a_{k}^{n-1}}{a_{k+1}}$ \u7684\u6700\u5c0f\u503c\uff0c\u5176\u4e2d $a_{2 n+1}=a_{1}$ \u3002\u8bf7\u7ed9\u51fa\u5f53 n = 2 \u65f6\u7684 S \u7684\u6700\u5c0f\u503c\u3002",
+  "key": "8",
+  "first": {
+   "qid": "b06q17",
+   "my_answer": "8",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "The general answer is n^3, which is 8 for n=2. It is reached at a1=a3, a2=a4 with ratio 2+-sqrt3, where S=2(t+1/t)=8."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q18",
+  "id": "dapo:9884",
+  "source": "dapo",
+  "problem": "If the sum $1 + 2 + 3 + \\cdots + K$ is a perfect square $N^2$ and if $N$ is less than $100$, find all possible values for $K$. The original answer is in the form of $k_1, k_2, k_3$. Please give the sum of $k_1, k_2, k_3$.",
+  "key": "58",
+  "first": {
+   "qid": "b06q18",
+   "my_answer": "1, 8, 49; sum 58",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "K(K+1)/2=N^2 gives K=1, 8, 49, 288, ... and K=288 has N=204>100. So the sum is 58."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b06q19",
+  "id": "gen:4497",
+  "source": "gen",
+  "problem": "Given 18 points in the plane with no 3 points collinear, each pair of points is joined by a line segment colored either red or blue. If there exists a point A that has an odd number of red segments connected to it and all other points have a different number of red segments connected to it, find the number of triangles with all 3 sides being red.",
+  "key": "204",
+  "first": {
+   "qid": "b06q19",
+   "my_answer": "204",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Parity forces the other 17 degrees to be 1..17. Realising that graph forces A to have degree 9, and it contains 204 red triangles (computed)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q00",
+  "id": "polaris:94",
+  "source": "polaris",
+  "problem": "A deck of 32 cards, consisting of 10 cards in each of red, yellow, and blue colors numbered from 1 to 10, plus one Joker and one extra Joker both numbered 0, is given. From this deck, a number of cards are drawn. The value of each card numbered $k$ is calculated as $2^{k}$. If the sum of the values of these cards equals 2004, these cards are considered a \"good\" set of cards. Find the number of \"good\" sets of cards.",
+  "key": "1006009",
+  "first": {
+   "qid": "b07q00",
+   "my_answer": "1006009",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Classic 2004 China problem; count is 1003^2 = 1006009."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q01",
+  "id": "gen:1319",
+  "source": "gen",
+  "problem": "Consider the triangulated category of Artin-Tate motives over a number ring $S$. After constructing a motivic $t$-structure on this category, one obtains the abelian category of mixed Artin-Tate motives as its heart. What is the cohomological dimension of this abelian category of mixed Artin-Tate motives?",
+  "key": "2",
+  "first": {
+   "qid": "b07q01",
+   "my_answer": "2",
+   "verdict": "OK",
+   "confidence": "low",
+   "reason": "Matches Scholbach's result on mixed Artin-Tate motives over number rings (cohomological dimension 2); recalled from literature, not re-derived."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q02",
+  "id": "math:1077",
+  "source": "math",
+  "problem": "Four pens and three pencils cost $\\$2.24$. Two pens and five pencils cost $\\$1.54$. No prices include tax. In cents, what is the cost of a pencil?",
+  "key": "12",
+  "first": {
+   "qid": "b07q02",
+   "my_answer": "12",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "4p+3q=224, 2p+5q=154 gives 7q=84, q=12."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q03",
+  "id": "dmath:126",
+  "source": "dmath",
+  "problem": "Consider the stochastic processes $X$ and $X^{\\varepsilon}$, for $\\varepsilon > 0$, satisfying the following stochastic differential equations (SDEs) on $[0, T]$:\n\\[ dX = \\mu(t, X_t) \\, dt + \\sigma(t, X_t) \\, dW_t, \\]\n\\[ dX^{\\varepsilon} = \\mu(t, X^{\\varepsilon}_t) \\, dt + \\sigma_{\\varepsilon}(t, X^{\\varepsilon}_t) \\, dW_t, \\]\nwith initial conditions $X_0 = X^{\\varepsilon}_0 = x_0$, where $x_0 \\in \\mathbb{R}$. The functions $\\mu$, $\\sigma$, and $\\sigma_{\\varepsilon}$ are uniformly bounded and Lipschitz continuous with a uniform Lipschitz constant. Assume that for every $\\varepsilon > 0$, $\\sigma(t, X_t) = \\sigma_{\\varepsilon}(t, X^{\\varepsilon}_t)$ for all $t$ in a set of Lebesgue measure $T - \\varepsilon$, which may depend on the random outcome $\\omega$.\n\nDetermine whether $X^{\\varepsilon}$ converges to $X$ uniformly in $t$ in probability, i.e., whether\n\\[ \\lim_{\\varepsilon \\to 0^+} \\mathbb{P}\\left(\\sup_{t \\in [0, T]} |X_t - X^{\\varepsilon}_t| > \\delta\\right) = 0 \\]\nfor all $\\delta > 0$. Provide a justification for your answer.",
+  "key": "Yes",
+  "first": {
+   "qid": "b07q03",
+   "my_answer": "Yes",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "The diffusion mismatch lives on a set of measure at most epsilon with bounded coefficients, so its stochastic integral is O(sqrt(epsilon)) in L2; Lipschitz drift plus Gronwall/BDG gives uniform convergence in probability."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q04",
+  "id": "gen:2743",
+  "source": "gen",
+  "problem": "In an arithmetic addition problem, digits were replaced with letters such that equal digits are represented by the same letter and different digits by different letters. The result is given as LOVES + LIVE = THERE. Determine the maximum possible value of the word THERE.",
+  "key": "95343",
+  "first": {
+   "qid": "b07q04",
+   "my_answer": "95343",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Brute force over all distinct-digit assignments gives max THERE = 95343."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q05",
+  "id": "gen:7127",
+  "source": "gen",
+  "problem": "At what angle must a cylinder with radius $4$ cm and height $15$ cm be tilted so that it will just fit inside a $12$ cm high box?",
+  "key": "\\theta\\approx 73.2^{\\circ}",
+  "first": {
+   "qid": "b07q05",
+   "my_answer": "~73.2 deg from vertical (= 16.8 deg from horizontal)",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Height 15cos(t)+8sin(t)=12 gives t ~ 73.2 deg from vertical. The reference direction is unstated (16.8 deg from horizontal is the same orientation), but it describes one physical configuration, so this is a minor wording issue."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q06",
+  "id": "gen:4273",
+  "source": "gen",
+  "problem": "Given the equation $\\sqrt[3]{x+4} - \\sqrt[3]{x} = 1$, which has roots $a$ and $b$, find the value of $a^{2016} + b^{2016}$.",
+  "key": "(2+\\sqrt5)^{2016}+(2-\\sqrt5)^{2016}",
+  "first": {
+   "qid": "b07q06",
+   "my_answer": "(2+sqrt5)^2016+(2-sqrt5)^2016",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "With v=cbrt(x): v^2+v-1=0, so x=v^3=2v-1=-2+-sqrt5. Even power gives the key."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q07",
+  "id": "dmath:0",
+  "source": "dmath",
+  "problem": "Does there exist a Riemann integrable function \\( f: [0,1]^n \\to \\mathbb{R} \\) such that for every non-empty open subset \\( U \\subset (0,1)^n \\), the set \\( \\{x \\in U \\mid f \\text{ is discontinuous at } x \\} \\) is uncountable?",
+  "key": "Yes",
+  "first": {
+   "qid": "b07q07",
+   "my_answer": "Yes",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Take a uniformly convergent sum of 2^-k times indicators of measure-zero Cantor sets placed in a countable base of open sets. The discontinuity set has measure zero (Riemann integrable) but is uncountable in every open set."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q08",
+  "id": "gen:3695",
+  "source": "gen",
+  "problem": "What is the maximum number of pieces that can be placed on the cells of a chessboard so that each row, column, and diagonal (not just the main ones) contains an even number of pieces?",
+  "key": "48",
+  "first": {
+   "qid": "b07q08",
+   "my_answer": "48",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Known result: the corner cells (length-1 diagonals) are forced empty and parity constraints force 16 empty cells, so the maximum is 48."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q09",
+  "id": "gen:4116",
+  "source": "gen",
+  "problem": "A2 (1-3, Hungary) Given the quadratic equation in $\\cos x$: $a \\cos ^{2} x+b \\cos x+c$ $=0$. Here, $a, b, c$ are known real numbers. Construct a quadratic equation whose roots are $\\cos 2 x$. In the case where $a$ $=4, b=2, c=-1$, compare the given equation with the newly constructed equation.",
+  "key": "4\\cos^{2}2x+2\\cos2x-1=0",
+  "first": {
+   "qid": "b07q09",
+   "my_answer": "General: a^2 z^2+(2a^2+4ac-2b^2)z+(a^2+4ac+4c^2-2b^2)=0 with z=cos2x; for a=4,b=2,c=-1 this is 4cos^2 2x+2cos2x-1=0 (same coefficients as the original)",
+   "verdict": "partial_key",
+   "confidence": "medium",
+   "reason": "The main ask is the general quadratic in cos2x for arbitrary a, b, c, which the key omits. The key gives only the specific-case equation from the comparison part."
+  },
+  "second": {
+   "qid": "b07q09",
+   "my_answer": "a^2 cos^2 2x + (2a^2+4ac-2b^2) cos 2x + a^2+4ac-2b^2+4c^2 = 0; for (4,2,-1): 4cos^2 2x+2cos 2x-1=0, same coefficients as the original",
+   "agree": true,
+   "verdict": "partial_key",
+   "confidence": "medium",
+   "reason": "Key is the correct special-case equation but omits the general quadratic in cos 2x, which is the main thing asked."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "partial_key"
+ },
+ {
+  "qid": "b07q10",
+  "id": "gen:5124",
+  "source": "gen",
+  "problem": "The graphs of the equations \n$y=k, \\qquad y=\\sqrt{3}x+2k, \\qquad y=-\\sqrt{3}x+2k,$ \nare drawn in the coordinate plane for $k=-10,-9,-8,\\ldots,9,10.\\,$ These 63 lines cut part of the plane into equilateral triangles of side length $\\tfrac{2}{\\sqrt{3}}.\\,$ How many such triangles are formed?",
+  "key": "660",
+  "first": {
+   "qid": "b07q10",
+   "my_answer": "660",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "AIME 1994 #? standard answer 660."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q11",
+  "id": "gen:1341",
+  "source": "gen",
+  "problem": "32 volleyball teams participate in a tournament with the following rules. In each round, all remaining teams are randomly paired; if there is an odd number of teams, one team skips the round. In each pair, one team wins and the other loses; there are no ties in volleyball. After three losses, a team is eliminated from the tournament. The tournament ends when all teams except one have been eliminated, and this remaining team is declared the winner.\n\nWhat is the minimum number of rounds the tournament can last?",
+  "key": "9",
+  "first": {
+   "qid": "b07q11",
+   "my_answer": "9",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Exhaustive search over loss-count states (each round any floor(n/2) teams can be losers) gives a minimum of 9 rounds."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q12",
+  "id": "gen:6020",
+  "source": "gen",
+  "problem": "Given the restriction estimate\n\\[\n\\| \\widehat{f\\,d\\sigma}\\|_{L^2(V)} \\le C\\|V\\|_{\\mathcal{L}^{2,p}}^{1/2} \\| f \\|_{L^2(\\mathbb{S}^{n-1})},\n\\]\nwhere \\( V \\) is a positive function in the Fefferman-Phong class \\(\\mathcal{L}^{2,p}\\), \\(\\mathbb{S}^{n-1}\\) is the unit sphere, and \\( d\\sigma \\) is the Lebesgue measure on \\(\\mathbb{S}^{n-1}\\), scale this estimate to a sphere of radius \\( r \\). Specifically, determine the value of \\(\\alpha\\) such that\n\\[\n\\| \\widehat{f\\,d\\sigma_{r}}\\|_{L^2(V)} \\le C r^{\\alpha} \\|V\\|_{\\mathcal{L}^{2,p}}^{1/2}\\|f\\|_{L^2(\\mathbb{S}_{r}^{n-1} ) }.\n\\]",
+  "key": "\\alpha=\\frac12",
+  "first": {
+   "qid": "b07q12",
+   "my_answer": "1/2",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Rescaling gives a factor r^(2(n-1)) r^(-n). V(./r) has Fefferman-Phong L^{2,p} norm r^2||V|| and ||f||^2 scales by r^(n-1), so the squared bound scales as r and alpha=1/2."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q13",
+  "id": "dapo:10623",
+  "source": "dapo",
+  "problem": "The diagram below shows the regular hexagon $BCEGHJ$ surrounded by the rectangle $ADFI$. Let $\\theta$ be the measure of the acute angle between the side $\\overline{EG}$ of the hexagon and the diagonal of the rectangle $\\overline{AF}$. There are relatively prime positive integers $m$ and $n$ such that $\\sin^2\\theta = \\frac{m}{n}$. Find $m + n$.",
+  "key": "55",
+  "first": {
+   "qid": "b07q13",
+   "my_answer": "55",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "The labels fix the figure: hexagon BC on top, E on the right, GH on the bottom, J on the left, so the rectangle is 2s by s*sqrt3. EG has direction (1,sqrt3) and AF has direction (2,-sqrt3), so sin^2 = 27/28 and m+n = 55."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q14",
+  "id": "dapo:12068",
+  "source": "dapo",
+  "problem": "$15 \\cdot 26$ Let the natural number $n(n>3)$ have the following property: when the set $S_{n}=\\{3,4, \\cdots, n\\}$ is arbitrarily divided into two groups, there is always a group containing three numbers $a, b, c$ (allowing $a=b$), such that $a b=c$. Find the smallest value of such $n$.\n(China National Training Team Test Question, 1988)",
+  "key": "243",
+  "first": {
+   "qid": "b07q14",
+   "my_answer": "243",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Known answer 3^5=243 (China TST 1988)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q15",
+  "id": "gen:373",
+  "source": "gen",
+  "problem": "Find a recurrence relation for \\(a_{n,k}\\), the number of ways to order \\(n\\) doughnuts from \\(k\\) different types of doughnuts if two, four, or six doughnuts must be chosen of each type.",
+  "key": "\\( a_{n,k} = a_{n-2,k-1} + a_{n-4,k-1} + a_{n-6,k-1} \\)",
+  "first": {
+   "qid": "b07q15",
+   "my_answer": "a_{n,k}=a_{n-2,k-1}+a_{n-4,k-1}+a_{n-6,k-1}",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Condition on how many (2, 4 or 6) doughnuts of the k-th type are chosen."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q16",
+  "id": "gen:7011",
+  "source": "gen",
+  "problem": "Given a positive integer \\( n \\geq 2 \\), consider a set of \\( n \\) islands arranged in a circle. Between every two neighboring islands, two bridges are built. Starting at the island \\( X_1 \\), in how many ways can one cross the \\( 2n \\) bridges so that no bridge is used more than once?",
+  "key": "(n+1)\\,2^{\\,n+1}",
+  "first": {
+   "qid": "b07q16",
+   "my_answer": "(n+1)2^(n+1)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Brute-force count of Euler trails from X1 for n=2..6 (24, 64, 160, 384, 896) matches the formula."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q17",
+  "id": "gen:3368",
+  "source": "gen",
+  "problem": "How many ways can you order the numbers $0, 1, 2, \\dots, 12$ using each number exactly once such that the sum of two adjacent numbers is not greater than $13$?",
+  "key": "46656",
+  "first": {
+   "qid": "b07q17",
+   "my_answer": "46656",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Bitmask DP gives 46656 = 6^6."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q18",
+  "id": "nmv2:405",
+  "source": "nmv2",
+  "problem": "A nine-digit number ABCDEFGHI is called a \"GOOD NUMBER\" if the three-digit substring ABC is equal to DEF, EFG, FGH, or GHI. If each of A, B, C, D, E, F, G, H, I can be any digit from 0 to 9, how many such \"GOOD NUMBER\"s exist?",
+  "key": "3994210",
+  "first": {
+   "qid": "b07q18",
+   "my_answer": "3994210",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "For each ABC, an exact DP count of 6-digit tails DEFGHI containing ABC at one of the four positions, summed over all ABC, gives 3994210."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b07q19",
+  "id": "nmv2:263",
+  "source": "nmv2",
+  "problem": "Evaluate the integral\n$$\\iiint_{[0,1]^3}\\frac{1}{(1+x^2+y^2+z^2)^2}dxdydz.$$",
+  "key": "\\(\\frac{\\pi^2}{32}\\)",
+  "first": {
+   "qid": "b07q19",
+   "my_answer": "pi^2/32",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Composite Simpson gives 0.30842513745, which equals pi^2/32 = 0.30842513753."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q00",
+  "id": "dapo:10042",
+  "source": "dapo",
+  "problem": "Determine the number of positive integers $n$ satisfying the following conditions:\n\n1. $n < 10^6$\n2. $n$ is divisible by 7\n3. $n$ does not contain any of the digits 2, 3, 4, 5, 6, 7, 8.",
+  "key": "104",
+  "first": {
+   "qid": "b08q00",
+   "my_answer": "104",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Brute-force count of n<10^6 with digits in {0,1,9} divisible by 7 gives 104."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q01",
+  "id": "gen:5380",
+  "source": "gen",
+  "problem": "Solve the equation $f(x) = f'(x)$ for the function $f(x) = 6 - \\frac{1}{x}$.\n\nNote: The problem statement is derived from the context provided in the forum post. The user is attempting to solve the equation $f(x) = f'(x)$ for the given function $f(x) = 6 - \\frac{1}{x}$.",
+  "key": "\\( x = \\frac{1}{2}, -\\frac{1}{3} \\)",
+  "first": {
+   "qid": "b08q01",
+   "my_answer": "x=1/2, x=-1/3",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "6-1/x=1/x^2 gives 6x^2-x-1=0, roots 1/2 and -1/3; key lists both."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q02",
+  "id": "polaris:181",
+  "source": "polaris",
+  "problem": "11. Six candidates are sitting in the same row of seats with a passage on each side to take an exam. The order in which the candidates finish their papers is uncertain, and each person leaves their seat and exits the classroom immediately after finishing. Then the probability that at least one person will disturb other students still taking the exam when they hand in their paper is $\\qquad$ .",
+  "key": "\\dfrac{43}{45}",
+  "first": {
+   "qid": "b08q02",
+   "my_answer": "43/45",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "No disturbance iff each leaver is at an end of the remaining block: 2^5=32 orders; 1-32/720=43/45."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q03",
+  "id": "gen:7040",
+  "source": "gen",
+  "problem": "How many squares of side at least 6 have their four vertices in the set $G$, where $G$ is defined by the points $(x,y)$ with integer coordinates such that $3 \\le |x| \\le 7$ and $3 \\le |y| \\le 7$?",
+  "key": "225",
+  "first": {
+   "qid": "b08q03",
+   "my_answer": "225",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Brute-force enumeration of squares (incl. tilted) with side >=6 on the 100-point set gives 225."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q04",
+  "id": "gen:6488",
+  "source": "gen",
+  "problem": "In how many ways can 5 identical objects be placed on a 4\u00d75 chessboard such that there are fewer than 3 objects in every row and column?",
+  "key": "8880",
+  "first": {
+   "qid": "b08q04",
+   "my_answer": "8880",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Brute force over C(20,5) placements with row/column counts <=2 gives 8880."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q05",
+  "id": "dapo:9532",
+  "source": "dapo",
+  "problem": "On a $5 \\times 5$ grid, cover the area with several S-Tetrominos (also known as Z-Tetrominos) such that in every square, there are two or fewer tiles covering it (tiles can overlap). Determine the maximum possible number of squares that can be covered by at least one tile.",
+  "key": "24",
+  "first": {
+   "qid": "b08q05",
+   "my_answer": "24",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Exhaustive search shows full 25-cell coverage with multiplicity <=2 is impossible (with or without reflections) while 24 is achievable."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q06",
+  "id": "nmv2:422",
+  "source": "nmv2",
+  "problem": "Evaluate the infinite series $$\\sum\\limits_{n=1}^{\\infty }\\frac{\\operatorname{Si}\\left ( 2\\pi \\left ( 2n+1 \\right ) \\right )}{\\left ( 2n+1 \\right )^3}.$$",
+  "key": "\\(\\frac{(2\\ln 2-1)\\pi^3}{8} - \\operatorname{Si}(2\\pi)\\)",
+  "first": {
+   "qid": "b08q06",
+   "my_answer": "(2ln2-1)pi^3/8 - Si(2pi) ~ 0.079042",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Numerical summation gives 0.0790415 (truncated) vs closed form 0.0790422; agreement within tail error."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q07",
+  "id": "nmv2:153",
+  "source": "nmv2",
+  "problem": "Consider a semicircle with diameter $AB$. A beam of light exits from $A$ at a $58^{\\circ}$ angle to the horizontal $AB$, reflects off the arc $AB$, and continues reflecting off the \"walls\" of the semicircle until it returns to point $A$. How many times does the beam of light reflect off the walls of the semicircle (not including when it hits $A$ at the end)?",
+  "key": "59",
+  "first": {
+   "qid": "b08q07",
+   "my_answer": "59",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Unfolding across the diameter: each chord subtends 64 deg, return after 45 chords (8 revolutions): 44 arc reflections + 15 diameter crossings = 59."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q08",
+  "id": "nmv2:693",
+  "source": "nmv2",
+  "problem": "Find the greatest number of inversions in a sequence of positive integers where the sum of the elements is 2019.",
+  "key": "509545",
+  "first": {
+   "qid": "b08q08",
+   "my_answer": "509545",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Optimal uses only 2s then 1s (Lagrange shows a third value is not used): c2=505, c1=1009, inversions 505*1009=509545."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q09",
+  "id": "dapo:4548",
+  "source": "dapo",
+  "problem": "\u5c06\u4e00\u4e2a n\\times n \u65b9\u683c\u8868\u7684\u683c\u67d3\u4e3a\u9ed1\u767d\u4e24\u79cd\u989c\u8272\u4e4b\u4e00. \u4e00\u6b21\u64cd\u4f5c\u662f\u6307\u9009\u62e9\u67d0\u4e2a\u6b63\u6574\u6570 t\uff0c\u5e76\u5c06\u4e00\u4e2a 1\\times t \u6216 t\\times 1 \u77e9\u5f62\u5185\u65b9\u683c\u7684\u989c\u8272\u53cd\u8f6c\uff08\u9ed1\u53d8\u767d\u3001\u767d\u53d8\u9ed1\uff09. \u8bbe f(n) \u4e3a\u5bf9\u6240\u6709\u53ef\u80fd\u7684\u521d\u59cb\u67d3\u8272\u65b9\u5f0f\uff0c\u5c06\u5176\u53d8\u4e3a\u5168\u767d\u7684\u6700\u5c0f\u64cd\u4f5c\u6b21\u6570\u7684\u6700\u5927\u503c. \u6c42 \\displaystyle\\lim_{n\\rightarrow\\infty}\\df{f(n)}{n^2} \u7684\u503c\uff0c\u6216\u8bc1\u660e\u5176\u4e0d\u5b58\u5728.\uff08xibo\uff09\u539f\u59cb\u7684\u7b54\u6848\u662f\\frac{m}{n}\u7684\u5f62\u5f0f\uff0c\u5176\u4e2dm\u3001n\u662f\u4e92\u8d28\u7684\u3002\u8bf7\u7ed9\u51fa\u6700\u7ec8m + n\u7684\u503c",
+  "key": "5",
+  "first": {
+   "qid": "b08q09",
+   "my_answer": "limit 1/4, m+n=5",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Each segment flip changes parity of at most 4 padded 2x2 blocks and ~n^2 blocks can be made odd, giving lower bound ~n^2/4, matching a ~n^2/4 upper bound; 1/4 gives 5."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q10",
+  "id": "dapo:4252",
+  "source": "dapo",
+  "problem": "\u5df2\u77e5\u6b63\u6574\u6570\u6570\u5217 $a, b, c, d$ \u4e25\u683c\u9012\u589e, $d \\leq 101$, \u4e14 $101 \\mid a+b+c+d$, \u5219\u8fd9\u6837\u7684\u6570\u7ec4 $(a, b, c, d)$ \u7684\u4e2a\u6570\u4e3a $\\qquad$.",
+  "key": "40425",
+  "first": {
+   "qid": "b08q10",
+   "my_answer": "40425",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "4-subsets of Z_101 with sum 0: rotation acts freely and shifts sum by 4k, so C(101,4)/101=40425."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q11",
+  "id": "dapo:2628",
+  "source": "dapo",
+  "problem": "There is a very popular race course where runners frequently go for a daily run. Assume that all runners randomly select a start time, a starting position on the course, and a direction to run. Also assume that all runners make exactly one complete circuit of the race course, all runners run at the same speed, and all runners complete the circuit in one hour. Suppose that one afternoon you go for a run on this race course, and you count $300$ runners which you pass going in the opposite direction, although some of those runners you count twice since you pass them twice. What is the expected value of the number of different runners that you pass not counting duplicates?",
+  "key": "225",
+  "first": {
+   "qid": "b08q11",
+   "my_answer": "225",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "For start offset s, expected meetings 2(1-|s|) and P(meet at least once)=min(1,2(1-|s|)); ratio of averages is 3/4, so 300*3/4=225."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q12",
+  "id": "dapo:504",
+  "source": "dapo",
+  "problem": "How many rearrangements of the letters of \"HMMTHMMT\" do not contain the substring \"HMMT\"? For instance, one such arrangement is $HMMHMTMT$.",
+  "key": "361",
+  "first": {
+   "qid": "b08q12",
+   "my_answer": "361",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "420 total minus (60-1)=59 containing HMMT gives 361."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q13",
+  "id": "dapo:13168",
+  "source": "dapo",
+  "problem": "10. Lottery. (From 7th grade, 3 points) It so happened that the Absent-Minded Scholar had only 20 rubles left, and he needed to buy a bus ticket to go home. The ticket costs 45 rubles. Near the bus stop, instant lottery tickets are sold for exactly 10 rubles each. With a probability of \\( p = 0.1 \\), a ticket contains a win of 30 rubles, and there are no other prizes. The Scholar decided to take a risk, as he had nothing to lose. Find the probability that the Absent-Minded Scholar will be able to win enough money to buy a bus ticket.",
+  "key": "\\frac{14}{419}",
+  "first": {
+   "qid": "b08q13",
+   "my_answer": "14/419",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Markov chain on money states 10..40 (win when >=50, i.e. >=45) solved exactly gives P(20)=14/419."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q14",
+  "id": "math:2851",
+  "source": "math",
+  "problem": "Determine an expression for the area of $\\triangle QCA$ in terms of $p$. Your answer should be simplified as much as possible. [asy]\nsize(5cm);defaultpen(fontsize(9));\npair o = (0, 0); pair q = (0, 12); pair b = (12, 0);\npair a = (2, 12); pair t = (2, 0); pair c = (0, 9);\n\ndraw((-2, 0)--(15, 0), Arrow);\ndraw((0, -2)--(0, 15), Arrow);\ndraw(q--a--b);\n//draw(a--t);\ndraw(a--c--b);\n\nlabel(\"$Q(0, 12)$\", q, W);\nlabel(\"$A(2, 12)$\", a, NE);\nlabel(\"$B(12, 0)$\", b, S);\nlabel(\"$O(0, 0)$\", o, SW);\nlabel(\"$x$\", (15, 0), E);\nlabel(\"$y$\", (0, 15), N);\n//label(\"$T(2, 0)$\", t, S + 0.6 * E);\nlabel(\"$C(0, p)$\", c, W);\n[/asy]",
+  "key": "12-p",
+  "first": {
+   "qid": "b08q14",
+   "my_answer": "12-p",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Base QA=2 on y=12, height 12-p: area (1/2)(2)(12-p)=12-p; coordinates are given in the asy code."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q15",
+  "id": "gen:2752",
+  "source": "gen",
+  "problem": "A bicycle path is a pair of trajectories in $\\mathbb{R}^n$, the 'front' and 'back' tracks, traced out by the endpoints of a moving line segment of fixed length (the 'bicycle frame') and tangent to the back track. Bicycle geodesics are bicycle paths whose front track's length is critical among all bicycle paths connecting two given placements of the line segment. For an arbitrary $n \\ge 3$, what is the minimal integer $d$ such that every such bicycle geodesic is guaranteed to be entirely contained in a $d$-dimensional affine subspace of $\\mathbb{R}^n$?",
+  "key": "3",
+  "first": {
+   "qid": "b08q15",
+   "my_answer": "3",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Known result (Bor-Levi-Perline-Tabachnikov / bicycle geodesics paper): bicycle geodesics in R^n lie in a 3-dimensional affine subspace."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q16",
+  "id": "gen:4329",
+  "source": "gen",
+  "problem": "Is the ring $A[x, a/x]$ always integrally closed if $A$ is a unique factorization domain and $a$ is an element of $A$?",
+  "key": "Yes",
+  "first": {
+   "qid": "b08q16",
+   "my_answer": "Yes",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "A[x,a/x] is the graded subring sum A x^i (i>=0) + a^i A x^{-i}; a homogeneous integral element c x^{-i} forces c/a^i integral over A, hence in A, so it is normal for any normal domain A."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q17",
+  "id": "dapo:13579",
+  "source": "dapo",
+  "problem": "Given an odd $n\\in\\mathbb N$. In an $n\\times n$ chessboard, you may place many $2\\times2$ squares. How many grids, at most, are covered by exactly one square?",
+  "key": "n(n-1)",
+  "first": {
+   "qid": "b08q17",
+   "my_answer": "n(n-1)",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Brute force gives 6 for n=3 and 20 for n=5, matching n(n-1); general case not verified."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q18",
+  "id": "gen:6507",
+  "source": "gen",
+  "problem": "Determine the number of non-conjugate $6 \\times 6$ complex matrices with the characteristic polynomial $(x-5)^6=0$. Consider matrices that are not diagonalizable to the diagonal matrix $D$ with all diagonal entries equal to 5, but still have the same characteristic polynomial.",
+  "key": "10",
+  "first": {
+   "qid": "b08q18",
+   "my_answer": "10",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Jordan forms correspond to the 11 partitions of 6; excluding the diagonal one leaves 10."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b08q19",
+  "id": "dapo:3257",
+  "source": "dapo",
+  "problem": "A grasshopper jumps either $364$ or $715$ units on the real number line. If it starts from the point $0$, find the smallest distance that the grasshopper can be away from the point $2010$.",
+  "key": "5",
+  "first": {
+   "qid": "b08q19",
+   "my_answer": "5",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Jumps in either direction reach exactly multiples of gcd(364,715)=13; 2010 = 13*154+8, so the minimum distance is 5. This takes the usual reading that jumps can go left or right; with forward-only jumps the answer would be 135."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q00",
+  "id": "gen:6175",
+  "source": "gen",
+  "problem": "Suppose $M$ and $N$ are simple modules over a commutative ring $R$, and $P_N$ is the projective cover of $N$. If there is a nonzero morphism $P_N \\to M$, does this imply $N \\cong M$?",
+  "key": "Yes",
+  "first": {
+   "qid": "b09q00",
+   "my_answer": "Yes",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Projective cover of a simple module is local (unique maximal submodule rad P_N with quotient N); a nonzero map to simple M is onto with maximal kernel, so M = P_N/rad P_N = N."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q01",
+  "id": "gen:4630",
+  "source": "gen",
+  "problem": "Consider the initial value problem given by the partial differential equation:\n\n\\[ (x-y) u_{x} + (y-x-u) u_{y} = u \\]\n\nwith the initial condition \\( u(x,0) = 1 \\). Determine which of the following expressions the solution satisfies:\n\n1. \\( u^2(x-y+u) + (y-x-u) = 0 \\)\n2. \\( u^2(x+y+u) + (y-x-u) = 0 \\)\n3. \\( u^2(x-y+u) - (x+y+u) = 0 \\)\n4. \\( u^2(y-x+u) + (x+y-u) = 0 \\)",
+  "key": "2",
+  "first": {
+   "qid": "b09q01",
+   "my_answer": "2",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Characteristics give x+y+u = c1 and (x-y+u)/u^2 = c2; data u(x,0)=1 gives c1=c2, i.e. u^2(x+y+u)+(y-x-u)=0."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q02",
+  "id": "gen:6800",
+  "source": "gen",
+  "problem": "Evaluate the integral $\\int\\frac{1}{x\\sqrt{1-x^2}}dx$ without using trigonometric substitution.",
+  "key": "\\(\\ln\\left|\\frac{1-\\sqrt{1-x^2}}{x}\\right| + C\\)",
+  "first": {
+   "qid": "b09q02",
+   "my_answer": "-ln|(1+sqrt(1-x^2))/x| + C",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Equivalent to ln|(1-sqrt(1-x^2))/x| + C since x/(1+sqrt(1-x^2)) = (1-sqrt(1-x^2))/x."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q03",
+  "id": "gen:1496",
+  "source": "gen",
+  "problem": "Suppose you have measurable sets $P, Q \\subset \\mathbb{R}^2$ such that there exist sets $P_1, \\ldots, P_n, Q_1, \\ldots, Q_n$ satisfying:\n\n- $\\bigsqcup\\limits_{i=1}^n P_i = P$ and $\\bigsqcup\\limits_{i=1}^n Q_i = Q$.\n- For each $i \\in \\{1, \\ldots, n\\}$, $P_i$ can be transformed to $Q_i$ via a finite sequence of translations, rotations, and reflections.\n\nDoes it follow that $\\mu(P) = \\mu(Q)$?",
+  "key": "\\mu(P) = \\mu(Q)",
+  "first": {
+   "qid": "b09q03",
+   "my_answer": "Yes, mu(P)=mu(Q)",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Isometry group of R^2 is amenable, so a finitely additive isometry-invariant extension of Lebesgue measure to all subsets exists (Banach); equidecomposable measurable sets have equal measure."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q04",
+  "id": "gen:4928",
+  "source": "gen",
+  "problem": "In a circle, a quadrilateral \\(ABCD\\) is inscribed such that its diagonals are perpendicular to each other and intersect at point \\(E\\). A line passing through point \\(E\\) and perpendicular to \\(BC\\) intersects side \\(AD\\) at point \\(M\\). Prove that \\(EM\\) is the median of triangle \\(AED\\) and find its length, given that \\(AB = 7\\), \\(CE = 3\\), and \\(\\angle ADB = \\alpha\\).",
+  "key": "\\frac{\\sqrt{49-9\\tan^2\\alpha}}{2\\sin\\alpha}",
+  "first": {
+   "qid": "b09q04",
+   "my_answer": "sqrt(49-9tan^2 a)/(2 sin a)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Brahmagupta: M is midpoint so EM=AD/2; angle ACB=a gives BE=3tan a, AE=sqrt(49-9tan^2 a), AD=AE/sin a."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q05",
+  "id": "dmath:78",
+  "source": "dmath",
+  "problem": "Determine whether any field automorphism of the $p$-adic numbers $\\mathbb{Q}_p$ is continuous.",
+  "key": "Yes",
+  "first": {
+   "qid": "b09q05",
+   "my_answer": "Yes (only the identity)",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Automorphisms preserve Z_p (via units having n-th roots criterion), hence are continuous; in fact Aut(Q_p) is trivial."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q06",
+  "id": "dapo:6968",
+  "source": "dapo",
+  "problem": "13 fractions are formed using each of the numbers $1, 2, \\ldots, 26$ exactly once. For example: $\\frac{12}{5}, \\frac{18}{26}, \\ldots$. What is the maximum number of these fractions that can be integers?",
+  "key": "12",
+  "first": {
+   "qid": "b09q06",
+   "my_answer": "12",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "17, 19, 23 can only be in an integer fraction as numerator over 1, so at least two of them are in non-integer fractions; 12 is achievable."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q07",
+  "id": "nmv2:123",
+  "source": "nmv2",
+  "problem": "Let $\\alpha$ and $\\beta$ be nonnegative integers. Suppose the number of strictly increasing sequences of integers $a_0, a_1, \\dots, a_{2014}$ satisfying $0 \\leq a_m \\leq 3m$ is $2^\\alpha (2\\beta + 1)$. Find $\\alpha$.",
+  "key": "11",
+  "first": {
+   "qid": "b09q07",
+   "my_answer": "11",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Count equals Fuss-Catalan C(3n+3,n+1)/(2n+3) at n=2014; computed exactly by DP, 2-adic valuation is 11."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q08",
+  "id": "gen:7010",
+  "source": "gen",
+  "problem": "Suppose you have 3 colors of chairs (red, white, and blue) and 3 of each color of chair. If you place all the chairs randomly around a round table, what is the probability that no two chairs of the same color will be next to each other?",
+  "key": "\\dfrac{11}{140}",
+  "first": {
+   "qid": "b09q08",
+   "my_answer": "11/140",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Brute force over all 1680 colour arrangements on 9 labelled seats: 132 have no adjacent equal colours, 132/1680 = 11/140."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q09",
+  "id": "gen:4648",
+  "source": "gen",
+  "problem": "Find the derivative of the expression $A = \\text{Trace}[(I - W) \\circ (I - W)]$ with respect to the matrix $U$, where $\\circ$ denotes the element-wise (Hadamard) product, $I$ is the identity matrix of the same size as $U$, and $W$ is a fixed matrix.",
+  "key": "0",
+  "first": {
+   "qid": "b09q09",
+   "my_answer": "0",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "As stated W is fixed and independent of U, so the derivative is the zero matrix (likely a degraded transcription, but the stated problem has answer 0)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q10",
+  "id": "gen:868",
+  "source": "gen",
+  "problem": "A first client comes into a barber shop, takes a haircut, and the barber tells him to check how much money is inside the cash box, double it, and take $20 change back. The same process repeats for a second and a third client. At the end of the day, the barber checks the box and finds it empty. How much money was in the box at the beginning of the day?",
+  "key": "\\$17.5",
+  "first": {
+   "qid": "b09q10",
+   "my_answer": "$17.50",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "2(2(2x-20)-20)-20 = 8x-140 = 0 gives x = 17.5."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q11",
+  "id": "gen:6935",
+  "source": "gen",
+  "problem": "Suppose $X \\rightarrow \\operatorname{Spec}(A)$ is a morphism between a scheme $X$ and an affine scheme $\\operatorname{Spec}(A)$ that satisfies the following conditions:\n1. The morphism is a bijection topologically.\n2. Each scheme-theoretic fiber is a single reduced point.\n3. Both $X$ and $A$ are reduced.\n\nIs $X$ an affine scheme?",
+  "key": "Yes",
+  "first": {
+   "qid": "b09q11",
+   "my_answer": "No",
+   "verdict": "wrong_key",
+   "confidence": "high",
+   "reason": "Counterexample: X = (A^2 minus origin) disjoint union Spec k, mapping to A^2 = Spec k[x,y] by the open immersion plus the origin. This is a topological bijection, every fiber is Spec of the residue field (a single reduced point), X and A are reduced, but X is not affine since A^2 minus origin is not affine. So the answer is No, not Yes."
+  },
+  "second": {
+   "qid": "b09q11",
+   "my_answer": "No (as literally stated)",
+   "agree": true,
+   "verdict": "wrong_key",
+   "confidence": "medium",
+   "reason": "X = (A^2 minus origin) disjoint union Spec k -> A^2 is bijective on points, every scheme-theoretic fibre is Spec of the residue field, X and A are reduced, and X is not affine. Medium only because 'bijection topologically' might be meant as homeomorphism, which this example is not; under that reading the item is at best ambiguous, so it is defective either way."
+  },
+  "flagged": true,
+  "confirmed": true,
+  "final_verdict": "wrong_key"
+ },
+ {
+  "qid": "b09q12",
+  "id": "gen:3853",
+  "source": "gen",
+  "problem": "On an infinite chessboard, how many possible positions can a knight be in after 10 moves?",
+  "key": "741",
+  "first": {
+   "qid": "b09q12",
+   "my_answer": "741",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Brute-force BFS of positions after exactly 10 knight moves gives 741 (= 7n^2+4n+1 at n=10)."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q13",
+  "id": "gen:5422",
+  "source": "gen",
+  "problem": "Andrew, Bob, Catherine, Derek, and Elan each plan on going to a restaurant between 5 and 7 p.m. for dinner. They each arrive at a random time. If a person arrives and no one else is there, the person waits 15 minutes, and if no one arrives during the 15 minutes, the person leaves. If, however, someone arrives during the 15 minutes, the two stay for the remainder of the 2 hours. Find the probability that exactly 3 people get to eat together.",
+  "key": "\\displaystyle \\frac{4651}{32768}",
+  "first": {
+   "qid": "b09q13",
+   "my_answer": "4651/32768",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Exactly 3 eat iff first two sorted-arrival gaps >= 1/8 and third < 1/8; probability (3/4)^5 - (5/8)^5 = 4651/32768."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q14",
+  "id": "dapo:12639",
+  "source": "dapo",
+  "problem": "Example 5 Given the quadratic equation in $x$\n$$\n\\left(k^{2}-8 k+15\\right) x^{2}-2(13-3 k) x+8=0\n$$\n\nboth roots are integers. Find the value of the real number $k$.\nAnalysis: Since $k$ is a real number, we cannot solve it using the discriminant. We can first find the two roots of the equation $x_{1}=$ $\\frac{2}{5-k}, x_{2}=\\frac{4}{3-k}$. Since $x_{1} \u3001 x_{2}$ are integers, we can eliminate $k$ from the above two equations to obtain an indeterminate equation about $x_{1} \u3001 x_{2}$. Solving for $x_{1} \u3001 x_{2}$, we can then find $k$.",
+  "key": "k=4,7, \\\\frac{13}{3}",
+  "first": {
+   "qid": "b09q14",
+   "my_answer": "k = 4, 7, 13/3",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Eliminating k gives (x1-1)(x2+2) = -2, yielding (x1,x2) = (2,-4),(3,-3),(-1,-1) and k = 4, 13/3, 7."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q15",
+  "id": "gen:4922",
+  "source": "gen",
+  "problem": "Determine the order of the Galois group of the residue field extension $k_i/\\mathbf{F}_q$ in the context of the theorem relating the inertia index $f$ to the order of $q$ modulo $p$. Provide your answer as a single integer.",
+  "key": "f",
+  "first": {
+   "qid": "b09q15",
+   "my_answer": "f",
+   "verdict": "OK",
+   "confidence": "low",
+   "reason": "Residue extension k_i/F_q has degree f, so its (cyclic) Galois group has order f; the missing theorem context and the 'single integer' instruction are sloppy but the intended answer is determinable."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q16",
+  "id": "math:6979",
+  "source": "math",
+  "problem": "If the six solutions of $x^6=-64$ are written in the form $a+bi$, where $a$ and $b$ are real, find the product of those solutions with $a>0.$",
+  "key": "4",
+  "first": {
+   "qid": "b09q16",
+   "my_answer": "4",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Roots with a>0 are 2cis(30 deg) and 2cis(-30 deg); product 4."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q17",
+  "id": "dapo:327",
+  "source": "dapo",
+  "problem": "A closed box with a square base is to be wrapped with a square sheet of wrapping paper. The box is centered on the wrapping paper with the vertices of the base lying on the midlines of the square sheet of paper, as shown in the figure on the left. The four corners of the wrapping paper are to be folded up over the sides and brought together to meet at the center of the top of the box, point \\(A\\) in the figure on the right. The box has base length \\(w\\) and height \\(h\\). Find the area of the sheet of wrapping paper in terms of \\(w\\) and \\(h\\). The answer should be in the form \\(a(w+h)^b\\). Please find the value of \\(a + b\\).",
+  "key": "4",
+  "first": {
+   "qid": "b09q17",
+   "my_answer": "2(w+h)^2, a+b=4",
+   "verdict": "OK",
+   "confidence": "medium",
+   "reason": "Half-diagonal of the sheet is w/sqrt2 + sqrt2 h, so sheet side sqrt2(w+h), area 2(w+h)^2; the text describes the figure adequately."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q18",
+  "id": "gen:7533",
+  "source": "gen",
+  "problem": "A band of radius $1$ is placed in a corner of a room such that it touches the horizontal floor and two vertical walls perpendicular to each other. Find the locus of the center of the band for all of its possible positions.",
+  "key": "\\;\\{(x,y,z)\\mid x^{2}+y^{2}+z^{2}=2,\\;0<x,y,z<1\\}\\;",
+  "first": {
+   "qid": "b09q18",
+   "my_answer": "Part of sphere x^2+y^2+z^2=2 with 0<x,y,z<=1",
+   "verdict": "OK",
+   "confidence": "low",
+   "reason": "Touching plane x=0 means c_x = sqrt(1-n_x^2), giving |c|^2=2 with each coordinate in (0,1]. Points with one coordinate equal to 1 (normal parallel to that wall, e.g. c=(1,1/sqrt2,1/sqrt2)) also seem valid, so the key's strict <1 is a minor boundary quibble, not a clear defect."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ },
+ {
+  "qid": "b09q19",
+  "id": "gen:4680",
+  "source": "gen",
+  "problem": "In a football tournament with 5 teams where each team plays exactly one match against each other, points are awarded as follows: 5 points for a victory, 0 points for a loss, 1 point to each team in a draw with no goals scored, and 2 points to each team in a draw with any goals scored. If the final ranking shows points that are 5 consecutive numbers, determine the least number of goals that could be scored in the tournament.",
+  "key": "6",
+  "first": {
+   "qid": "b09q19",
+   "my_answer": "6",
+   "verdict": "OK",
+   "confidence": "high",
+   "reason": "Exhaustive search over all 4^10 match outcomes (goals = 1 per win, 2 per scoring draw minimum) gives minimum 6 with consecutive point totals."
+  },
+  "second": null,
+  "flagged": false,
+  "confirmed": false,
+  "final_verdict": "OK"
+ }
+]

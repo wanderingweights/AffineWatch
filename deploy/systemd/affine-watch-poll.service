@@ -1,0 +1,15 @@
+[Unit]
+Description=Affine Watch: check affine.io for a closed round or changed files; the full run at once when there is one
+After=docker.service network-online.target
+Requires=docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# A poll that finds nothing makes two conditional requests and exits within a second; one that finds something
+# becomes the full run (refresh, derive, build), so it has the refresh unit's limits. One BLAS thread: numpy's idle
+# thread pool otherwise costs about 2 s of CPU at every start, and nothing here uses BLAS.
+ExecStart=/usr/bin/docker run --rm --name affine-watch-poll --user @UID@:@GID@ --cpus @CPUS@ --memory @MEM@ \
+    -e OPENBLAS_NUM_THREADS=1 -v @BASE@/app:/app:ro -v @BASE@/data:/data affine-watch:latest poll
+ExecStopPost=-/usr/bin/docker rm -f affine-watch-poll
+TimeoutStartSec=20min

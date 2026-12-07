@@ -1,0 +1,11 @@
+[Unit]
+Description=Affine Watch: LLM judges once a day
+
+[Timer]
+OnCalendar=*-*-* @JUDGE_TIME@:00
+Persistent=true
+RandomizedDelaySec=120
+Unit=affine-watch-judge.service
+
+[Install]
+WantedBy=timers.target

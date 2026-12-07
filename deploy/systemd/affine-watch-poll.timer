@@ -1,0 +1,12 @@
+[Unit]
+Description=Affine Watch: check affine.io every @POLL_MIN@ minutes (the refresh and nightly runs stay)
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=@POLL_MIN@min
+Persistent=true
+AccuracySec=10s
+Unit=affine-watch-poll.service
+
+[Install]
+WantedBy=timers.target

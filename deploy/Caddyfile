@@ -1,0 +1,30 @@
+# Affine Watch site. setup.sh fills @HOST@, @DIST@, @USER@ and @HASH@ (the bcrypt hash of the password from
+# config.toml) and installs the result as /etc/caddy/sites/affine-watch.caddy. Caddy redirects plain HTTP to HTTPS
+# and gets the certificate from Let's Encrypt.
+@HOST@ {
+	root * @DIST@
+	# data/full/ holds gzip files the page decompresses itself: serve their bytes as they are (no
+	# Content-Encoding, no second compression). They are immutable but still get no-cache below, so a
+	# rewritten file is never served stale.
+	@compress not path /data/full/*
+	encode @compress zstd gzip
+	basic_auth {
+		@USER@ @HASH@
+	}
+
+	# The page polls data/version.json and data/core.json: always revalidate. Site files have no content hash in
+	# their names, so they revalidate too (cheap 304s); only the vendored libraries are cached for a week.
+	@vendor path /vendor/*
+	header @vendor Cache-Control "public, max-age=604800"
+	@rest not path /vendor/*
+	header @rest Cache-Control "no-cache"
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy no-referrer
+		-Server
+	}
+
+	file_server {
+		hide .*
+	}
+}

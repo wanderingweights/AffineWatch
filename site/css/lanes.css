@@ -1,0 +1,187 @@
+/* lanes.css - an open question on the round page (lanes.js), and the shared model text of rich.js (.rx-*).
+
+   The open row: the question with its facts, then the lanes side by side in one grid whose rows are shared (subgrid), so
+   each band (head, final answer, length and flags, note, the thinking fold, the written solution) starts level in every
+   lane. Lanes split the width equally with 32 px between and a hairline in the gap. Below 760 px of width (a container
+   query on .lx) the lanes stack: the answer strip stays in view and picks the lane shown under it.
+   Marks in the text: the key on a pale amber fill, any other final answer on a grey fill, Find outlined. Neither is a state
+   colour; a state (a wrong key) keeps its icon and word (ui.stateMark). */
+
+:root {
+  --rx-key: #fbedbd;
+  --rx-answer: rgba(22, 25, 28, 0.085);
+  --rx-find: #8b929a;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --rx-key: #4d3f12;
+    --rx-answer: rgba(233, 236, 238, 0.15);
+    --rx-find: #8b939b;
+  }
+}
+:root[data-theme="dark"] {
+  --rx-key: #4d3f12;
+  --rx-answer: rgba(233, 236, 238, 0.15);
+  --rx-find: #8b939b;
+}
+
+/* ---------- model text (rich.js) ---------- */
+
+.rx { min-width: 0; font-size: var(--fs-body); line-height: var(--lh-body); color: var(--ink); overflow-wrap: anywhere; }
+.rx > :last-child, .rx-chunk:last-child > :last-child { margin-bottom: 0; }
+.rx-p, .rx-h, .rx-li, .rx-dmb, .rx-pre, .rx-tblwrap { margin: 0 0 var(--s1); }
+.rx-h { margin-top: var(--s2); font-weight: 600; }
+.rx > .rx-h:first-child, .rx-chunk:first-child > .rx-h:first-child { margin-top: 0; }
+.rx strong { font-weight: 600; }
+.rx-li { display: grid; grid-template-columns: 1.5em minmax(0, 1fr); }
+.rx-lm { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.rx-lb { min-width: 0; }
+.rx-hr { border: 0; border-top: 1px solid var(--hair); margin: var(--s2) 0; }
+.rx-pre { overflow-x: auto; white-space: pre; padding: var(--s1); background: var(--surface-2); border-radius: 4px; font: var(--fs-label) / var(--lh-label) var(--font-mono); overflow-wrap: normal; }
+.rx-code { font-family: var(--font-mono); font-size: 0.93em; }
+.rx-tblwrap { overflow-x: auto; }
+.rx-tbl { border-collapse: collapse; font-size: var(--fs-context); line-height: var(--lh-context); }
+.rx-tbl th, .rx-tbl td { padding: 4px var(--s2) 4px 0; border-bottom: 1px solid var(--hair); text-align: left; vertical-align: baseline; white-space: nowrap; }
+.rx-tbl th { font-weight: 600; }
+.rx-cv { content-visibility: auto; contain-intrinsic-size: auto 640px; } /* slices of a thinking out of view are not laid out */
+
+/* maths: MathML from KaTeX; a display formula and a long final answer scroll inside their own line */
+.rx-math math { font-size: 1.06em; font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", "Noto Sans Math", math; } /* a font with a MATH table: radicals and tall brackets need one */
+.rx-math.rx-dm { display: block; overflow-x: auto; overflow-y: hidden; margin: 2px 0; padding-block: 2px; text-align: left; overflow-wrap: normal; }
+.rx-math.rx-dm math { display: inline-block; margin: 0; }
+.rx-dmb { overflow-x: auto; overflow-y: hidden; }
+.rx-math.rx-wide { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-block: 2px; } /* rich.js fitWide */
+.rx-src { font-family: var(--font-mono); font-size: 0.92em; color: var(--ink-2); } /* a formula shown as typed */
+.rx-math.rx-dm.rx-src { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* marks */
+mark.rx-n, mark.rx-r { color: inherit; border-radius: 2px; padding: 0 1px; margin: 0 -1px; }
+mark.rx-n-key, .rx-nm-key { background: var(--rx-key); }
+mark.rx-n-answer, .rx-nm-answer { background: var(--rx-answer); }
+mark.rx-n-find, .rx-nm-find { background: transparent; box-shadow: inset 0 0 0 1px var(--rx-find); }
+.rx-math.rx-nm { border-radius: 2px; }
+/* a display formula is a block: its mark hugs the formula, not the width of the lane */
+.rx-math.rx-dm.rx-nm { background: none; box-shadow: none; }
+.rx-math.rx-dm.rx-nm-key math { background: var(--rx-key); }
+.rx-math.rx-dm.rx-nm-answer math { background: var(--rx-answer); }
+.rx-math.rx-dm.rx-nm-find math { box-shadow: inset 0 0 0 1px var(--rx-find); }
+a.rx-r-hold { background: var(--rx-key); color: var(--accent); border-radius: 2px; padding: 0 1px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.rx-math.rx-r-hold { background: var(--rx-key); }
+a.rx-rf { padding: 0; text-decoration: none; border-bottom: 1px solid var(--accent); } /* a formula that is a link */
+mark.rx-r-passage { background: none; padding: 0; margin: 0; text-decoration: underline dotted var(--ink-3); text-underline-offset: 3px; }
+.rx-math.rx-r-passage { text-decoration: underline dotted var(--ink-3); }
+mark.rx-r-pkey, .rx-math.rx-r-pkey { background: var(--rx-key); font-weight: 600; }
+
+/* ---------- the open row ---------- */
+
+.lx { container: lx / inline-size; --lx-gap: var(--s4); padding-block: var(--s3) var(--s5); }
+.lx-line { margin: 0; }
+.lx-quiet { color: var(--ink-3); }
+
+/* the question and its facts: the facts sit over the last lane */
+.lx-head { display: grid; grid-template-columns: repeat(var(--lx-n, 3), minmax(0, 1fr)); column-gap: var(--lx-gap); row-gap: var(--s3); align-items: start; }
+.lx-q { grid-column: 1 / -2; min-width: 0; }
+.lx-qid { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px var(--s2); font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); }
+.lx-qid a { color: var(--ink-2); text-decoration: none; }
+.lx-qid a:hover { color: var(--accent); text-decoration: underline; }
+.lx-qtext { margin-top: var(--s1); max-width: var(--measure); font-size: var(--fs-name); line-height: 23px; }
+.lx-cut { margin-top: 2px; font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); }
+.lx-legend { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px var(--s2); margin-top: var(--s2); font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); }
+.lx-legend-l { color: var(--ink-3); }
+mark.lx-sw { padding: 0 4px; margin: 0; font-variant-numeric: tabular-nums; color: var(--ink); }
+mark.lx-sw-blank { display: inline-block; width: 1.6em; }
+
+.lx-facts { grid-column: -2 / -1; min-width: 0; max-width: 400px; margin: 0; font-size: var(--fs-context); line-height: var(--lh-context); }
+.lx-fact { display: grid; grid-template-columns: minmax(0, 10.5em) minmax(0, 1fr); gap: var(--s2); padding-block: 6px; border-top: 1px solid var(--hair); }
+.lx-fact:last-child { border-bottom: 1px solid var(--hair); }
+.lx-fact dt { color: var(--ink-3); }
+.lx-fact dd { margin: 0; min-width: 0; color: var(--ink); overflow-wrap: anywhere; }
+.lx-fact dd .rx-ans { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: top; }
+.lx-fact .ui-state { white-space: normal; font-size: var(--fs-context); line-height: var(--lh-context); }
+
+/* the lanes: one grid, six shared rows */
+.lx-lanes { margin-top: var(--s5); display: grid; grid-template-columns: repeat(var(--lx-n, 3), minmax(0, 1fr)); grid-template-rows: repeat(6, auto); column-gap: var(--lx-gap); }
+.lx-lane { position: relative; grid-row: 1 / span 6; display: grid; grid-template-rows: subgrid; min-width: 0; }
+.lx-lane + .lx-lane::before { content: ""; position: absolute; top: 0; bottom: 0; left: calc(var(--lx-gap) / -2); width: 1px; background: var(--hair); }
+.lx-b { min-width: 0; }
+.lx-b:empty { padding: 0; } /* an empty band keeps its row, so the bands after it stay level with the other lanes */
+
+.lx-b-head { padding-bottom: var(--s2); }
+.lx-ht { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s1) var(--s2); min-height: 30px; }
+.lx-ht .ui-role, .lx-ttl { font-size: var(--fs-context); line-height: var(--lh-context); font-weight: 600; color: var(--ink); }
+.lx-ttl { display: inline-block; padding-left: 6px; border-left: 3px solid var(--axis); white-space: nowrap; }
+.lx-ht .ui-seg button { padding: 3px 10px; }
+.lx-sub { margin-top: 2px; min-height: var(--lh-context); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.lx-stepper { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); white-space: nowrap; }
+.lx-step { all: unset; cursor: pointer; padding: 1px 9px; border: 1px solid var(--hair); border-radius: var(--radius); color: var(--ink-2); }
+.lx-step:hover:not([disabled]) { color: var(--ink); border-color: var(--axis); }
+.lx-step[disabled] { opacity: 0.4; cursor: default; }
+.lx-step:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* the final answer, large, with its result */
+.lx-big { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px var(--s2); min-width: 0; font-size: var(--fs-answer); line-height: var(--lh-answer); font-weight: 500; font-variant-numeric: tabular-nums; }
+.lx-big .rx-ans { max-width: 100%; min-width: 0; overflow-wrap: anywhere; }
+.lx-big .rx-ans.rx-math { display: inline-block; overflow-x: auto; overflow-y: hidden; padding-bottom: 2px; overflow-wrap: normal; }
+.lx-big .rx-ans.rx-src { font-size: var(--fs-body); line-height: var(--lh-body); }
+.lx-res { font-size: var(--fs-context); line-height: var(--lh-context); font-weight: 400; color: var(--ink-2); white-space: nowrap; }
+.lx-res-m { display: inline-block; min-width: 1em; margin-right: 3px; text-align: center; }
+.lx-res-pass .lx-res-m { color: var(--ink); }
+.lx-res-fail .lx-res-m, .lx-res-cut .lx-res-m { color: var(--ink-3); }
+.lx-res.big { font-size: var(--fs-answer); line-height: var(--lh-answer); font-weight: 500; color: var(--ink); } /* the result alone: it is the lane's answer */
+.lx-before { font-size: var(--fs-body); line-height: var(--lh-body); color: var(--ink-2); }
+.lx-noans { font-size: var(--fs-body); line-height: var(--lh-body); font-weight: 400; color: var(--ink-3); }
+.lx-judge { margin-top: 4px; font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.lx-judge .ui-state { font-size: inherit; line-height: inherit; white-space: normal; }
+
+.lx-meta { margin-top: 4px; font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); }
+.lx-note { margin-top: var(--s1); max-width: var(--measure); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.lx-note a { color: var(--accent); }
+.lx-rows { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--s1); }
+.lx-chip { all: unset; cursor: pointer; padding: 1px 9px; border: 1px solid var(--hair); border-radius: 12px; font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.lx-chip:hover { color: var(--ink); border-color: var(--axis); }
+.lx-chip[aria-pressed="true"] { background: var(--surface-2); border-color: var(--axis); color: var(--ink); font-weight: 500; cursor: default; }
+.lx-chip:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* the thinking: one line until opened, then one screen high with its own scroll */
+.lx-b-fold { padding-top: var(--s2); }
+.lx-fold { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s2); padding-block: 7px; border-block: 1px solid var(--hair); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.lx-fold-t { min-width: 0; }
+.lx-fold-b { all: unset; cursor: pointer; flex: none; color: var(--accent); }
+.lx-fold-b:hover { text-decoration: underline; }
+.lx-fold-b:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+.lx-think { max-height: calc(100vh - 168px); max-height: calc(100svh - 168px); min-height: 120px; overflow: auto; overscroll-behavior: contain; padding: var(--s1) var(--s1) var(--s1) 0; border-bottom: 1px solid var(--hair); }
+.lx-think:focus-visible { outline: 2px solid var(--focus); outline-offset: 0; }
+.lx-think .rx { color: var(--ink-2); }
+
+/* the written solution */
+.lx-b-sol { padding-top: var(--s2); }
+.lx-sol { max-width: var(--measure); }
+.lx-kept { margin: 0 0 var(--s1); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); }
+.lx-tail .rx { color: var(--ink-2); }
+.lx-loading { font-size: var(--fs-context); line-height: var(--lh-context); }
+
+/* the answer strip: phones only */
+.lx-strip { display: none; }
+.lx-sline { all: unset; box-sizing: border-box; grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: center; min-height: 32px; padding: 4px 6px; border-top: 1px solid var(--hair); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.lx-sline:first-child { border-top: 0; }
+button.lx-sline { cursor: pointer; }
+button.lx-sline:hover { background: var(--surface-2); }
+button.lx-sline[aria-pressed="true"] { background: var(--surface-2); color: var(--ink); font-weight: 600; }
+button.lx-sline:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+.lx-sl { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lx-sl .ui-role { font-size: inherit; line-height: inherit; font-weight: inherit; color: inherit; }
+.lx-sa { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--ink); font-variant-numeric: tabular-nums; -webkit-mask-image: linear-gradient(to right, #000 88%, transparent); mask-image: linear-gradient(to right, #000 88%, transparent); }
+.lx-sr { white-space: nowrap; color: var(--ink-3); font-weight: 400; }
+
+@container lx (max-width: 759px) {
+  .lx-head { grid-template-columns: minmax(0, 1fr); }
+  .lx-q, .lx-facts { grid-column: 1; }
+  .lx-facts { max-width: none; }
+  .lx-strip { display: grid; grid-template-columns: max-content minmax(0, 1fr) auto; column-gap: var(--s2); position: sticky; top: var(--lx-sticky-top, 0px); z-index: 3; margin-top: var(--s3); background: var(--page); border-block: 1px solid var(--axis); }
+  .lx-lanes { margin-top: var(--s3); grid-template-columns: minmax(0, 1fr); }
+  .lx-lane { display: none; grid-column: 1; }
+  .lx-lane.lx-on { display: grid; }
+  .lx-lane + .lx-lane::before { display: none; }
+  .lx-ht .ui-seg { display: none; } /* the strip switches answers and rows; past three rows the stepper stays */
+  .lx-think { max-height: calc(100svh - 300px); }
+}

@@ -1,0 +1,45 @@
+/* range.css - the round range picker on Progress (range.js rangeControl): the range in words, the presets, two typed rounds,
+   the key of the marks, then a mini timeline of every round with the chosen span shaded and a handle at each end. The marks
+   are the three of trainbands.css: filled --good when the crown passed its retest, a --alarm ring when it failed, grey when
+   pending or reverted by hand. --good: light #0aac23, dark #069b1e, as there. */
+
+.rg { --good: #0aac23; min-width: 0; margin-top: var(--s6); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .rg { --good: #069b1e; }
+}
+:root[data-theme="dark"] .rg { --good: #069b1e; }
+
+.rg-top { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); }
+.rg-words { margin: 0; font-size: var(--fs-body); line-height: var(--lh-body); color: var(--ink-2); }
+.rg-words b { font-weight: 600; color: var(--ink); }
+.rg-presets { flex-wrap: wrap; }
+.rg-typed { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s2); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-2); }
+.rg-lab { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.rg-in { width: 5.5em; padding: 4px 6px; font: inherit; font-variant-numeric: tabular-nums; color: var(--ink); background: var(--page); border: 1px solid var(--axis); border-radius: var(--radius); }
+.rg-in:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+/* the key of the marks, one line above the timeline */
+.rg-key { margin-top: var(--s3); }
+.rg-kmark { flex: none; overflow: visible; }
+.rg-kspan { display: inline-block; width: 16px; height: 10px; border-radius: 2px; background: color-mix(in srgb, var(--accent) 16%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent); }
+
+/* the timeline: the marks, the shaded span, the two handles (40 px wide to the pointer, drawn as a thin grip) */
+.rg-track { position: relative; margin-top: var(--s1); touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.rg-svg { display: block; overflow: visible; }
+.rg-axis { stroke: var(--axis); stroke-width: 1; }
+.rg-end { font-family: var(--font-sans); font-size: var(--fs-label); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+.rg-mk.rg-passed { fill: var(--good); }
+.rg-mk.rg-failed { fill: var(--surface); stroke: var(--alarm); stroke-width: 1.6; }
+.rg-mk.rg-other { fill: var(--ink-3); }
+.rg-span { position: absolute; top: 2px; height: 32px; border-radius: 3px; cursor: grab; touch-action: none; background: color-mix(in srgb, var(--accent) 14%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); }
+.rg.is-dragging .rg-span { cursor: grabbing; }
+.rg-h { position: absolute; top: 0; width: 40px; height: 36px; cursor: ew-resize; touch-action: none; outline: none; display: flex; justify-content: center; }
+.rg-grip { width: 6px; height: 100%; border-radius: 3px; background: var(--accent); box-shadow: 0 0 0 2px var(--page); }
+.rg-h:hover .rg-grip { background: color-mix(in srgb, var(--accent) 80%, var(--ink)); }
+.rg-h:focus-visible .rg-grip { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+.rg-about { margin-top: var(--s1); }
+.rg-about .ui-how-t { max-width: var(--measure); }
+
+/* a figure that cannot follow the range (pooled by the pipeline over every round) says so in one quiet line in its head */
+.rg-pooled { margin: 4px 0 0; max-width: var(--measure); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); }

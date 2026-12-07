@@ -1,0 +1,156 @@
+/* styles for the Test and pool page (testpool.js). Tokens, type, spacing and the ui-* components come from styles.css; this file
+   adds only what the page's own figures and tables need. Every colour is a token, so light and dark need nothing more. */
+
+.tp { min-width: 0; }
+.tp > * + * { margin-top: var(--s8); } /* the parts of the page stand 64 px apart */
+
+/* Open at the top: the measured broken share and the classifier's screen side by side (two figures of at most 520 px; they stack
+   below 900 px, as every pair does), then the key checks. Under them the rest behind fold-outs (foldset.js; the control:
+   css/roundview.css rv-fo). */
+.tp-folds > .rv-fo, .tp-kfolds > .rv-fo { scroll-margin-top: var(--s2); }
+.tp-folds .fs-body > :first-child { margin-top: 0; }
+.tp-folds .ui-fig-plot > .ui-note { margin-top: var(--s2); }
+.tp-kfolds { margin-top: var(--s5); }
+
+/* ---------- figures drawn in SVG ---------- */
+
+.tp-svg { display: block; overflow: visible; max-width: 100%; height: auto; }
+.tp-svg text { font-family: var(--font-sans); font-size: var(--fs-label); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+.tp-svg .tp-name { font-size: var(--fs-body); font-weight: 500; fill: var(--ink); }
+.tp-svg .tp-val { font-size: var(--fs-body); font-weight: 600; fill: var(--ink); }
+.tp-svg .tp-pname { font-size: var(--fs-context); font-weight: 600; fill: var(--ink); }
+.tp-svg .tp-pcount { font-size: var(--fs-label); fill: var(--ink-3); }
+.tp-svg .tp-grid { stroke: var(--grid); stroke-width: 1; }
+.tp-svg .tp-axis { stroke: var(--axis); stroke-width: 1; }
+.tp-svg .tp-hair { stroke: var(--hair); stroke-width: 1; }
+.tp-svg .tp-bar { fill: var(--accent); }
+.tp-svg .tp-band { fill: var(--noise); }
+.tp-svg .tp-whisk { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.tp-svg .tp-tick { stroke: var(--ink); stroke-width: 2; } /* "What the pool covers": a topic's share of the latest test */
+.tp-svg .tp-spark { fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.tp-svg a { cursor: pointer; }
+.tp-svg a text, .tp-svg a tspan { fill: var(--accent); }
+.tp-svg a:hover text, .tp-svg a:hover tspan { text-decoration: underline; }
+.tp-svg .tp-hit { fill: transparent; }
+.tp-svg .tp-hit:hover { fill: var(--now-band); }
+
+/* a chart's key on its own line above it (the quality panels); a figure's key sits in its head, right above its plot */
+.ui-legend.tp-chartkey { margin-top: 0; margin-bottom: 4px; }
+
+/* the classifier's screen, beside the measured broken share */
+.tp-flagbars { margin-top: var(--s1); }
+.tp-screen .ui-fig-plot > .ui-note { margin-top: var(--s2); }
+.tp-screen-table tbody tr { cursor: pointer; }
+.tp-screen-table tbody tr:hover > td { background: var(--surface-2); }
+.tp-flags { color: var(--ink-2); }
+.tp-screen-table .ui-tbl td.wrap { min-width: 8em; } /* the ruling and the flags wrap, so the four columns fit the block's width */
+
+/* ---------- tables ---------- */
+
+/* a header may carry a second, quieter line: what the column counts out of */
+.tp-hsub { display: block; font-weight: 400; color: var(--ink-3); }
+.tp-reasons .ui-tbl thead th, .tp-grader .ui-tbl thead th, .tp-rounds .ui-tbl thead th { white-space: normal; text-wrap: balance; }
+
+/* a number with its bar */
+.tp-cell { display: inline-flex; align-items: center; justify-content: flex-end; gap: var(--s1); }
+.tp-n { min-width: 3ch; text-align: right; }
+
+/* a rate with its range beside it */
+.tp-pv { color: var(--ink); }
+.tp-pr { margin-left: var(--s1); font-size: var(--fs-label); color: var(--ink-3); }
+.tp-na { color: var(--ink-3); }
+.tp-fact { color: var(--ink); font-variant-numeric: tabular-nums; }
+.tp-reasons { max-width: 720px; }
+.tp-grader, .tp-supply { max-width: 880px; } /* a small table is as wide as its columns need; the supply block's link stays above its right edge */
+.tp-grader .ui-tbl th.tp-split, .tp-grader .ui-tbl td.tp-split { padding-left: var(--s6); }
+.tp-grader .ui-tbl thead th { min-width: 6.5em; } /* a round's plain value is narrow: its header keeps two or three lines */
+
+/* ids and raw LaTeX in the monospace, a question out of the pool muted, a row opens its question */
+.tp-raw { font-size: var(--fs-context); }
+.ui-tbl a.tp-qlink { color: var(--ink); font-weight: 500; text-decoration: none; }
+.ui-tbl a.tp-qlink:hover { text-decoration: underline; }
+.ui-tbl tr.tp-gone > td, .ui-tbl tr.tp-gone a.tp-qlink { color: var(--ink-3); } /* a question no longer in the pool */
+.tp-keys tbody tr, .tp-reject tbody tr { cursor: pointer; }
+.tp-keys tbody tr:hover > td, .tp-reject tbody tr:hover > td { background: var(--surface-2); }
+
+/* "Where the model disagrees with the key": five groups by ruling. The tables share their first four columns, so Source,
+   Question, Key and the model's answer line up from group to group; every cell keeps one line, the rest of a long text on
+   hover. Below the table's own width (about 1,120 px) a table scrolls inside itself. */
+.tp-aside { font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.tp-kg + .tp-kg { margin-top: var(--s5); }
+.tp-khead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px var(--s2); margin-bottom: var(--s1); }
+.tp-ktitle { font-size: var(--fs-name); line-height: var(--lh-name); font-weight: 600; color: var(--ink); }
+.tp-kcount { font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.tp-khead .ui-state { align-self: center; }
+.tp-ksub { max-width: var(--measure); margin-bottom: var(--s1); font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); }
+.tp-ksub .ui-go { margin-left: 4px; }
+.tp-keys .ui-tbl { table-layout: fixed; min-width: 1120px; }
+.tp-keys .ui-tbl td { overflow: hidden; text-overflow: ellipsis; }
+.tp-sep { color: var(--ink-3); }
+.tp-reach { display: inline-flex; align-items: center; gap: var(--s1); }
+
+/* the blind spots of the model: a fold-out under the other groups (the page's control), no state mark */
+.tp-kbody > .tp-ksub { margin-top: 0; }
+
+/* the grader check: the judges' sample under the table, then the passes they did not accept */
+.tp-judged { margin-top: var(--s2); color: var(--ink-2); }
+.tp-rounds .ui-tbl thead th { min-width: 7.5em; } /* long headers wrap to two or three lines; the table scrolls inside itself */
+.tp-rejected { margin-top: var(--s4); }
+.tp-rejected .tp-ktitle { margin-bottom: var(--s1); }
+.tp-reject { max-width: 880px; }
+.tp-rounds .ui-tbl th.tp-split, .tp-rounds .ui-tbl td.tp-split { padding-left: var(--s4); }
+
+/* a re-check that came out differently, and a row the rolling audit found: quiet words, never a state */
+.tp-recheck { display: inline-block; margin-right: var(--s1); padding: 0 5px; border: 1px solid var(--hair); border-radius: 3px; font-size: var(--fs-label); line-height: var(--lh-label); color: var(--ink-3); white-space: nowrap; }
+.tp-origin { display: inline-block; font-size: var(--fs-context); line-height: var(--lh-context); color: var(--ink-3); white-space: normal; } /* wraps in its narrow cell, never cut */
+
+/* "Question quality over time": a fold-out (roundview.css rv-fo); inside, panels whose head sits left of their charts on one
+   day axis, as the board's rows do, and above them on a phone. Every chart of the fold has the same width and margins. */
+.tp-quality { display: flex; flex-direction: column; gap: var(--s5); }
+.tp-qp { display: grid; grid-template-columns: 232px minmax(0, 1fr); column-gap: var(--s4); align-items: start; }
+.tp-qp > .ui-fig-plot { margin-top: 0; }
+.tp-qp-line > .ui-fig-plot { display: none; } /* a panel that is one quiet line */
+.tp-qcharts { display: flex; flex-direction: column; gap: 6px; }
+.tp-qcharts > .ui-note { margin-top: var(--s1); }
+.tp-qplot { overflow: visible; }
+.tp-svg .tp-qnow { fill: var(--ink); font-weight: 600; }
+.tp-qp .tp-tv { margin-top: var(--s1); }
+/* the three small charts by source: each named over its plot with its newest value, its reading line */
+.tp-qmini-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s2); margin-top: var(--s1); padding-left: 46px; font-size: var(--fs-label); line-height: var(--lh-label); }
+.tp-qmini-name { color: var(--ink-2); font-weight: 500; }
+.tp-qmini-val { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+@media (max-width: 759px) {
+  .tp-qp { grid-template-columns: minmax(0, 1fr); row-gap: var(--s2); }
+}
+
+/* a folded table */
+.tp-fold { margin-top: var(--s3); }
+.tp-fold > summary { display: inline-flex; align-items: center; gap: var(--s1); cursor: pointer; list-style: none; font-size: var(--fs-body); line-height: var(--lh-body); font-weight: 500; color: var(--ink-2); }
+.tp-fold > summary::-webkit-details-marker { display: none; }
+.tp-fold > summary::before { content: ""; width: 6px; height: 6px; margin: 0 2px 2px 1px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(-45deg); }
+.tp-fold[open] > summary::before { transform: rotate(45deg); margin-bottom: 4px; }
+.tp-fold > summary:hover { color: var(--ink); }
+.tp-fold > summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+.tp-fold-body { margin-top: var(--s2); }
+.tp-fold-body > .ui-note { margin-bottom: var(--s1); }
+.tp-bins { margin-top: var(--s2); }
+.tp-bins > summary { font-size: var(--fs-label); line-height: var(--lh-label); font-weight: 400; color: var(--ink-3); }
+.tp-bins .ui-table { max-width: 520px; }
+.tp-bins .ui-tbl td { padding-block: 4px; }
+.tp-tv .ui-table { max-width: none; } /* "What the pool covers": the figure's own width */
+.tp-tv .ui-tbl { font-size: var(--fs-context); line-height: var(--lh-context); }
+.tp-tv .ui-tbl thead th { white-space: normal; }
+.tp-topic-switch { margin-bottom: var(--s2); }
+.tp-topic-switch + .tp-svg + .ui-note { margin-top: var(--s1); }
+
+/* a phone: the reasons table keeps its numbers and drops the bars, so it fits without scrolling sideways; the key-check tables
+   start with the question, its key and the model's answer (the source is on the question's record) and scroll inside */
+@media (max-width: 599px) {
+  .tp-keys .ui-tbl { min-width: 960px; }
+  .tp-keys .ui-tbl th:first-child, .tp-keys .ui-tbl td:first-child { display: none; }
+  .tp-keys .ui-tbl th:nth-child(2), .tp-keys .ui-tbl td:nth-child(2) { padding-left: 0; }
+  .tp-reasons .ui-minibar, .tp-reasons .ui-sort-arr { display: none; }
+  .tp-reasons .ui-tbl td:first-child { white-space: normal; }
+  .tp-reasons .ui-tbl th, .tp-reasons .ui-tbl td { padding-left: var(--s1); }
+  .tp-reasons .ui-tbl th:first-child, .tp-reasons .ui-tbl td:first-child { padding-left: 0; }
+}

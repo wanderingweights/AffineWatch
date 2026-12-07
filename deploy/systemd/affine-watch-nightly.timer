@@ -1,0 +1,11 @@
+[Unit]
+Description=Affine Watch: nightly run with the transcripts of the latest rounds
+
+[Timer]
+OnCalendar=*-*-* @NIGHTLY@:00
+Persistent=true
+RandomizedDelaySec=60
+Unit=affine-watch-nightly.service
+
+[Install]
+WantedBy=timers.target

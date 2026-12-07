@@ -1,0 +1,15 @@
+[Unit]
+Description=Affine Watch: LLM judges (suspect keys, rolling audit, form-differs passes, topics, failure causes)
+After=docker.service network-online.target
+Requires=docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# The [llm] section of config.toml, key included, lives in @BASE@/secrets/llm.toml (mode 600), mounted read-only into
+# this container only. derived/judge.json reaches the site at the next scheduled refresh.
+ExecStart=/usr/bin/docker run --rm --name affine-watch-judge --user @UID@:@GID@ --cpus @JCPUS@ --memory @JMEM@ \
+    -e AFFINEWATCH_CONFIG=/run/secrets/llm.toml \
+    -v @BASE@/app:/app:ro -v @BASE@/data:/data -v @BASE@/secrets:/run/secrets:ro affine-watch:latest judge
+ExecStopPost=-/usr/bin/docker rm -f affine-watch-judge
+TimeoutStartSec=4h

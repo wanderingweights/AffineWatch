@@ -1,0 +1,114 @@
+/* styles for the Monitor page (monitor.js: the round, the four answers, what changed, open problems). Tokens, type, spacing and the ui-* components come from styles.css. */
+
+/* The sketch puts 64 px under the round, 56 px under the answers and 96 px between the two lists and the board; the shell's
+   .sec + .sec is 72 px. */
+#round + #answers { margin-top: var(--s8); }
+#answers + #news { margin-top: var(--s7); }
+#news + #board { margin-top: var(--s12); }
+
+/* ---------- the round: headline, deck and the round in progress beside the table of its entries ---------- */
+
+/* the sketch's 13 : 11, with the 24 px the headline column never fills (its deck stops at 38 em) given to the table */
+.mn-round { display: grid; grid-template-columns: minmax(0, 12.5fr) minmax(0, 11.5fr); column-gap: var(--s8); align-items: start; }
+.mn-now, .mn-side { min-width: 0; }
+.mn-side { container: mn-side / inline-size; } /* the table's columns follow the width this column really has */
+
+.mn-kick { display: flex; flex-wrap: wrap; align-items: center; gap: 4px var(--s2); }
+.mn-kick-link { color: inherit; text-decoration: none; }
+.mn-kick-link:hover { color: var(--ink); text-decoration: underline; }
+
+.mn-headline { max-width: 17em; margin: 12px 0 var(--s2); font-size: var(--fs-hero); line-height: var(--lh-hero); font-weight: 600; letter-spacing: -0.018em; text-wrap: balance; }
+.mn-deck { max-width: 38em; font-size: var(--fs-title); line-height: 26px; color: var(--ink-2); }
+
+/* the facts under the headline: a label and its words per row, quiet, with a hairline above each */
+.mn-facts { margin: 0 0 var(--s2); max-width: calc(38 * var(--fs-title)); } /* as wide as the deck under it */
+.mn-fact { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); column-gap: var(--s2); padding-block: var(--s1); border-top: 1px solid var(--hair); font-size: var(--fs-body); line-height: var(--lh-body); }
+.mn-fact:last-child { border-bottom: 1px solid var(--hair); }
+.mn-fact dt { color: var(--ink-3); font-size: var(--fs-context); line-height: var(--lh-body); }
+.mn-fact dd { margin: 0; color: var(--ink-2); }
+.mn-fact-link { color: inherit; text-decoration-line: underline; text-decoration-color: var(--axis); }
+.mn-fact-link:hover { color: var(--ink); text-decoration-color: currentColor; }
+
+.mn-live { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 10px; align-items: start; margin-top: 28px; font-size: var(--fs-body); line-height: var(--lh-body); color: var(--ink-2); }
+.mn-dot { display: block; width: 8px; height: 8px; margin-top: 7px; border: 1.5px solid var(--ink-3); border-radius: 50%; }
+.mn-live.is-on .mn-dot { background: var(--accent); border-color: var(--accent); }
+.mn-run { white-space: nowrap; }
+/* the progress bar of live.js runBar: time since the round opened against a typical round */
+.mn-live .run-bar { display: inline-block; width: 64px; height: 4px; margin-left: 10px; vertical-align: middle; border-radius: 2px; background: var(--grey-lt); overflow: hidden; }
+.mn-live .run-bar i { display: block; height: 100%; border-radius: 2px; background: var(--ink-3); }
+.mn-live .run-bar.over i { background: var(--ink-2); }
+
+/* the entries: the sketch's gaps (12 px between numbers); only the Result cell may wrap, so a long result or a state mark drops to a second line */
+.mn-side-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px var(--s2); margin-bottom: 12px; }
+.mn-entries .ui-tbl th.n, .mn-entries .ui-tbl td.n { padding-left: 12px; }
+.mn-entries .mn-c-id { font-weight: 500; }
+.mn-entries .mn-c-bar { width: 82px; padding-left: 10px; }
+.mn-entries .ui-tbl .mn-c-res { padding-left: 18px; }
+.mn-entries td.mn-c-res { color: var(--ink-3); white-space: normal; }
+.mn-res { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 2px var(--s1); }
+.mn-res .ui-state { align-self: center; }
+.mn-res.is-crowned { color: var(--ink); font-weight: 500; }
+.mn-na { color: var(--ink-3); }
+
+/* ---------- the four answers: four equal columns under one dark rule, hairlines between ---------- */
+
+.mn-answers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--hair); }
+.mn-ans { display: flex; flex-direction: column; min-width: 0; padding: var(--s3) 28px 26px; border-left: 1px solid var(--hair); color: inherit; text-decoration: none; }
+.mn-ans:first-child { padding-left: 0; border-left: 0; }
+.mn-ans-a { margin: 10px 0 var(--s1); font-size: var(--fs-answer); line-height: var(--lh-answer); font-weight: 600; letter-spacing: -0.01em; text-wrap: balance; color: var(--ink); }
+.mn-ans-s { flex: 1; font-size: var(--fs-body); line-height: var(--lh-body); color: var(--ink-2); }
+.mn-ans > .ui-state { margin-top: var(--s2); }
+.mn-ans:hover .mn-ans-a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.mn-ans:focus-visible { outline-offset: -2px; }
+
+/* ---------- what changed, beside the open problems (5 : 7) ---------- */
+
+.mn-lists { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--s9); align-items: start; }
+.mn-lists > .ui-block { margin-top: 0; }
+
+.mn-log, .mn-problems { --aside-w: 84px; }
+.mn-problems { --aside-w: 18px; }
+.mn-log .ui-li, .mn-problems .ui-li { flex-wrap: nowrap; }
+.mn-log .ui-li-text, .mn-problems .ui-li-text { flex: 1 1 0; }
+.mn-log .ui-li-text { color: var(--ink); }
+.mn-log .ui-li > .ui-state { flex: none; margin-left: auto; align-self: baseline; }
+.mn-problems .ui-li-aside { font-size: var(--fs-context); }
+.mn-problems .ui-li > .ui-state { flex: none; align-self: baseline; }
+.mn-evt { color: inherit; text-decoration: none; }
+.mn-evt:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+/* a change with a detail (a merged pull request: its full title) shows it under the row while the row has focus or has been tapped */
+.mn-evt-detail { display: none; margin-top: 2px; font-size: var(--fs-context); line-height: var(--lh-context); font-weight: 400; color: var(--ink-3); }
+.mn-log .ui-li.has-detail:focus-within .mn-evt-detail, .mn-log .ui-li.has-detail.is-open .mn-evt-detail { display: block; }
+
+.mn-mark { all: unset; cursor: pointer; font-size: var(--fs-context); line-height: var(--lh-context); color: var(--accent); }
+.mn-mark:hover { text-decoration: underline; }
+.mn-mark:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+
+/* ---------- narrower than the column ---------- */
+
+/* the right column of the round is 564 px at full width and the table needs about 520 for its seven columns; below that it gives up its decorations, bar first */
+@container mn-side (max-width: 520px) { .mn-entries .mn-c-bar { display: none; } }
+@container mn-side (max-width: 440px) { .mn-entries .mn-c-weight { display: none; } }
+/* on the narrowest phones "Gain, points" goes over two lines, so its column is as wide as its numbers and the Result words keep one line */
+@container mn-side (max-width: 339px) { .mn-entries .ui-tbl thead th.mn-c-gain { width: 1px; white-space: normal; } }
+
+@media (max-width: 899px) {
+  .mn-round { grid-template-columns: minmax(0, 1fr); row-gap: var(--s5); }
+  .mn-answers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mn-ans:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .mn-ans:nth-child(n + 3) { border-top: 1px solid var(--hair); }
+  .mn-lists { grid-template-columns: minmax(0, 1fr); row-gap: var(--s5); }
+}
+
+@media (max-width: 759px) {
+  #round + #answers, #answers + #news { margin-top: var(--s5); }
+  #news + #board { margin-top: var(--s7); }
+  .mn-entries .mn-c-bar, .mn-entries .mn-c-weight { display: none; }
+  .mn-entries .ui-tbl .mn-c-res { padding-left: 16px; }
+}
+
+@media (max-width: 559px) {
+  .mn-answers { grid-template-columns: minmax(0, 1fr); border-bottom: 0; }
+  .mn-ans, .mn-ans:nth-child(odd) { padding: 20px 0; border-left: 0; border-bottom: 1px solid var(--hair); }
+  .mn-ans:nth-child(n + 3) { border-top: 0; }
+}
