@@ -89,7 +89,9 @@ def cmd_refresh(args: argparse.Namespace) -> int:
     except fetch.RefreshError as exc:
         print(f"refresh: FAILED: {exc}", file=sys.stderr)
         return 1
-    return 1 if out.errors else 0
+    # A GitHub error (usually the 60-an-hour anonymous limit while the first run lists every PR) keeps the cached
+    # PR list and is retried next run, so it does not fail the step.
+    return 1 if any(not e.startswith("github:") for e in out.errors) else 0
 
 
 def _step(name: str, failures: list[str], fn: Callable[[], str | None]) -> None:

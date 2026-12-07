@@ -19,8 +19,8 @@ failure. The dashboard works fully without them.
 
 - A server running **Ubuntu 22.04 or 24.04**, with a user that can `sudo`.
 - **4 CPUs, 8 GB RAM** at least (16 GB recommended). Jobs are capped at 6 CPUs and 16 GB.
-- **40 GB free disk.** The public data is about 1 GB today, and the derived tables and stored answer texts add
-  about 4 GB more. All of it grows with every round.
+- **40 GB free disk.** A fresh install uses about 3 GB today (public data, derived tables, stored answer texts).
+  It grows with every round.
 - **Ports 80 and 443** open to the internet (for the HTTPS certificate and the site).
 - A DNS name is optional. Without one, the site is served on `<your-ip-with-dashes>.sslip.io`, which points at your
   server with no DNS setup.
@@ -157,6 +157,9 @@ Docker and Caddy stay installed.
 - **The first run takes a long time.** It downloads about 1 GB and reads the latest rounds' transcripts: 15 to 45
   minutes is normal. If it stops early, the timers pick it up again; `journalctl -u affine-watch-refresh` shows
   their progress.
+- **"github: HTTP 403, rate limit" in the logs.** The first run lists every recent pull request of the Affine repo,
+  which can use up GitHub's 60 anonymous requests an hour. Nothing is lost: the rest is fetched within the next
+  hour or two.
 - **A run is killed, or the server swaps.** The machine has too little RAM. Use 8 GB or more.
 - **The site shows old data.** Check `tail /opt/affine-watch/data/state/run.log` and the logs above. A failed step
   is named there; the site keeps serving the last good build.
